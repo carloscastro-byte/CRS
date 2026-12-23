@@ -173,12 +173,11 @@ export default function HomePage() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2 }}
                 >
-                  <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-2 leading-[1.1] tracking-tight">
-                    <span className="text-metallic">CONTROLLED</span>
-                  </h1>
-                  <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-4 leading-[1.1] tracking-tight">
-                    <span className="text-[#c41e3a]">RISK</span>{" "}
-                    <span className="text-metallic">SERVICES</span>
+                  <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-4 leading-[1.1] tracking-tight text-balance">
+                    <span className="block text-metallic">
+                      CONTROL THE <span className="text-[#c41e3a]">RISK.</span>
+                    </span>
+                    <span className="block text-metallic">KEEP THE WORK MOVING.</span>
                   </h1>
                 </motion.div>
                 
@@ -201,7 +200,7 @@ export default function HomePage() {
                   transition={{ delay: 0.35 }}
                   className="text-[#8ba3c7] text-lg mb-10 leading-relaxed max-w-lg"
                 >
-                  We deliver comprehensive safety solutions with executive-level governance, data-driven management, and measurable outcomes. Proudly serving America&apos;s construction and industrial sectors.
+                  Independent EHS oversight, risk management, and construction management for owners, agencies, and general contractors. We protect people while keeping projects on schedule and within budget.
                 </motion.p>
                 
                 <motion.div 
