@@ -151,17 +151,6 @@ const additionalServices = [
   },
 ]
 
-const specialties = [
-  "Fire Marshal Services",
-  "Fire Watch Personnel",
-  "Flaggers & Heavy-Equipment Spotters",
-  "Confined Space Attendants",
-  "Safety Auditors",
-  "Electrical Engineers",
-  "Project Schedulers",
-  "General Laborers",
-]
-
 export default function ServicesPage() {
   return (
     <>
@@ -365,51 +354,6 @@ export default function ServicesPage() {
                   </Card>
                 </motion.div>
               ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Specialties */}
-        <section className="py-24 bg-primary text-primary-foreground">
-          <div className="container mx-auto px-6">
-            <div className="grid lg:grid-cols-2 gap-16 items-center">
-              <motion.div
-                initial={{ opacity: 0, x: -20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-              >
-                <p className="text-accent font-medium mb-4 tracking-wide">STAFFING SOLUTIONS</p>
-                <h2 className="text-3xl md:text-4xl font-serif font-bold mb-6">
-                  Professional Safety Staffing
-                </h2>
-                <p className="text-primary-foreground/80 mb-6 leading-relaxed">
-                  We provide qualified professionals for every role on your job site. Our team members are fully certified, experienced, and committed to maintaining the highest safety standards.
-                </p>
-                <p className="text-primary-foreground/80 mb-8 leading-relaxed">
-                  Our flexible workforce solutions scale with you: augmented staffing covers short-term projects and fluctuating workloads, while our direct-hire program helps you bring top safety talent onto your team full time.
-                </p>
-                <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
-                  <Link href="/contact">
-                    Discuss Staffing Needs
-                    <ArrowRight className="ml-2 w-4 h-4" />
-                  </Link>
-                </Button>
-              </motion.div>
-
-              <motion.div
-                initial={{ opacity: 0, x: 20 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-              >
-                <div className="grid grid-cols-2 gap-4">
-                  {specialties.map((specialty, index) => (
-                    <div key={specialty} className="flex items-center gap-3 bg-primary-foreground/10 rounded-lg p-4">
-                      <CheckCircle2 className="w-5 h-5 text-accent shrink-0" />
-                      <span className="text-sm">{specialty}</span>
-                    </div>
-                  ))}
-                </div>
-              </motion.div>
             </div>
           </div>
         </section>
