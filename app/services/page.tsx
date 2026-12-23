@@ -19,8 +19,6 @@ import {
   Scale,
   FileText,
   QrCode,
-  Flame,
-  Building2,
   Award
 } from "lucide-react"
 import { Header } from "@/components/header"
@@ -41,18 +39,7 @@ const coreCompetencies = [
     icon: FileSearch,
     text: "Safety program assessments, audits, and incident investigations, including root-cause analysis and corrective-action plans",
   },
-  {
-    icon: Building2,
-    text: "Construction management and owner's representative services, including project controls, cost management, and scheduling",
-  },
-  {
-    icon: ClipboardCheck,
-    text: "Quality assurance documentation and construction quality management support",
-  },
-  {
-    icon: Flame,
-    text: "Fire marshals, fire watch, confined-space attendants, and heavy-equipment spotters",
-  },
+
   {
     icon: GraduationCap,
     text: "Regulatory compliance support and safety training delivery",
