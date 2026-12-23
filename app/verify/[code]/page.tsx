@@ -113,7 +113,7 @@ export default async function VerifyResultPage({ params }: { params: Promise<{ c
         {record && isOwner && <CheckInForm code={code} />}
 
         <Button asChild variant="outline" className="h-12 gap-2 bg-transparent">
-          <Link href="/verify">
+          <Link href="/training#verify">
             <ScanLine className="h-5 w-5" aria-hidden="true" />
             Scan another
           </Link>

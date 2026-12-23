@@ -19,8 +19,6 @@ import {
   Scale,
   FileText,
   QrCode,
-  Flame,
-  Building2,
   Award
 } from "lucide-react"
 import { Header } from "@/components/header"
@@ -41,25 +39,14 @@ const coreCompetencies = [
     icon: FileSearch,
     text: "Safety program assessments, audits, and incident investigations, including root-cause analysis and corrective-action plans",
   },
-  {
-    icon: Building2,
-    text: "Construction management and owner's representative services, including project controls, cost management, and scheduling",
-  },
-  {
-    icon: ClipboardCheck,
-    text: "Quality assurance documentation and construction quality management support",
-  },
-  {
-    icon: Flame,
-    text: "Fire marshals, fire watch, confined-space attendants, and heavy-equipment spotters",
-  },
+
   {
     icon: GraduationCap,
     text: "Regulatory compliance support and safety training delivery",
   },
 ]
 
-const oshaTraining = ["OSHA 30", "OSHA 510", "OSHA 500"]
+const oshaTraining = ["OSHA 30", "OSHA 510", "OSHA 500", "USACE EM 385-1-1"]
 const bcspCertifications = ["CHST", "STSC", "ASP", "CSP", "SMP", "SMS"]
 
 const mainServices = [
@@ -244,13 +231,13 @@ export default function ServicesPage() {
                 <div className="flex flex-col gap-3">
                   <h3 className="text-xl font-serif font-bold text-foreground">Credentialed Safety Personnel</h3>
                   <p className="text-muted-foreground leading-relaxed">
-                    All CRS safety personnel hold OSHA 30, OSHA 510, or OSHA 500 training, along with Board of Certified Safety Professionals (BCSP) certifications. Credentials are matched to each project&apos;s requirements and submitted for client approval before mobilization.
+                    All CRS safety personnel hold OSHA 30, OSHA 510, or OSHA 500 training and USACE EM 385-1-1 training, along with Board of Certified Safety Professionals (BCSP) certifications. Credentials are matched to each project&apos;s requirements and submitted for client approval before mobilization.
                   </p>
                 </div>
               </div>
               <div className="flex flex-col gap-6 lg:w-1/2">
                 <div className="flex flex-col gap-3">
-                  <p className="text-sm font-medium tracking-wide text-accent">OSHA TRAINING</p>
+                  <p className="text-sm font-medium tracking-wide text-accent">SAFETY TRAINING</p>
                   <div className="flex flex-wrap gap-2">
                     {oshaTraining.map((item) => (
                       <span key={item} className="rounded-md bg-primary px-3 py-1.5 font-mono text-sm text-primary-foreground">
