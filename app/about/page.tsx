@@ -23,7 +23,7 @@ const values = [
   {
     icon: Heart,
     title: "People-Centered",
-    description: "We take care of our safety professionals, and they take care of your project. It's that simple.",
+    description: "We take care of our safety professionals, and they take care of your project. It's that simple. We offer the highest pay scale so our consultants stay committed to your project from start to finish.",
   },
 ]
 
