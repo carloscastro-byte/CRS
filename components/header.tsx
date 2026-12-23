@@ -12,7 +12,6 @@ const navigation = [
   { name: "SERVICES", href: "/services" },
   { name: "TEAM", href: "/team" },
   { name: "TRAINING", href: "/training" },
-  { name: "VERIFY", href: "/verify" },
   { name: "ABOUT", href: "/about" },
   { name: "CONTACT", href: "/contact" },
 ]

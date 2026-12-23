@@ -87,7 +87,7 @@ export function AuthForm({ mode }: { mode: 'sign-in' | 'sign-up' }) {
             {isSignUp ? 'Sign in' : 'Create one'}
           </Link>
         </p>
-        <Link href="/verify" className="text-xs text-center text-muted-foreground underline underline-offset-4">
+        <Link href="/training#verify" className="text-xs text-center text-muted-foreground underline underline-offset-4">
           Just verifying a QR code? No account needed.
         </Link>
       </div>
