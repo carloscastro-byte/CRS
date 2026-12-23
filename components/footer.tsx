@@ -1,6 +1,7 @@
 import Image from "next/image"
 import Link from "next/link"
 import { Phone, Mail, MapPin, ArrowUpRight, Star } from "lucide-react"
+import { identifiers, naicsCodes, pscCodes } from "@/components/company-data"
 
 const footerLinks = {
   navigation: [
@@ -124,6 +125,54 @@ export function Footer() {
                 </div>
               </li>
             </ul>
+          </div>
+        </div>
+      </div>
+
+      {/* Company Data */}
+      <div className="border-t border-[#1e3a5f]">
+        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-8 flex flex-col gap-6">
+          <div className="flex items-center justify-between gap-4">
+            <h3 className="text-xs font-semibold text-[#d4a955] tracking-widest flex items-center gap-2">
+              <Star className="w-3 h-3 fill-[#d4a955] text-[#d4a955]" />
+              COMPANY DATA
+            </h3>
+            <Link
+              href="/about#company-data"
+              className="group inline-flex items-center gap-1 text-xs text-[#8ba3c7] hover:text-[#f0f4f8] transition-colors tracking-wider"
+            >
+              FULL DETAILS
+              <ArrowUpRight className="w-3 h-3 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </Link>
+          </div>
+          <dl className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-x-6 gap-y-4">
+            {identifiers.map((item) => (
+              <div key={item.label} className="flex flex-col gap-1">
+                <dt className="text-[10px] text-[#8ba3c7] tracking-widest uppercase">{item.label}</dt>
+                <dd className={`text-sm text-[#f0f4f8] ${item.mono ? "font-mono" : ""}`}>{item.value}</dd>
+              </div>
+            ))}
+          </dl>
+          <div className="flex flex-col gap-2 text-xs text-[#8ba3c7] leading-relaxed">
+            <p>
+              <span className="text-[#d4a955] tracking-widest mr-2">NAICS</span>
+              {naicsCodes.map((n, i) => (
+                <span key={n.code}>
+                  <span className="font-mono text-[#f0f4f8]">{n.code}</span>
+                  {n.primary ? " (Primary)" : ""}
+                  {i < naicsCodes.length - 1 ? " • " : ""}
+                </span>
+              ))}
+            </p>
+            <p>
+              <span className="text-[#d4a955] tracking-widest mr-2">PSC</span>
+              {pscCodes.map((p, i) => (
+                <span key={p.code}>
+                  <span className="font-mono text-[#f0f4f8]">{p.code}</span> {p.title}
+                  {i < pscCodes.length - 1 ? " • " : ""}
+                </span>
+              ))}
+            </p>
           </div>
         </div>
       </div>

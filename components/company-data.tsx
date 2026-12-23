@@ -1,6 +1,6 @@
 import { Building2, Landmark, Server, Cpu, Factory } from "lucide-react"
 
-const identifiers = [
+export const identifiers = [
   { label: "Legal Name", value: "Controlled Risk Services LLC" },
   { label: "UEI", value: "W55CVML19VE1", mono: true },
   { label: "CAGE Code", value: "272H1", mono: true },
@@ -9,7 +9,7 @@ const identifiers = [
   { label: "Established", value: "Texas LLC, 2023" },
 ]
 
-const naicsCodes = [
+export const naicsCodes = [
   { code: "541690", title: "Other Scientific & Technical Consulting", primary: true },
   { code: "541611", title: "Management Consulting" },
   { code: "541618", title: "Other Management Consulting" },
@@ -19,7 +19,7 @@ const naicsCodes = [
   { code: "236220", title: "Commercial & Institutional Building Construction" },
 ]
 
-const pscCodes = [
+export const pscCodes = [
   { code: "R408", title: "Program Management/Support" },
   { code: "R499", title: "Other Professional Services" },
 ]
