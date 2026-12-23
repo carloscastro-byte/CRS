@@ -46,7 +46,7 @@ const timeline = [
   {
     year: "Today",
     title: "Industry Leader",
-    description: "CRS now serves nationwide clients across data centers, commercial construction, and semiconductor facilities.",
+    description: "CRS now serves nationwide clients across data centers, commercial construction, semiconductor facilities, and heavy civil infrastructure, including highways, roadways, and bridges.",
   },
 ]
 
@@ -98,8 +98,8 @@ export default function AboutPage() {
               >
                 <div className="aspect-[4/3] relative rounded-2xl overflow-hidden">
                   <Image
-                    src="/about-team.jpg"
-                    alt="CRS Safety team"
+src="/about-team-site.png"
+                  alt="Three CRS safety professionals in hard hats and high-visibility vests reviewing a tablet on a construction site"
                     fill
                     className="object-cover"
                   />
@@ -123,7 +123,10 @@ export default function AboutPage() {
                     That experience inspired a degree in Environmental Health & Safety and a career dedicated to protecting people in the field. When CRS Safety was founded, it was built on one guiding principle: take care of safety professionals, and they will take care of the project.
                   </p>
                   <p>
-                    Today, CRS Safety provides top-level management support and safety staffing for AGC air gap cloud data centers, commercial construction, semiconductors, and high-risk industries nationwide. By valuing and compensating our people fairly, we deliver stability, accountability, and results that keep projects safe and successful.
+                    Today, CRS Safety provides top-level management support and safety staffing for AGC air gap cloud data centers, commercial construction, semiconductors, heavy civil infrastructure, and high-risk industries nationwide. By valuing and compensating our people fairly, we deliver stability, accountability, and results that keep projects safe and successful.
+                  </p>
+                  <p>
+                    We provide safety oversight as an owner&apos;s representative and support general contractors with safety coordination across their trade partners. Our approach is built on coaching: we work alongside crews and contractors, not against them, so every project stays safe and on schedule.
                   </p>
                 </div>
               </motion.div>

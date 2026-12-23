@@ -483,8 +483,8 @@ export default function HomePage() {
               >
                 <div className="aspect-[4/3] relative border-2 border-[#1e3a5f] overflow-hidden">
                   <Image
-                    src="/about-team.jpg"
-                    alt="CRS Safety team"
+src="/about-team-site.png"
+                  alt="Three CRS safety professionals in hard hats and high-visibility vests reviewing a tablet on a construction site"
                     fill
                     className="object-cover"
                   />
