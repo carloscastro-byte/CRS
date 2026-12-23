@@ -44,7 +44,7 @@ export function Footer() {
               </div>
             </Link>
             <p className="text-sm text-[#8ba3c7] mb-4 leading-relaxed">
-              Delivering tailored risk management and safety solutions. Protecting People. Powering Projects.
+              EHS, risk management, and construction management. Independent safety oversight for owners, agencies, and general contractors. Protecting People. Powering Projects.
             </p>
             <p className="text-xs text-[#d4a955] font-semibold tracking-wider mb-6">
               INTEGRITY. PROTECTION. EXCELLENCE.

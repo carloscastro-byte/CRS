@@ -372,7 +372,7 @@ export default function HomePage() {
               viewport={{ once: true }}
               className="text-[#8ba3c7] max-w-2xl mb-16"
             >
-              We deliver customized risk management solutions tailored to your operational needs, ensuring protection, compliance, and peace of mind for American businesses.
+              CRS is an environmental health and safety (EHS), risk management, and construction management firm. We give owners, agencies, and general contractors independent safety oversight and project support that controls risk without slowing productive work, protecting people while keeping projects on schedule and within budget.
             </motion.p>
 
             <div className="grid md:grid-cols-2 gap-6">
