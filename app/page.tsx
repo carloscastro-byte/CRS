@@ -453,7 +453,7 @@ export default function HomePage() {
                   CRS Safety was founded on nearly three decades of experience in construction and the oil field. Our founder worked in some of the toughest environments—confined spaces, towers, and high-risk industrial sites across America.
                 </p>
                 <p className="text-[#8ba3c7] mb-8 leading-relaxed">
-                  Today, CRS Safety provides top-level management support and safety staffing for AGC air gap cloud data centers, commercial construction, semiconductors, and high-risk industries nationwide.
+                  Today, CRS Safety provides top-level management support and safety staffing for data centers, commercial construction, semiconductors, and high-risk industries nationwide.
                 </p>
                 
                 <div className="grid grid-cols-2 gap-4 mb-8">

@@ -124,7 +124,7 @@ src="/about-team-site.png"
                     That experience inspired a degree in Environmental Health & Safety and a career dedicated to protecting people in the field. When CRS Safety was founded, it was built on one guiding principle: take care of safety professionals, and they will take care of the project.
                   </p>
                   <p>
-                    Today, CRS Safety provides top-level management support and safety staffing for AGC air gap cloud data centers, commercial construction, semiconductors, heavy civil infrastructure, and high-risk industries nationwide. By valuing and compensating our people fairly, we deliver stability, accountability, and results that keep projects safe and successful.
+                    Today, CRS Safety provides top-level management support and safety staffing for data centers, commercial construction, semiconductors, heavy civil infrastructure, and high-risk industries nationwide. By valuing and compensating our people fairly, we deliver stability, accountability, and results that keep projects safe and successful.
                   </p>
                   <p>
                     We provide safety oversight as an owner&apos;s representative and support general contractors with safety coordination across their trade partners. Our approach is built on coaching: we work alongside crews and contractors, not against them, so every project stays safe and on schedule.

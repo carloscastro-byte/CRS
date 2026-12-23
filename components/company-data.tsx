@@ -26,7 +26,7 @@ export const pscCodes = [
 
 const markets = [
   { icon: Landmark, label: "Federal and military facilities" },
-  { icon: Server, label: "Mission-critical and air-gapped data centers" },
+  { icon: Server, label: "Mission-critical data centers" },
   { icon: Cpu, label: "Semiconductor facilities" },
   { icon: Building2, label: "Commercial and large-scale construction" },
   { icon: Factory, label: "Civil infrastructure, industrial, and energy" },
