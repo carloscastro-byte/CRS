@@ -81,7 +81,7 @@ export default function AboutPage() {
                 <span className="text-accent">Driven by Safety.</span>
               </h1>
               <p className="text-lg text-primary-foreground/90 leading-relaxed">
-                Controlled Risk Services (CRS) is an environmental health and safety (EHS), risk management, and construction management firm. We give owners, agencies, and general contractors independent safety oversight and project support that controls risk without slowing productive work, protecting people while keeping projects on schedule and within budget.
+                Controlled Risk Services (CRS) is an environmental health and safety (EHS), risk management, and construction management firm. We give owners, general contractors, and trade partners independent safety oversight and project support that controls risk without slowing productive work, protecting people while keeping projects on schedule and within budget.
               </p>
             </motion.div>
           </div>

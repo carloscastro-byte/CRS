@@ -99,9 +99,9 @@ export default function HomePage() {
         <section className="pt-[68px] lg:pt-[84px] bg-[#0a1628]">
           <Image
             src="/crs-banner.jpg"
-            alt="Controlled Risk Services LLC: Integrity, Protection, Excellence"
-            width={2056}
-            height={765}
+            alt="Controlled Risk Services LLC: Integrity, Protection, Excellence. Construction Safety Oversight"
+            width={3072}
+            height={1144}
             priority
             sizes="100vw"
             className="w-full h-auto"
@@ -200,7 +200,7 @@ export default function HomePage() {
                   transition={{ delay: 0.35 }}
                   className="text-[#8ba3c7] text-lg mb-10 leading-relaxed max-w-lg"
                 >
-                  Independent EHS oversight, risk management, and construction management for owners, agencies, and general contractors. We protect people while keeping projects on schedule and within budget.
+                  Independent EHS oversight, risk management, and construction management for owners, general contractors, and trade partners. We protect people while keeping projects on schedule and within budget.
                 </motion.p>
                 
                 <motion.div 
@@ -371,7 +371,7 @@ export default function HomePage() {
               viewport={{ once: true }}
               className="text-[#8ba3c7] max-w-2xl mb-16"
             >
-              CRS is an environmental health and safety (EHS), risk management, and construction management firm. We give owners, agencies, and general contractors independent safety oversight and project support that controls risk without slowing productive work, protecting people while keeping projects on schedule and within budget.
+              CRS is an environmental health and safety (EHS), risk management, and construction management firm. We give owners, general contractors, and trade partners independent safety oversight and project support that controls risk without slowing productive work, protecting people while keeping projects on schedule and within budget.
             </motion.p>
 
             <div className="grid md:grid-cols-2 gap-6">
