@@ -21,7 +21,7 @@ const jetbrainsMono = JetBrains_Mono({
 const siteUrl = new URL('https://controlled-risk-services.vercel.app')
 const siteTitle = 'CRS | Controlled Risk Services LLC'
 const siteDescription =
-  'Construction safety, risk governance, and project controls support for industrial, infrastructure, and mission-critical work.'
+  'EHS, risk management, and construction management firm providing owners, agencies, and general contractors independent safety oversight that protects people and keeps projects on schedule and within budget.'
 const socialImageAlt = 'Controlled Risk Services LLC social preview'
 
 export const metadata: Metadata = {

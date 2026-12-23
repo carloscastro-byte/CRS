@@ -43,11 +43,18 @@ const contactInfo = [
 
 const services = [
   "Safety Consultant SME",
-  "Construction Manager",
-  "Cost Manager",
+  "Safety Manager",
   "Field Safety Professional",
-  "Safety Program Assessment",
-  "Incident Investigation",
+  "Industrial Hygiene",
+  "Bilingual Safety Services",
+  "Behavior-Based Safety",
+  "Incident Investigation & Root Cause Analysis",
+  "Regulatory Compliance Support",
+  "Site Safety Assessments",
+  "Safety Program Development",
+  "OSHA & Safety Training",
+  "Training Record Management",
+  "Site Safety Plans",
   "Staffing Solutions",
   "Other",
 ]

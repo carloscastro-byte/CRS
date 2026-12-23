@@ -9,17 +9,58 @@ import {
   ClipboardCheck, 
   HardHat, 
   ArrowRight,
-  Zap,
-  Settings,
+  FlaskConical,
+  GraduationCap,
   FileSearch,
   AlertTriangle,
   CheckCircle2,
-  Languages
+  Languages,
+  Brain,
+  Scale,
+  FileText,
+  QrCode,
+  Flame,
+  Building2,
+  Award
 } from "lucide-react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
+
+const coreCompetencies = [
+  {
+    icon: Shield,
+    text: "Safety governance and owner's-representative EHS oversight across multiple contractors, with documented non-conformance tracking and closeout",
+  },
+  {
+    icon: HardHat,
+    text: "Field safety professionals and Site Safety and Health Officers (SSHO) working to OSHA, NFPA, USACE EM 385-1-1, client, and site requirements",
+  },
+  {
+    icon: FileSearch,
+    text: "Safety program assessments, audits, and incident investigations, including root-cause analysis and corrective-action plans",
+  },
+  {
+    icon: Building2,
+    text: "Construction management and owner's representative services, including project controls, cost management, and scheduling",
+  },
+  {
+    icon: ClipboardCheck,
+    text: "Quality assurance documentation and construction quality management support",
+  },
+  {
+    icon: Flame,
+    text: "Fire marshals, fire watch, confined-space attendants, and heavy-equipment spotters",
+  },
+  {
+    icon: GraduationCap,
+    text: "Regulatory compliance support and safety training delivery",
+  },
+]
+
+const oshaTraining = ["OSHA 30", "OSHA 510", "OSHA 500"]
+const bcspCertifications = ["CHST", "STSC", "ASP", "CSP", "SMP", "SMS"]
 
 const mainServices = [
   {
@@ -35,35 +76,36 @@ const mainServices = [
   },
   {
     icon: HardHat,
-    title: "Construction Manager",
-    description: "At Controlled Risk Services, we provide expert Construction Managers to ensure your project runs smoothly and safely. Partner with us to access the right expertise and tackle any challenges—your success is our priority.",
+    title: "Safety Manager",
+    description: "Our Safety Managers lead your project's entire safety program, from planning through closeout. They coordinate with project leadership and subcontractors to keep every crew aligned on one standard of safety.",
     features: [
-      "Project oversight and coordination",
-      "Quality assurance management",
-      "Schedule optimization",
-      "Stakeholder communication",
-    ],
-  },
-  {
-    icon: ClipboardCheck,
-    title: "Cost Manager",
-    description: "Our cost manager is dedicated to maintaining current budgets and ensuring that we prioritize staying within financial limits. Their expertise helps us make informed decisions that align with our financial goals.",
-    features: [
-      "Budget development and tracking",
-      "Cost forecasting and analysis",
-      "Value engineering support",
-      "Financial reporting",
+      "Site-wide safety program leadership",
+      "Subcontractor safety coordination",
+      "Safety metrics and reporting",
+      "Regulatory and client compliance oversight",
     ],
   },
   {
     icon: Users,
     title: "Field Safety Professional",
-    description: "Our field safety professionals provide real-time monitoring and immediate response to safety concerns on your job site. They work alongside your team to maintain a culture of safety every day.",
+    description: "Our field safety professionals and Site Safety and Health Officers (SSHO) provide real-time monitoring and immediate response to safety concerns on your job site, working to OSHA, NFPA, USACE EM 385-1-1, client, and site requirements.",
     features: [
+      "Site Safety and Health Officers (SSHO)",
       "Daily safety inspections",
       "Safety meeting facilitation",
       "Incident response coordination",
       "Worker safety training",
+    ],
+  },
+  {
+    icon: FlaskConical,
+    title: "Industrial Hygiene",
+    description: "We identify, measure, and control workplace exposures that put long-term worker health at risk. Our industrial hygiene services help you meet exposure limits and protect your crews from hazards they can't always see.",
+    features: [
+      "Air quality and exposure monitoring",
+      "Silica, noise, and chemical assessments",
+      "Respiratory protection programs",
+      "Exposure control recommendations",
     ],
   },
   {
@@ -81,31 +123,51 @@ const mainServices = [
 
 const additionalServices = [
   {
-    icon: FileSearch,
-    title: "Safety Program Assessment",
-    description: "Comprehensive evaluation of your existing safety programs to identify gaps and opportunities for improvement.",
+    icon: Brain,
+    title: "Behavior-Based Safety",
+    description: "We apply behavioral science to spot the at-risk habits behind incidents, then use coaching and positive feedback loops to build safe behavior that sticks.",
   },
   {
     icon: AlertTriangle,
-    title: "Incident Investigation",
-    description: "Thorough investigation of workplace incidents with detailed reporting and corrective action recommendations.",
+    title: "Incident Investigation & Root Cause Analysis",
+    description: "Evidence collection, witness interviews, and data analysis to find the true root cause of injuries and near-misses, with corrective actions that fix the system, not just the symptom.",
   },
   {
-    icon: Settings,
-    title: "Organizational Audits",
-    description: "In-depth audits of your safety organization, processes, and documentation for compliance and efficiency.",
+    icon: Scale,
+    title: "Regulatory Compliance Support",
+    description: "Compliance reviews, documentation checks, and corrective action plans to help you meet OSHA, MSHA, and local safety standards.",
   },
   {
-    icon: Zap,
-    title: "Emergency Response Planning",
-    description: "Development and implementation of emergency response plans tailored to your specific operations.",
+    icon: FileSearch,
+    title: "Site Safety Assessments",
+    description: "In-depth job site evaluations that identify hazards, test your safety controls, and deliver clear reports with prioritized recommendations.",
+  },
+  {
+    icon: FileText,
+    title: "Safety Program Development",
+    description: "Custom safety policies and procedures built around your operations, rolled out through training and regular program reviews.",
+  },
+  {
+    icon: GraduationCap,
+    title: "OSHA & Safety Training",
+    description: "OSHA 10 and 30-hour courses plus hands-on, job-specific training built on adult learning principles so crews retain and apply what they learn.",
+  },
+  {
+    icon: QrCode,
+    title: "Training Record Management",
+    description: "A mobile-friendly platform to organize training records by company or project, track certificates, get expiration alerts, and verify credentials in the field by QR code.",
+  },
+  {
+    icon: ClipboardCheck,
+    title: "Site Safety Plans",
+    description: "Site-specific safety plans built around your project's scope, hazards, and client and regulatory requirements.",
   },
 ]
 
 const specialties = [
-  "Fire Marshall Services",
+  "Fire Marshal Services",
   "Fire Watch Personnel",
-  "Flaggers & Spotters",
+  "Flaggers & Heavy-Equipment Spotters",
   "Confined Space Attendants",
   "Safety Auditors",
   "Electrical Engineers",
@@ -132,8 +194,82 @@ export default function ServicesPage() {
                 <span className="text-accent">Solutions for Every Project</span>
               </h1>
               <p className="text-lg text-primary-foreground/90 leading-relaxed">
-                From safety consulting to full project management, we deliver customized solutions that protect your team and keep your projects on track.
+                From safety consulting and training to on-site safety leadership, we deliver customized solutions that protect your team and keep your projects on track.
               </p>
+            </motion.div>
+          </div>
+        </section>
+
+        {/* Core Competencies */}
+        <section className="py-24 bg-secondary">
+          <div className="container mx-auto px-6">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="max-w-2xl mb-12"
+            >
+              <p className="text-accent font-medium mb-4 tracking-wide">CORE COMPETENCIES</p>
+              <h2 className="text-3xl md:text-4xl font-serif font-bold text-foreground text-balance">
+                What CRS Brings to Every Project
+              </h2>
+            </motion.div>
+
+            <ul className="grid md:grid-cols-2 gap-4 mb-12">
+              {coreCompetencies.map((item, index) => (
+                <motion.li
+                  key={item.text}
+                  initial={{ opacity: 0, y: 12 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ delay: index * 0.05 }}
+                  className="flex items-start gap-4 rounded-xl bg-card p-5"
+                >
+                  <div className="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center shrink-0">
+                    <item.icon className="w-5 h-5 text-accent" aria-hidden="true" />
+                  </div>
+                  <span className="text-foreground leading-relaxed">{item.text}</span>
+                </motion.li>
+              ))}
+            </ul>
+
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              className="rounded-2xl border border-accent/30 bg-card p-8 flex flex-col lg:flex-row gap-8"
+            >
+              <div className="flex items-start gap-4 lg:w-1/2">
+                <Award className="w-8 h-8 text-accent shrink-0" aria-hidden="true" />
+                <div className="flex flex-col gap-3">
+                  <h3 className="text-xl font-serif font-bold text-foreground">Credentialed Safety Personnel</h3>
+                  <p className="text-muted-foreground leading-relaxed">
+                    All CRS safety personnel hold OSHA 30, OSHA 510, or OSHA 500 training, along with Board of Certified Safety Professionals (BCSP) certifications. Credentials are matched to each project&apos;s requirements and submitted for client approval before mobilization.
+                  </p>
+                </div>
+              </div>
+              <div className="flex flex-col gap-6 lg:w-1/2">
+                <div className="flex flex-col gap-3">
+                  <p className="text-sm font-medium tracking-wide text-accent">OSHA TRAINING</p>
+                  <div className="flex flex-wrap gap-2">
+                    {oshaTraining.map((item) => (
+                      <span key={item} className="rounded-md bg-primary px-3 py-1.5 font-mono text-sm text-primary-foreground">
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+                <div className="flex flex-col gap-3">
+                  <p className="text-sm font-medium tracking-wide text-accent">BCSP CERTIFICATIONS</p>
+                  <div className="flex flex-wrap gap-2">
+                    {bcspCertifications.map((item) => (
+                      <span key={item} className="rounded-md bg-primary px-3 py-1.5 font-mono text-sm text-primary-foreground">
+                        {item}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              </div>
             </motion.div>
           </div>
         </section>
@@ -263,7 +399,7 @@ export default function ServicesPage() {
                   We provide qualified professionals for every role on your job site. Our team members are fully certified, experienced, and committed to maintaining the highest safety standards.
                 </p>
                 <p className="text-primary-foreground/80 mb-8 leading-relaxed">
-                  Whether you need short-term support or long-term staffing solutions, CRS delivers reliable professionals who integrate seamlessly with your team.
+                  Our flexible workforce solutions scale with you: augmented staffing covers short-term projects and fluctuating workloads, while our direct-hire program helps you bring top safety talent onto your team full time.
                 </p>
                 <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
                   <Link href="/contact">

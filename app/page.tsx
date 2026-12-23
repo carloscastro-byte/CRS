@@ -31,15 +31,15 @@ const services = [
   },
   {
     icon: HardHat,
-    title: "Construction Manager",
-    description: "Expert managers ensuring projects run smoothly and safely, tackling challenges with precision.",
-    tags: ["PROJECT MGMT", "COORDINATION"],
+    title: "Safety Manager",
+    description: "Dedicated leaders running your project's safety program and keeping every crew aligned.",
+    tags: ["LEADERSHIP", "COORDINATION"],
   },
   {
     icon: ClipboardCheck,
-    title: "Cost Manager",
-    description: "Dedicated professionals maintaining budgets without compromising quality or safety.",
-    tags: ["BUDGETING", "FINANCIAL"],
+    title: "Site Safety Plans",
+    description: "Site-specific safety plans built around your project's scope, hazards, and requirements.",
+    tags: ["PLANNING", "COMPLIANCE"],
   },
   {
     icon: Users,
@@ -173,12 +173,11 @@ export default function HomePage() {
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ delay: 0.2 }}
                 >
-                  <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-2 leading-[1.1] tracking-tight">
-                    <span className="text-metallic">CONTROLLED</span>
-                  </h1>
-                  <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-4 leading-[1.1] tracking-tight">
-                    <span className="text-[#c41e3a]">RISK</span>{" "}
-                    <span className="text-metallic">SERVICES</span>
+                  <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold mb-4 leading-[1.1] tracking-tight text-balance">
+                    <span className="block text-metallic">
+                      CONTROL THE <span className="text-[#c41e3a]">RISK.</span>
+                    </span>
+                    <span className="block text-metallic">KEEP THE WORK MOVING.</span>
                   </h1>
                 </motion.div>
                 
@@ -201,7 +200,7 @@ export default function HomePage() {
                   transition={{ delay: 0.35 }}
                   className="text-[#8ba3c7] text-lg mb-10 leading-relaxed max-w-lg"
                 >
-                  We deliver comprehensive safety solutions with executive-level governance, data-driven management, and measurable outcomes. Proudly serving America&apos;s construction and industrial sectors.
+                  Independent EHS oversight, risk management, and construction management for owners, agencies, and general contractors. We protect people while keeping projects on schedule and within budget.
                 </motion.p>
                 
                 <motion.div 
@@ -372,7 +371,7 @@ export default function HomePage() {
               viewport={{ once: true }}
               className="text-[#8ba3c7] max-w-2xl mb-16"
             >
-              We deliver customized risk management solutions tailored to your operational needs, ensuring protection, compliance, and peace of mind for American businesses.
+              CRS is an environmental health and safety (EHS), risk management, and construction management firm. We give owners, agencies, and general contractors independent safety oversight and project support that controls risk without slowing productive work, protecting people while keeping projects on schedule and within budget.
             </motion.p>
 
             <div className="grid md:grid-cols-2 gap-6">
@@ -483,8 +482,8 @@ export default function HomePage() {
               >
                 <div className="aspect-[4/3] relative border-2 border-[#1e3a5f] overflow-hidden">
                   <Image
-                    src="/about-team.jpg"
-                    alt="CRS Safety team"
+src="/about-team-site.png"
+                  alt="Three CRS safety professionals in hard hats and high-visibility vests reviewing a tablet on a construction site"
                     fill
                     className="object-cover"
                   />
