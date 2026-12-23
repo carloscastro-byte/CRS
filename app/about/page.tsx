@@ -6,6 +6,7 @@ import { motion } from "framer-motion"
 import { CheckCircle2, ArrowRight, Target, Eye, Heart } from "lucide-react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
+import { CompanyData } from "@/components/company-data"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 
@@ -269,6 +270,8 @@ src="/about-team-site.png"
             </div>
           </div>
         </section>
+
+        <CompanyData />
 
         {/* CTA Section */}
         <section className="py-24 bg-background">
