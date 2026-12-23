@@ -31,15 +31,15 @@ const services = [
   },
   {
     icon: HardHat,
-    title: "Construction Manager",
-    description: "Expert managers ensuring projects run smoothly and safely, tackling challenges with precision.",
-    tags: ["PROJECT MGMT", "COORDINATION"],
+    title: "Safety Manager",
+    description: "Dedicated leaders running your project's safety program and keeping every crew aligned.",
+    tags: ["LEADERSHIP", "COORDINATION"],
   },
   {
     icon: ClipboardCheck,
-    title: "Cost Manager",
-    description: "Dedicated professionals maintaining budgets without compromising quality or safety.",
-    tags: ["BUDGETING", "FINANCIAL"],
+    title: "Site Safety Plans",
+    description: "Site-specific safety plans built around your project's scope, hazards, and requirements.",
+    tags: ["PLANNING", "COMPLIANCE"],
   },
   {
     icon: Users,

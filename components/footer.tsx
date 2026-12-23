@@ -12,8 +12,8 @@ const footerLinks = {
   ],
   services: [
     { name: "Safety Consultant SME", href: "/services" },
-    { name: "Construction Manager", href: "/services" },
-    { name: "Cost Manager", href: "/services" },
+    { name: "Safety Manager", href: "/services" },
+    { name: "Industrial Hygiene", href: "/services" },
     { name: "Field Safety Professional", href: "/services" },
     { name: "Bilingual Safety Services", href: "/services" },
   ],

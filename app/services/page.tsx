@@ -9,12 +9,16 @@ import {
   ClipboardCheck, 
   HardHat, 
   ArrowRight,
-  Zap,
-  Settings,
+  FlaskConical,
+  GraduationCap,
   FileSearch,
   AlertTriangle,
   CheckCircle2,
-  Languages
+  Languages,
+  Brain,
+  Scale,
+  FileText,
+  QrCode
 } from "lucide-react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
@@ -35,24 +39,13 @@ const mainServices = [
   },
   {
     icon: HardHat,
-    title: "Construction Manager",
-    description: "At Controlled Risk Services, we provide expert Construction Managers to ensure your project runs smoothly and safely. Partner with us to access the right expertise and tackle any challenges—your success is our priority.",
+    title: "Safety Manager",
+    description: "Our Safety Managers lead your project's entire safety program, from planning through closeout. They coordinate with project leadership and subcontractors to keep every crew aligned on one standard of safety.",
     features: [
-      "Project oversight and coordination",
-      "Quality assurance management",
-      "Schedule optimization",
-      "Stakeholder communication",
-    ],
-  },
-  {
-    icon: ClipboardCheck,
-    title: "Cost Manager",
-    description: "Our cost manager is dedicated to maintaining current budgets and ensuring that we prioritize staying within financial limits. Their expertise helps us make informed decisions that align with our financial goals.",
-    features: [
-      "Budget development and tracking",
-      "Cost forecasting and analysis",
-      "Value engineering support",
-      "Financial reporting",
+      "Site-wide safety program leadership",
+      "Subcontractor safety coordination",
+      "Safety metrics and reporting",
+      "Regulatory and client compliance oversight",
     ],
   },
   {
@@ -64,6 +57,17 @@ const mainServices = [
       "Safety meeting facilitation",
       "Incident response coordination",
       "Worker safety training",
+    ],
+  },
+  {
+    icon: FlaskConical,
+    title: "Industrial Hygiene",
+    description: "We identify, measure, and control workplace exposures that put long-term worker health at risk. Our industrial hygiene services help you meet exposure limits and protect your crews from hazards they can't always see.",
+    features: [
+      "Air quality and exposure monitoring",
+      "Silica, noise, and chemical assessments",
+      "Respiratory protection programs",
+      "Exposure control recommendations",
     ],
   },
   {
@@ -81,24 +85,44 @@ const mainServices = [
 
 const additionalServices = [
   {
-    icon: FileSearch,
-    title: "Safety Program Assessment",
-    description: "Comprehensive evaluation of your existing safety programs to identify gaps and opportunities for improvement.",
+    icon: Brain,
+    title: "Behavior-Based Safety",
+    description: "We apply behavioral science to spot the at-risk habits behind incidents, then use coaching and positive feedback loops to build safe behavior that sticks.",
   },
   {
     icon: AlertTriangle,
-    title: "Incident Investigation",
-    description: "Thorough investigation of workplace incidents with detailed reporting and corrective action recommendations.",
+    title: "Incident Investigation & Root Cause Analysis",
+    description: "Evidence collection, witness interviews, and data analysis to find the true root cause of injuries and near-misses, with corrective actions that fix the system, not just the symptom.",
   },
   {
-    icon: Settings,
-    title: "Organizational Audits",
-    description: "In-depth audits of your safety organization, processes, and documentation for compliance and efficiency.",
+    icon: Scale,
+    title: "Regulatory Compliance Support",
+    description: "Compliance reviews, documentation checks, and corrective action plans to help you meet OSHA, MSHA, and local safety standards.",
   },
   {
-    icon: Zap,
-    title: "Emergency Response Planning",
-    description: "Development and implementation of emergency response plans tailored to your specific operations.",
+    icon: FileSearch,
+    title: "Site Safety Assessments",
+    description: "In-depth job site evaluations that identify hazards, test your safety controls, and deliver clear reports with prioritized recommendations.",
+  },
+  {
+    icon: FileText,
+    title: "Safety Program Development",
+    description: "Custom safety policies and procedures built around your operations, rolled out through training and regular program reviews.",
+  },
+  {
+    icon: GraduationCap,
+    title: "OSHA & Safety Training",
+    description: "OSHA 10 and 30-hour courses plus hands-on, job-specific training built on adult learning principles so crews retain and apply what they learn.",
+  },
+  {
+    icon: QrCode,
+    title: "Training Record Management",
+    description: "A mobile-friendly platform to organize training records by company or project, track certificates, get expiration alerts, and verify credentials in the field by QR code.",
+  },
+  {
+    icon: ClipboardCheck,
+    title: "Site Safety Plans",
+    description: "Site-specific safety plans built around your project's scope, hazards, and client and regulatory requirements.",
   },
 ]
 
@@ -132,7 +156,7 @@ export default function ServicesPage() {
                 <span className="text-accent">Solutions for Every Project</span>
               </h1>
               <p className="text-lg text-primary-foreground/90 leading-relaxed">
-                From safety consulting to full project management, we deliver customized solutions that protect your team and keep your projects on track.
+                From safety consulting and training to on-site safety leadership, we deliver customized solutions that protect your team and keep your projects on track.
               </p>
             </motion.div>
           </div>
@@ -263,7 +287,7 @@ export default function ServicesPage() {
                   We provide qualified professionals for every role on your job site. Our team members are fully certified, experienced, and committed to maintaining the highest safety standards.
                 </p>
                 <p className="text-primary-foreground/80 mb-8 leading-relaxed">
-                  Whether you need short-term support or long-term staffing solutions, CRS delivers reliable professionals who integrate seamlessly with your team.
+                  Our flexible workforce solutions scale with you: augmented staffing covers short-term projects and fluctuating workloads, while our direct-hire program helps you bring top safety talent onto your team full time.
                 </p>
                 <Button asChild className="bg-accent text-accent-foreground hover:bg-accent/90">
                   <Link href="/contact">
