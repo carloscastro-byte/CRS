@@ -1,4 +1,20 @@
-import { pgTable, text, timestamp, boolean, serial, integer, date } from 'drizzle-orm/pg-core'
+import { pgTable, text, timestamp, boolean, serial, integer, date, jsonb } from 'drizzle-orm/pg-core'
+
+// --- Credential practice exam attempts
+
+export type DomainScore = { d: number; correct: number; total: number }
+
+export const examAttempts = pgTable('exam_attempts', {
+  id: serial('id').primaryKey(),
+  userId: text('userId').notNull(),
+  exam: text('exam').notNull(),
+  correct: integer('correct').notNull(),
+  total: integer('total').notNull(),
+  fullExam: boolean('fullExam').notNull(),
+  domainScores: jsonb('domainScores').$type<DomainScore[]>().notNull(),
+  durationSec: integer('durationSec'),
+  createdAt: timestamp('createdAt').notNull().defaultNow(),
+})
 
 // --- Better Auth required tables (camelCase columns match Better Auth defaults)
 

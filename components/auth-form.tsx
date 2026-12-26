@@ -9,7 +9,7 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 
-export function AuthForm({ mode }: { mode: 'sign-in' | 'sign-up' }) {
+export function AuthForm({ mode, redirectTo = '/training' }: { mode: 'sign-in' | 'sign-up'; redirectTo?: string }) {
   const router = useRouter()
   const [error, setError] = useState<string | null>(null)
   const [loading, setLoading] = useState(false)
@@ -32,7 +32,7 @@ export function AuthForm({ mode }: { mode: 'sign-in' | 'sign-up' }) {
       setError(isSignUp ? 'We could not create that account. Try a different email.' : 'Email or password is incorrect.')
       return
     }
-    router.push('/training')
+    router.push(redirectTo)
     router.refresh()
   }
 
@@ -83,7 +83,9 @@ export function AuthForm({ mode }: { mode: 'sign-in' | 'sign-up' }) {
 
         <p className="text-sm text-muted-foreground text-center">
           {isSignUp ? 'Already have an account? ' : 'Need an account? '}
-          <Link href={isSignUp ? '/sign-in' : '/sign-up'} className="text-foreground font-medium underline underline-offset-4">
+          <Link
+            href={`${isSignUp ? '/sign-in' : '/sign-up'}${redirectTo !== '/training' ? `?next=${encodeURIComponent(redirectTo)}` : ''}`}
+            className="text-foreground font-medium underline underline-offset-4">
             {isSignUp ? 'Sign in' : 'Create one'}
           </Link>
         </p>
