@@ -7,6 +7,7 @@ import { Footer } from '@/components/footer'
 import { ExamGate } from '@/components/exams/exam-gate'
 import { ExamRunner } from '@/components/exams/exam-runner'
 import { ExamProtection } from '@/components/exams/exam-protection'
+import { DomainHistory } from '@/components/exams/domain-history'
 
 export const dynamic = 'force-dynamic'
 
@@ -42,6 +43,10 @@ export default async function ExamPage({ params }: { params: Promise<{ slug: str
             kept on this device until you submit.
           </p>
         </div>
+
+        {access.status === 'ok' && (
+          <DomainHistory userId={access.userId} slug={exam.slug} domains={exam.domains} practiceGoal={PRACTICE_GOAL} />
+        )}
 
         {access.status === 'ok' ? (
           <ExamProtection email={access.email}>

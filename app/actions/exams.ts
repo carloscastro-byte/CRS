@@ -62,6 +62,7 @@ export async function submitExam(input: unknown): Promise<GradeResult> {
   })
 
   revalidatePath('/training/credentials')
+  revalidatePath(`/training/credentials/${exam.slug}`)
 
   return {
     ok: true,
