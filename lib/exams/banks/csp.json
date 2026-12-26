@@ -1,0 +1,2602 @@
+[
+ {
+  "n": 1,
+  "d": 1,
+  "q": "Two components in series have reliabilities of 0.90 and 0.95. What is the system reliability?",
+  "o": [
+   "0.995",
+   "0.925",
+   "0.855",
+   "0.950"
+  ],
+  "a": "C",
+  "ref": "Series reliability: R = R1 x R2"
+ },
+ {
+  "n": 2,
+  "d": 1,
+  "q": "Two redundant pumps run in parallel, each with a reliability of 0.90. What is the system reliability?",
+  "o": [
+   "0.99",
+   "0.81",
+   "0.90",
+   "0.95"
+  ],
+  "a": "A",
+  "ref": "Parallel reliability: R = 1 - (1 - R1)(1 - R2)"
+ },
+ {
+  "n": 3,
+  "d": 4,
+  "q": "In a fault tree, how do you combine independent input probabilities at an AND gate?",
+  "o": [
+   "Add them",
+   "Take the largest one",
+   "Average them",
+   "Multiply them"
+  ],
+  "a": "D",
+  "ref": "Fault tree analysis"
+ },
+ {
+  "n": 4,
+  "d": 2,
+  "q": "In an FMEA, the risk priority number (RPN) is calculated as:",
+  "o": [
+   "Severity + Occurrence + Detection",
+   "Severity x Occurrence x Detection",
+   "Probability x Exposure",
+   "Severity / Detection"
+  ],
+  "a": "B",
+  "ref": "FMEA (AIAG/SAE J1739)"
+ },
+ {
+  "n": 5,
+  "d": 4,
+  "q": "Under OSHA PSM, how often must a process hazard analysis be updated and revalidated?",
+  "o": [
+   "Every year",
+   "Every 3 years",
+   "Every 5 years",
+   "Every 10 years"
+  ],
+  "a": "C",
+  "ref": "1910.119(e)(6)"
+ },
+ {
+  "n": 6,
+  "d": 4,
+  "q": "Under PSM, when must management of change procedures be applied?",
+  "o": [
+   "Before changes to process chemicals, technology, equipment, procedures, or facilities, other than replacements in kind",
+   "Only after an incident",
+   "Only for permanent changes over $10,000",
+   "Only to new construction"
+  ],
+  "a": "A",
+  "ref": "1910.119(l)"
+ },
+ {
+  "n": 7,
+  "d": 4,
+  "q": "Which hazard analysis method uses guide words such as \"no,\" \"more,\" and \"less\" applied to process parameters?",
+  "o": [
+   "What-if checklist",
+   "FMEA",
+   "Fault tree",
+   "HAZOP"
+  ],
+  "a": "D",
+  "ref": "IEC 61882"
+ },
+ {
+  "n": 8,
+  "d": 2,
+  "q": "A $50,000 engineering control saves $20,000 a year. What is the simple payback period?",
+  "o": [
+   "2 years",
+   "2.5 years",
+   "4 years",
+   "0.4 years"
+  ],
+  "a": "B",
+  "ref": "Payback = cost / annual savings"
+ },
+ {
+  "n": 9,
+  "d": 5,
+  "q": "Air moves at 1,000 fpm through a duct with a 2 sq ft cross-section. What is the flow rate?",
+  "o": [
+   "500 cfm",
+   "1,000 cfm",
+   "2,000 cfm",
+   "4,000 cfm"
+  ],
+  "a": "C",
+  "ref": "Q = V x A"
+ },
+ {
+  "n": 10,
+  "d": 5,
+  "q": "Dilution ventilation is best suited for contaminants that:",
+  "o": [
+   "Have low toxicity and are released at a fairly uniform rate",
+   "Are highly toxic",
+   "Come from a single fixed point source",
+   "Are heavy particulates"
+  ],
+  "a": "A",
+  "ref": "ACGIH Industrial Ventilation manual"
+ },
+ {
+  "n": 11,
+  "d": 5,
+  "q": "A gamma source reads 100 mR/hr at 1 ft. What would you expect at 2 ft?",
+  "o": [
+   "50 mR/hr",
+   "200 mR/hr",
+   "12.5 mR/hr",
+   "25 mR/hr"
+  ],
+  "a": "D",
+  "ref": "Inverse square law"
+ },
+ {
+  "n": 12,
+  "d": 5,
+  "q": "One half-value layer of shielding reduces radiation intensity by:",
+  "o": [
+   "10%",
+   "50%",
+   "90%",
+   "25%"
+  ],
+  "a": "B",
+  "ref": "Radiation shielding principles"
+ },
+ {
+  "n": 13,
+  "d": 6,
+  "q": "Which part of the OS&H Act requires employers to keep the workplace free of recognized serious hazards when no specific standard applies?",
+  "o": [
+   "Section 5(a)(2)",
+   "Section 11(c)",
+   "Section 5(a)(1), the General Duty Clause",
+   "Section 8(a)"
+  ],
+  "a": "C",
+  "ref": "OSH Act Section 5(a)(1)"
+ },
+ {
+  "n": 14,
+  "d": 6,
+  "q": "OSHA classifies a violation as willful when the employer:",
+  "o": [
+   "Knowingly violated a requirement or showed plain indifference to employee safety",
+   "Did not know about the hazard",
+   "Had a paperwork error",
+   "Was cited for the same item within 3 years"
+  ],
+  "a": "A",
+  "ref": "OSHA Field Operations Manual, Ch. 4"
+ },
+ {
+  "n": 15,
+  "d": 6,
+  "q": "Which four elements must be proven to establish negligence?",
+  "o": [
+   "Intent, motive, opportunity, harm",
+   "Duty, breach, causation, damages",
+   "Notice, hearing, appeal, penalty",
+   "Hazard, exposure, injury, cost"
+  ],
+  "a": "B",
+  "ref": "Tort law principles"
+ },
+ {
+  "n": 16,
+  "d": 6,
+  "q": "Workers' compensation is generally described as:",
+  "o": [
+   "A fault-based system",
+   "An optional employee benefit",
+   "A federal program run by OSHA",
+   "A no-fault system that is usually the employee's exclusive remedy against the employer"
+  ],
+  "a": "D",
+  "ref": "State workers' compensation statutes"
+ },
+ {
+  "n": 17,
+  "d": 2,
+  "q": "ISO 45001 is built on which improvement cycle?",
+  "o": [
+   "DMAIC",
+   "ADDIE",
+   "Plan-Do-Check-Act",
+   "OODA"
+  ],
+  "a": "C",
+  "ref": "ISO 45001:2018"
+ },
+ {
+  "n": 18,
+  "d": 2,
+  "q": "Which of these is a leading indicator?",
+  "o": [
+   "Number of hazard reports closed on time",
+   "Lost-time injury rate",
+   "Workers' compensation costs",
+   "Fatality count"
+  ],
+  "a": "A",
+  "ref": "ANSI/ASSP Z16.1"
+ },
+ {
+  "n": 19,
+  "d": 3,
+  "q": "In James Reason's error model, a slip is:",
+  "o": [
+   "A deliberate violation",
+   "A planning error from wrong knowledge",
+   "An action that differs from what the person intended",
+   "A memory lapse"
+  ],
+  "a": "C",
+  "ref": "Reason, Human Error (1990)"
+ },
+ {
+  "n": 20,
+  "d": 3,
+  "q": "To make a control reachable by nearly all users, a designer should base the reach distance on:",
+  "o": [
+   "The 50th percentile male",
+   "The 95th percentile male",
+   "The average of all users",
+   "The 5th percentile female"
+  ],
+  "a": "D",
+  "ref": "Anthropometric design principles"
+ },
+ {
+  "n": 21,
+  "d": 4,
+  "q": "A Class A GFCI is designed to trip at a ground-fault current of about:",
+  "o": [
+   "30 mA",
+   "100 mA",
+   "4 to 6 mA",
+   "1 A"
+  ],
+  "a": "C",
+  "ref": "UL 943"
+ },
+ {
+  "n": 22,
+  "d": 4,
+  "q": "Under NFPA 70E, the arc flash boundary is the distance where incident energy equals:",
+  "o": [
+   "1.2 cal/cm2",
+   "4 cal/cm2",
+   "8 cal/cm2",
+   "40 cal/cm2"
+  ],
+  "a": "A",
+  "ref": "NFPA 70E Article 100"
+ },
+ {
+  "n": 23,
+  "d": 4,
+  "q": "In an unheated warehouse that is exposed to freezing, which sprinkler system is typically used?",
+  "o": [
+   "Wet pipe",
+   "Dry pipe",
+   "Deluge only",
+   "Standpipe only"
+  ],
+  "a": "B",
+  "ref": "NFPA 13"
+ },
+ {
+  "n": 24,
+  "d": 5,
+  "q": "Chemical A has an oral LD50 of 50 mg/kg and chemical B has 500 mg/kg. Which is more acutely toxic?",
+  "o": [
+   "Chemical B",
+   "They are equal",
+   "Cannot be determined",
+   "Chemical A"
+  ],
+  "a": "D",
+  "ref": "Toxicology fundamentals"
+ },
+ {
+  "n": 25,
+  "d": 5,
+  "q": "Which law created the Superfund program to clean up abandoned hazardous waste sites?",
+  "o": [
+   "RCRA",
+   "Clean Water Act",
+   "CERCLA",
+   "EPCRA"
+  ],
+  "a": "C",
+  "ref": "42 U.S.C. 9601 et seq."
+ },
+ {
+  "n": 26,
+  "d": 5,
+  "q": "Point-source discharges to U.S. waters are permitted through which program?",
+  "o": [
+   "NPDES",
+   "NESHAP",
+   "TRI",
+   "SPCC"
+  ],
+  "a": "A",
+  "ref": "Clean Water Act Section 402"
+ },
+ {
+  "n": 27,
+  "d": 6,
+  "q": "In Kirkpatrick's model, Level 3 evaluation measures:",
+  "o": [
+   "Reaction",
+   "Learning",
+   "Behavior on the job",
+   "Organizational results"
+  ],
+  "a": "C",
+  "ref": "Kirkpatrick Four Levels"
+ },
+ {
+  "n": 28,
+  "d": 2,
+  "q": "In a risk matrix, risk is usually expressed as a combination of:",
+  "o": [
+   "Cost and schedule",
+   "Likelihood and severity",
+   "Exposure and age",
+   "Frequency and training"
+  ],
+  "a": "B",
+  "ref": "ANSI/ASSP Z590.3, ISO 31000"
+ },
+ {
+  "n": 29,
+  "d": 1,
+  "q": "The mean of 10, 12, 14, 16, and 18 is 14. What is the median?",
+  "o": [
+   "12",
+   "15",
+   "16",
+   "14"
+  ],
+  "a": "D",
+  "ref": "Descriptive statistics"
+ },
+ {
+  "n": 30,
+  "d": 3,
+  "q": "Which display type is best for quickly checking whether a reading is in a normal range?",
+  "o": [
+   "Digital counter",
+   "Moving pointer on a fixed scale with a marked normal zone",
+   "Printed table",
+   "Audible tone only"
+  ],
+  "a": "B",
+  "ref": "Human factors display design"
+ },
+ {
+  "n": 31,
+  "d": 2,
+  "q": "Prevention through Design (PtD) aims to address hazards:",
+  "o": [
+   "After the first incident",
+   "During the annual audit",
+   "Early in design, where controls are most effective and least costly",
+   "Only through PPE selection"
+  ],
+  "a": "C",
+  "ref": "ANSI/ASSP Z590.3"
+ },
+ {
+  "n": 32,
+  "d": 6,
+  "q": "Under OSHA Section 11(c), how long does an employee generally have to file a retaliation complaint?",
+  "o": [
+   "30 days",
+   "90 days",
+   "180 days",
+   "1 year"
+  ],
+  "a": "A",
+  "ref": "29 CFR 1977.15(d)"
+ },
+ {
+  "n": 33,
+  "d": 3,
+  "q": "The human body:",
+  "o": [
+   "Is more capable of coping with heat loss than heat gain.",
+   "Is less capable of coping with heat loss than heat gain.",
+   "Is equally capable of coping with heat loss or heat gain.",
+   "Must not be exposed to environments with potential of heat loss or heat gain."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 1"
+ },
+ {
+  "n": 34,
+  "d": 1,
+  "q": "In the lungs, oxygen can freely pass through the membrane of the:",
+  "o": [
+   "Bronchioles.",
+   "Trachea.",
+   "Pleura.",
+   "Alveoli."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 2"
+ },
+ {
+  "n": 35,
+  "d": 1,
+  "q": "Considering routes of entry through intact skin, the physiochemical properties of a substance can determine the rate of:",
+  "o": [
+   "Absorption.",
+   "Injection.",
+   "Inhalation.",
+   "Ingestion."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 3"
+ },
+ {
+  "n": 36,
+  "d": 1,
+  "q": "Incident frequency distributions that have been turned into graphs are called:",
+  "o": [
+   "Confidence intervals.",
+   "Histograms.",
+   "Pictograms.",
+   "Datagrams."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 4"
+ },
+ {
+  "n": 37,
+  "d": 1,
+  "q": "The goal of sound experimental design in safety research is the elimination of:",
+  "o": [
+   "Uncertainty.",
+   "Conditional probability.",
+   "Randomness.",
+   "Confounded effects."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 5"
+ },
+ {
+  "n": 38,
+  "d": 1,
+  "q": "When considering a Total Case Incident Rate, the numerator of the formula used to calculate the rate is:",
+  "o": [
+   "The number of cases.",
+   "The actual hours worked.",
+   "The number of lost workdays.",
+   "The number of cases involving days away from work, transfer, and work restriction."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 6"
+ },
+ {
+  "n": 39,
+  "d": 6,
+  "q": "A Certified Safety Professional (CSP) must accept responsibility for their continued professional development by acquiring and maintaining competence through continuing education, experience, professional training, and:",
+  "o": [
+   "Monitoring safety websites.",
+   "Keeping current on relevant legal issues.",
+   "Maintaining a presence on social networks.",
+   "Keeping a regular Internet blog."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 7"
+ },
+ {
+  "n": 40,
+  "d": 6,
+  "q": "Voluntary and consensus safety standards:",
+  "o": [
+   "Lose copyright protection.",
+   "May only be published by a single organization.",
+   "Have the force of law.",
+   "May be challenged by disgruntled companies."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 8"
+ },
+ {
+  "n": 41,
+  "d": 4,
+  "q": "Damaged electrical equipment:",
+  "o": [
+   "Should be removed from service.",
+   "Indicates a lack of safety resources.",
+   "Indicates a lack of supervisory accountability.",
+   "Indicates unsafe employee behavior."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 9"
+ },
+ {
+  "n": 42,
+  "d": 4,
+  "q": "A conventional pressure relief valve:",
+  "o": [
+   "Is triggered when the maximum allowable working pressure exceeds the internal pressure.",
+   "Is spring-loaded.",
+   "Utilizes a rupture disk which activates at a specific bursting temperature at a specified pressure.",
+   "Has fixed screws that cannot be adjusted."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 10"
+ },
+ {
+  "n": 43,
+  "d": 4,
+  "q": "Personal Protective Equipment (PPE):",
+  "o": [
+   "Includes back belts for manual handling.",
+   "May be a substitute for feasible engineering noise control technology.",
+   "May be eliminated by engineering controls.",
+   "Is provided at the employee's cost."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 11"
+ },
+ {
+  "n": 44,
+  "d": 4,
+  "q": "Vehicle airbags:",
+  "o": [
+   "Are most effective when the driver is within 5 inches of the steering wheel.",
+   "Are the most important safety device in the vehicle.",
+   "Remain inflated for safety until emergency personnel can disable them.",
+   "Require children under the age of 12 to remain in the back seat."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 12"
+ },
+ {
+  "n": 45,
+  "d": 5,
+  "q": "With respect to pollution prevention, soil columns are classified by:",
+  "o": [
+   "Particle size.",
+   "Mineral content.",
+   "Permeability.",
+   "Organic content."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 13"
+ },
+ {
+  "n": 46,
+  "d": 5,
+  "q": "An environmental Life Cycle Assessment (LCA):",
+  "o": [
+   "Is generally simple and low cost for small firms.",
+   "Isa system of governmental incentives designed to yield environmental benefits.",
+   "Requires governments to develop enforcement-based environmental regulations.",
+   "Isastable procedure with few changes over time."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 14"
+ },
+ {
+  "n": 47,
+  "d": 6,
+  "q": "A CSP works with a large safety and occupational health staff. The CSP has been asked to perform hygiene sampling, even though the CSP has had no formal training or education on sampling. According to the BCSP Code of Ethics, what should the CSP do in this situation?",
+  "o": [
+   "The CSP should perform the sampling but should contact BCSP after completion to verify if an ethics violation occurred.",
+   "The CSP does not have an ethics concern under BCSP professional conduct guidelines and should continue the sampling.",
+   "The CSP should not perform the sampling because doing so may violate the BCSP Code of Ethics.",
+   "The CSP may continue the sampling but should advise the BCSP that a possible ethics violation occurred."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 15"
+ },
+ {
+  "n": 48,
+  "d": 6,
+  "q": "Best practices in Environmental Management-Spill Response include planning, personal protective equipment, mitigation and:",
+  "o": [
+   "'Transformance.",
+   "Spill accountability.",
+   "Restoration.",
+   "Decontamination."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 16"
+ },
+ {
+  "n": 49,
+  "d": 4,
+  "q": "For point sources of airborne contaminants, the preferred type of ventilation is:",
+  "o": [
+   "Local exhaust.",
+   "General area mechanical.",
+   "Natural.",
+   "Local forced."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 17"
+ },
+ {
+  "n": 50,
+  "d": 4,
+  "q": "When considering safety by design during pre-construction planning:",
+  "o": [
+   "Multiple safety requirements should be given equal consideration.",
+   "Controls for some hazards may not be part of facility design.",
+   "Ahazard analysis may not be necessary.",
+   "Safety requirements are negotiable and part of budget tradeoffs."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 18"
+ },
+ {
+  "n": 51,
+  "d": 4,
+  "q": "Approved safety cans for flammable liquids:",
+  "o": [
+   "Are made from metal.",
+   "Have flame arresters.",
+   "Have vented lids.",
+   "Are not required when stored liquids are above their flashpoint."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 19"
+ },
+ {
+  "n": 52,
+  "d": 4,
+  "q": "The estimated airflow volume in an exhaust duct can be computed from the average velocity multiplied by the cross sectional area normal to the flow. If the average velocity of a 6-inch diameter duct is 3,000 fpm, the estimated airflow would be: Q=V*A, Where Q = volumetric flow rate, actual cubic feet per minute (acfm), V= average velocity normal at the cross section, actual feet per minute (afpm), A= the cross-sectional area of duct or hood at the measurement location (ft).",
+  "o": [
+   "750 acfm",
+   "1,080 acfm",
+   "2,352 acfm",
+   "588 acfm"
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 20"
+ },
+ {
+  "n": 53,
+  "d": 6,
+  "q": "Under the theory of Strict Liability in product liability cases, an injured plaintiff:",
+  "o": [
+   "Need not prove negligence.",
+   "Need not prove damages.",
+   "Need not prove causation.",
+   "Need not prove defectiveness."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 21"
+ },
+ {
+  "n": 54,
+  "d": 1,
+  "q": "A key characteristic of an organic chemical is that:",
+  "o": [
+   "It is only found in living things like plants and animals.",
+   "It contains carbon.",
+   "It decomposes rapidly.",
+   "It is pure and comprised of only a single element."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 22"
+ },
+ {
+  "n": 55,
+  "d": 6,
+  "q": "An employee was injured on the job and was sent to an occupational physician who ordered \"no work for three days then return to work without restrictions.\" The employee's disability is called:",
+  "o": [
+   "Permanent Partial Disability.",
+   "Permanent Total Disability.",
+   "Temporary Total Disability.",
+   "'Temporary Partial Disability."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 23"
+ },
+ {
+  "n": 56,
+  "d": 2,
+  "q": "The advantages of conducting self-audits at the department level instead of by corporate health and safety staff include:",
+  "o": [
+   "Corporate staff can learn more from department self-audits than when they conduct the audits.",
+   "Department auditors can be expected to be more objective.",
+   "Department auditors have the incentive to find deficiencies in order to reflect positively on their performance.",
+   "Department auditors can better assess problems they are most familiar with."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 24"
+ },
+ {
+  "n": 57,
+  "d": 4,
+  "q": "Which is a BEST safety practice for using hammers in maintenance or construction activities?",
+  "o": [
+   "Ahammer should never strike another hammer.",
+   "When striking another tool the striking face of the hammer should have a diameter inch smaller than the struck face of the tool.",
+   "Ball peen hammers should only strike nails.",
+   "Achipped or dented hammer should be redressed before it is placed back in service."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 25"
+ },
+ {
+  "n": 58,
+  "d": 6,
+  "q": "Employee unions can impact safety:",
+  "o": [
+   "Negatively when union leaders have a role in safety training.",
+   "Positively when workers have more direct involvement in reducing workplace hazards.",
+   "Positively when employees bargain for safety incentive programs based upon reducing accident rates.",
+   "Negatively when there is insistence for engineering control as a substitute for disciplinary action."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 26"
+ },
+ {
+  "n": 59,
+  "d": 4,
+  "q": "One of the characteristics that defines a confined space is that it:",
+  "o": [
+   "Is designed for continuous human occupancy.",
+   "Must have a hazardous atmosphere.",
+   "Has limited means of entry and exit.",
+   "Requires rescue personnel to be in place prior to entry."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 27"
+ },
+ {
+  "n": 60,
+  "d": 4,
+  "q": "Which is a BEST safety practice when using a portable ladder?",
+  "o": [
+   "Use only one hand when carrying tools while on a ladder.",
+   "The weight of a second person to climb a ladder must not, with the weight of the first person, exceed the load limit of the ladder.",
+   "When using individual section of an extension ladder, make certain the section is on firm footing and secured at the top.",
+   "Do not allow your waist to go any higher than the top rung when reaching up while on a ladder."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 28"
+ },
+ {
+  "n": 61,
+  "d": 2,
+  "q": "Implementing a safety change initiative in a global organization can be difficult because of how different cultures view safety and risk management. One key to success is:",
+  "o": [
+   "Focus more on outcomes and less on processes used to achieve them.",
+   "Document all conversations in case of disputes during the implementation.",
+   "Embed senior corporate managers in all foreign facilities.",
+   "Frequent audits to assure conformance with corporate policies and procedures."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 29"
+ },
+ {
+  "n": 62,
+  "d": 1,
+  "q": "The science of measuring the human body for differences in various physical characteristics is called:",
+  "o": [
+   "Applied Physical Metrics.",
+   "Anthropometry.",
+   "Kinesiology.",
+   "Physiology."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 30"
+ },
+ {
+  "n": 63,
+  "d": 2,
+  "q": "There are two primary methods for reducing the costs of accidents in an organization — prevention (loss control) and financial (cost reduction). Which is a financial method?",
+  "o": [
+   "Risk projection",
+   "Financial risk management",
+   "Risk transfer",
+   "Lagging financial loss controls"
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 31"
+ },
+ {
+  "n": 64,
+  "d": 1,
+  "q": "When examining the distribution of values in a dataset (e.g., the average height of male workers), it is often necessary to determine if the values have any central tendencies. One central tendency is the value that occurs most often in the dataset. In descriptive statistics, this is known as:",
+  "o": [
+   "Medium.",
+   "Mean.",
+   "Midpoint.",
+   "Mode."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 32"
+ },
+ {
+  "n": 65,
+  "d": 2,
+  "q": "Safety professionals sometimes incorrectly use the terms risk and hazard interchangeably. Risk is defined as:",
+  "o": [
+   "A measure of the probability and severity of adverse effects.",
+   "Any workplace condition that can result in injury, death, or property damage.",
+   "Conditions of things.",
+   "Actions or inactions of people."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 33"
+ },
+ {
+  "n": 66,
+  "d": 2,
+  "q": "Failure Modes and Effects Analysis (FMEA) is a:",
+  "o": [
+   "Top down system safety technique.",
+   "Bottom up system safety technique.",
+   "Lateral system safety technique.",
+   "Matrix system safety technique."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 34"
+ },
+ {
+  "n": 67,
+  "d": 2,
+  "q": "The concept of Management Review of a Safety Management System (SMS) (e.g., OHSAS 18000), is to assure the SMS is suitable for the organization's needs, is adequately staffed and resourced, and is:",
+  "o": [
+   "On track to meet financial goals.",
+   "Is clearly understood by all participants.",
+   "Effective at achieving desired results.",
+   "On track to meet implementation deadlines."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 35"
+ },
+ {
+  "n": 68,
+  "d": 4,
+  "q": "The FINAL step in a machine lockout procedure is to:",
+  "o": [
+   "Make sure all emergency stop buttons have been depressed.",
+   "Verbally announce that the machine is now locked-out.",
+   "Release all stored or residual energy sources.",
+   "Verify the isolation of the equipment by operating the machine controls."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 36"
+ },
+ {
+  "n": 69,
+  "d": 4,
+  "q": "You have been asked for advice on how to connect a new point source exhaust duct to a main exhaust dust collection system. To maximize efficiency and minimize turbulence, what is the recommended angle of the wye used to connect the new duct to the existing system?",
+  "o": [
+   "30-60 degrees",
+   "Less than 10 degrees",
+   "15-25 degrees",
+   "70+ degrees"
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 37"
+ },
+ {
+  "n": 70,
+  "d": 5,
+  "q": "The MOST commonly cited violation of environmental regulations is:",
+  "o": [
+   "Improper handling of asbestos.",
+   "Mislabeling chemicals and hazardous waste.",
+   "Waste dumping into oceans, lakes, rivers, and streams.",
+   "Oil spills."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 38"
+ },
+ {
+  "n": 71,
+  "d": 6,
+  "q": "Safety training is often the right solution to a safety issue. Which situation might require a solution other than safety training?",
+  "o": [
+   "When new procedures are implemented",
+   "Newly hired workers during their probationary period",
+   "Worker refuses to follow safety rules",
+   "Highly experienced worker transferring to a new job"
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 39"
+ },
+ {
+  "n": 72,
+  "d": 2,
+  "q": "In companies with superior safety performance records, accountability for safety is firmly assigned to:",
+  "o": [
+   "Production or hourly workers.",
+   "The senior executive level.",
+   "The Board level.",
+   "Line managers at every level."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 40"
+ },
+ {
+  "n": 73,
+  "d": 2,
+  "q": "Leadership styles can be dependent on the situation or team being led. In a situation where the leader is highly accountable for a task but has a distant relationship with the team performing the task, the BEST situational leadership style is:",
+  "o": [
+   "Telling.",
+   "Participating.",
+   "Delegating.",
+   "Selling."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 41"
+ },
+ {
+  "n": 74,
+  "d": 4,
+  "q": "Implementing a job rotation program to limit worker exposure to airborne contaminants is an example of:",
+  "o": [
+   "Engineering control.",
+   "Administrative control.",
+   "Isolation control.",
+   "Substitution control."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 42"
+ },
+ {
+  "n": 75,
+  "d": 4,
+  "q": "The purpose of using bonding conductors when transferring flammable liquids between containers is to:",
+  "o": [
+   "Route all static electrical charges to ground.",
+   "Establish that the type of liquid in each container is identical.",
+   "Equalize electrical charges between the containers.",
+   "Eliminate the need to label both containers with their contents."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 43"
+ },
+ {
+  "n": 76,
+  "d": 4,
+  "q": "There are two primary types of respirators — air filtering and:",
+  "o": [
+   "Half face piece.",
+   "Cartridge.",
+   "Full face piece.",
+   "Air supplying."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 44"
+ },
+ {
+  "n": 77,
+  "d": 4,
+  "q": "The real world noise attenuation provided by hearing protective devices (HPDs) rarely approaches the claims made by manufacturers due to poor fit, poor use practices, and lack of proper storage and maintenance. ANSI S12.6-1997 recognizes these issues and suggests that the manufacturer's Noise Reduction Ratings (NRRs) be de-rated to reflect actual conditions in industrial environments. For over-the-ear earmuff HPDs, ANSI suggests users subtract how much from the published NRR?",
+  "o": [
+   "40%",
+   "30%",
+   "60%",
+   "50%"
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 45"
+ },
+ {
+  "n": 78,
+  "d": 5,
+  "q": "The airborne release of hazardous materials into the surrounding atmosphere can be studied using vapor-cloud dispersion models. The two types of vapor-cloud dispersion models are plume and:",
+  "o": [
+   "Explosion.",
+   "Puff.",
+   "Fast release.",
+   "Sustained release. ;"
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 46"
+ },
+ {
+  "n": 79,
+  "d": 2,
+  "q": "What is the limitation to the effectiveness of using carbon dioxide as an extinguishing agent on flammable liquid fires?",
+  "o": [
+   "It contributes to the depletion of the ozone layer.",
+   "It cannot be used near electrical conductors.",
+   "The fire can reignite when air is reintroduced.",
+   "Larger amounts of agent are needed compared to other extinguishing agents."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 47"
+ },
+ {
+  "n": 80,
+  "d": 4,
+  "q": "ANSI Z136.1-1997 Safe Use of Lasers specifies four classes of laser hazards based on wavelength and output power. A Class 1 laser hazard is:",
+  "o": [
+   "Hazardous when viewing reflected beams only.",
+   "Immediately hazardous to eyes and skin.",
+   "Hazardous only when viewed for long periods of time.",
+   "Non-hazardous unless viewed through magnifiers."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 48"
+ },
+ {
+  "n": 81,
+  "d": 4,
+  "q": "A Ground Fault Circuit Interrupter (GFCD) is an electrical protective device that is designed to:",
+  "o": [
+   "Detect and interrupt low levels of current flow to ground.",
+   "Prevent electrical circuit overloads.",
+   "Detect line-to-line and line-to-ground current leaks.",
+   "Provide high degree of safety in explosive atmospheres."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 49"
+ },
+ {
+  "n": 82,
+  "d": 2,
+  "q": "A safety culture is:",
+  "o": [
+   "Described in negotiated agreements between unionized workers and management.",
+   "The common and generally accepted way people behave in the workplace as it relates to safe practices.",
+   "Determined by the attitude that workers display each day.",
+   "Defined by printed safety rules and posted signs."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 50"
+ },
+ {
+  "n": 83,
+  "d": 2,
+  "q": "OHSAS 18001, Occupational Health and Safety Management System specification is based on a process improvement model developed by Dr. W. Edward Demming and has the following four basic elements:",
+  "o": [
+   "Machine Guarding, Housekeeping, Training, and Risk Assessment",
+   "Training, Inspection, Discipline, and Personal Protective Equipment",
+   "Plan, Do, Check, and Act",
+   "Engineering, Enforcement, Education, and Standard Operating Procedures"
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 51"
+ },
+ {
+  "n": 84,
+  "d": 2,
+  "q": "When presenting justifications for capital budget safety improvements, safety professionals frequently use some type of cost-benefit analysis. Cost-benefit analysis requires that:",
+  "o": [
+   "Entities bearing the costs must be the same as those earning the benefits.",
+   "Projects have at least a 10-year useful life.",
+   "Financial professionals must approve and validate every assumption.",
+   "Project costs and benefits can be reasonably estimated in advance."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 52"
+ },
+ {
+  "n": 85,
+  "d": 2,
+  "q": "In behavior-based safety programs, Antecedent-Behavior-Consequence Analysis is often used to assess why certain behaviors occur or do not occur in the work setting. In terms of consequences, the MOST powerful influences are those that are:",
+  "o": [
+   "Soon, Certain, and Positive.",
+   "Late, Uncertain, and Negative.",
+   "Soon, Uncertain, and Positive.",
+   "Soon, Certain, and Negative."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 53"
+ },
+ {
+  "n": 86,
+  "d": 4,
+  "q": "The FIRST step in developing an Emergency Action Plan is to:",
+  "o": [
+   "Determine a chain of command for managing the emergency.",
+   "Identify the potential emergencies and disasters that might occur.",
+   "Create a cross-functional team to coordinate all activities.",
+   "Decide the most critical business functions that must be restored first."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 54"
+ },
+ {
+  "n": 87,
+  "d": 4,
+  "q": "Elements of an effective progressive discipline program include:",
+  "o": [
+   "Written warning, suspension, report to corporate Human Resources, termination.",
+   "Verbal reprimand, second verbal reprimand, suspension, termination.",
+   "Verbal reprimand, written warning, suspension, termination.",
+   "Suspension, termination."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 55"
+ },
+ {
+  "n": 88,
+  "d": 3,
+  "q": "Which term describes the age-related tendency to lose sensitivity to high-frequency noises?",
+  "o": [
+   "Byssinosis",
+   "Histoplasmosis",
+   "Progressive deafness",
+   "Presbycusis"
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 56"
+ },
+ {
+  "n": 89,
+  "d": 3,
+  "q": "While many factors influence ergonomic issues in the workplace, the five primary ergonomic risk factors include force, repetition, posture, vibration, and:",
+  "o": [
+   "Contact stresses.",
+   "Restricted freedom of movement.",
+   "Ambient lighting.",
+   "Ventilation."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 57"
+ },
+ {
+  "n": 90,
+  "d": 3,
+  "q": "Replacing a hazardous production chemical with one that poses less risk to a worker is an example of a/an:",
+  "o": [
+   "Elimination control.",
+   "Substitution control.",
+   "Engineering control.",
+   "Administrative control."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 58"
+ },
+ {
+  "n": 91,
+  "d": 6,
+  "q": "An effective safety training program must have the following components — be performance based, have an implementation plan, provide a means of measurement, and:",
+  "o": [
+   "Use verbal presentations supported by printed materials.",
+   "Be presented only by specially trained and highly skilled instructors.",
+   "Transfer knowledge and be completed before injuries occur.",
+   "Apply to both individual and group settings."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 59"
+ },
+ {
+  "n": 92,
+  "d": 6,
+  "q": "The FIRST phase in designing a successful a safety training program is to:",
+  "o": [
+   "Arrange a suitable training venue.",
+   "Set program goals.",
+   "Develop training materials.",
+   "Conduct a training needs assessment."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 60"
+ },
+ {
+  "n": 93,
+  "d": 3,
+  "q": "Ionizing radiation is a general term describing charged or uncharged particles that are energetic enough to:",
+  "o": [
+   "Dislodge electrons from the materials they pass through.",
+   "Cause irreversible blindness in unprotected eyes.",
+   "Permanently disrupt or alter cellular DNA.",
+   "Require special licensing and credentials for equipment users."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 61"
+ },
+ {
+  "n": 94,
+  "d": 6,
+  "q": "Safety professionals designing and delivering safety training programs should incorporate essential training principles that include clearly stated objectives, organized and logical content, and:",
+  "o": [
+   "Provide a comfortable training environment.",
+   "Fit the training to individual needs.",
+   "Exaggerate to emphasize the training material's importance.",
+   "Use humor to reinforce the message."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 62"
+ },
+ {
+  "n": 95,
+  "d": 2,
+  "q": "Hazard analyses generally use inductive or deductive methods. Examples of inductive methods include Failure Modes and Effects Analysis (FMEA) and:",
+  "o": [
+   "Management Oversight and Risk Tree (MORT).",
+   "Cost Effectiveness Modeling (CEM).",
+   "Operations Hazard Analysis (OHA).",
+   "Fault Tree Analysis (FTA)."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 63"
+ },
+ {
+  "n": 96,
+  "d": 2,
+  "q": "Job Safety Analysis is a technique to identify task steps, associated hazards, and:",
+  "o": [
+   "Specify the number of employees exposed to each hazard.",
+   "How to prioritize safety program improvement.",
+   "Estimate future incident costs.",
+   "Document safety procedures or controls."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 64"
+ },
+ {
+  "n": 97,
+  "d": 2,
+  "q": "Organizational safety performance can be measured through the use of lagging, current, and leading indicators or metrics. Which is a leading indicator?",
+  "o": [
+   "Percent of employees attending required safety training",
+   "Year over year incident count comparisons",
+   "Workers Compensation Experience Modifier",
+   "Total Recordable Incidence Rate"
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 65"
+ },
+ {
+  "n": 98,
+  "d": 2,
+  "q": "Management commitment and involvement, hazard identification, analysis and control, and employee involvement and training are three of the four basic elements of a Safety Management System. What is the fourth basic element?",
+  "o": [
+   "Documentation",
+   "Hazard communication",
+   "Cost-benefit analysis",
+   "Regulatory compliance"
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 66"
+ },
+ {
+  "n": 99,
+  "d": 2,
+  "q": "Your company manufactures widgets and operates on a 4% profit margin. Considering only direct costs, how much gross widget revenue is needed to offset the costs of an $8,000 industrial accident?",
+  "o": [
+   "$20,000",
+   "$32,000",
+   "$200,000",
+   "$320,000"
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 67"
+ },
+ {
+  "n": 100,
+  "d": 2,
+  "q": "When considering a facility fire protection program, what is the BEST tool for minimizing loss of life?",
+  "o": [
+   "A regular fire inspection program",
+   "Automatic fire detection system",
+   "Fire-resistant structural materials",
+   "Automatic sprinkler system"
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 68"
+ },
+ {
+  "n": 101,
+  "d": 2,
+  "q": "Safety benchmarking is a technique for:",
+  "o": [
+   "Measuring a company's safety program to identify best practices.",
+   "Comparing safety processes of dissimilar operations.",
+   "Reducing the time needed to develop safety programs.",
+   "Sharing competitive information in a secure setting."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 69"
+ },
+ {
+  "n": 102,
+  "d": 4,
+  "q": "The purposes of a facility fire protection program include prevention, detection and response, suppression and extinguishment, and:",
+  "o": [
+   "Providing sufficient fire extinguishers.",
+   "Recovering from fires.",
+   "Controlling of ignition sources.",
+   "Security and access control."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 70"
+ },
+ {
+  "n": 103,
+  "d": 4,
+  "q": "NFPA 704, Hazardous Material Identification System provides a labeling methodology to communicate the health, flammability, and instability characteristics of hazardous materials. A flammability rating of three indicates:",
+  "o": [
+   "Materials that must be preheated before ignition can occur.",
+   "Materials that are essentially noncombustible such as concrete, stone, and sand.",
+   "Liquids and solids that may ignite under almost all ambient temperature conditions.",
+   "Materials that will vaporize rapidly at normal atmospheric temperature and pressure."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 71"
+ },
+ {
+  "n": 104,
+  "d": 6,
+  "q": "Occupational Exposure Limits (OELs) are published by several organizations and specify the maximum concentration of airborne contaminants to which it is believed most workers can safely be exposed to for 8-hours per day over a working lifetime without adverse health effects. The OELs published by American Conference of Governmental Industrial Hygienists are called:",
+  "o": [
+   "Biological Exposure Indexes (BEIs).",
+   "Permissible Exposure Limits (PELs).",
+   "Average Permitted Exposure Limits (APELs).",
+   "Threshold Limit Values (TLVs)."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 72"
+ },
+ {
+  "n": 105,
+  "d": 6,
+  "q": "Safety training costs can be broken down into three major categories ~ development, implementation, and other life- cycle costs. The implementation category includes instructor costs, student costs, materials costs, and:",
+  "o": [
+   "Facilities costs.",
+   "Curriculum development costs.",
+   "Recordkeeping costs.",
+   "Marketing costs."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 73"
+ },
+ {
+  "n": 106,
+  "d": 6,
+  "q": "When teaching or training adults, the training method that provides the GREATEST information retention is:",
+  "o": [
+   "Listening.",
+   "Doing.",
+   "Seeing.",
+   "Reading."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 74"
+ },
+ {
+  "n": 107,
+  "d": 2,
+  "q": "Fault Tree Analysis (FTA) is a system-safety technique that uses Boolean logic to evaluate:",
+  "o": [
+   "Uncontrolled air contaminants.",
+   "Untrained workers.",
+   "Undesired events.",
+   "Unguarded machinery."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 75"
+ },
+ {
+  "n": 108,
+  "d": 2,
+  "q": "PERT and Gantt charts are used by safety professionals to:",
+  "o": [
+   "Analyze accident statistics.",
+   "Conduct Pareto analyses.",
+   "Assess worker safety training needs.",
+   "Manage safety improvement projects from start to finish."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 76"
+ },
+ {
+  "n": 109,
+  "d": 2,
+  "q": "Behavior-based safety systems (BBS) typically use peer-to-peer observation methods to assess and measure conformance with behavior expectations. Your company operates a fleet of independent route sales representatives (drivers) who work alone for most of the day. Will you be able to implement a BBS for these drivers?",
+  "o": [
+   "Yes, by using a self-observation protocol.",
+   "Yes, by using accident records to assess to their safe driving habits.",
+   "No, BBS only works for fixed locations with large groups of employees.",
+   "Yes, by following each driver and recording their behaviors."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 77"
+ },
+ {
+  "n": 110,
+  "d": 2,
+  "q": "When implementing a Job Safety Analysis program, the factors considered when prioritizing jobs for analysis include incident frequency, rate of disabling injuries, incident severity potential, and:",
+  "o": [
+   "Jobs performed at elevation.",
+   "New jobs.",
+   "Complex jobs.",
+   "Team jobs that require more than one worker."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 78"
+ },
+ {
+  "n": 111,
+  "d": 2,
+  "q": "Risk taking behaviors are influenced by the worker's perception of the risks involved. Which is an example of a risk that people are inclined to find acceptable?",
+  "o": [
+   "No experience with risk",
+   "Low probability risk",
+   "Low consequence risk",
+   "Risk that affects many people"
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 79"
+ },
+ {
+  "n": 112,
+  "d": 4,
+  "q": "For purposes of fire extinguishment, ordinary water presents several advantages that include low cost, non-toxicity, chemical inertness, and:",
+  "o": [
+   "Is electrically non-conductive.",
+   "Has a low heat of vaporization factor.",
+   "Is effective on all types of fires.",
+   "Offers excellent evaporative cooling."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 80"
+ },
+ {
+  "n": 113,
+  "d": 4,
+  "q": "Doors equipped with latches that are used as egress components in assembly occupancies, day care centers, and schools must swing in the direction of travel and be equipped with:",
+  "o": [
+   "Panic hardware.",
+   "Fire resistant, wired glass view panels.",
+   "Alarms.",
+   "Door-specific emergency lighting."
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 81"
+ },
+ {
+  "n": 114,
+  "d": 3,
+  "q": "Illumination is defined as the amount of light on a surface from the sun, lamps, or any other light source. The unit of measurement for illumination is:",
+  "o": [
+   "Kelvin temperature.",
+   "Lux.",
+   "Reflectance index.",
+   "Candelas."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 82"
+ },
+ {
+  "n": 115,
+  "d": 3,
+  "q": "Industrial toxicologists use the term dose when describing how individuals respond to hazardous material exposures. Dose is defined as:",
+  "o": [
+   "Measured concentration compared to occupational exposure limits.",
+   "Threshold concentration that may never be exceeded.",
+   "Exposure duration multiplied by exposure concentration.",
+   "Toxicity relative to ordinary water."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 83"
+ },
+ {
+  "n": 116,
+  "d": 3,
+  "q": "Epidemiology is the science that deals with:",
+  "o": [
+   "Relationship of lifespan to lifestyle risk factors.",
+   "Extending laboratory animal study results to humans.",
+   "Anthropometric factors in a population.",
+   "Frequency and distribution of diseases in a population."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 84"
+ },
+ {
+  "n": 117,
+  "d": 6,
+  "q": "Which training is MOST appropriate for supervisors?",
+  "o": [
+   "Training in hazards and controls",
+   "Training in the safe use of products",
+   "Training in doing a job correctly and safely",
+   "Training when the job changes"
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 85"
+ },
+ {
+  "n": 118,
+  "d": 6,
+  "q": "There are three adult learning theories — cognitive, behavioral, and motivational. Which is a principle of the cognitive theory?",
+  "o": [
+   "Uses routine and frequent reinforcement",
+   "Addresses how people process and remember information",
+   "Recognizes that people want to learn for largely personal and internal reasons",
+   "Addresses how external factors influence behavior and learning"
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 86"
+ },
+ {
+  "n": 119,
+  "d": 4,
+  "q": "Implementing a workplace violence prevention program requires several steps, the MOST important of which is to:",
+  "o": [
+   "Implement a drug testing protocol.",
+   "Foster a working relationship with local law enforcement.",
+   "Establish a clear non-harassment policy.",
+   "Conduct employee and management training conflict management."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 87"
+ },
+ {
+  "n": 120,
+  "d": 4,
+  "q": "Which is an example of passive fire protection?",
+  "o": [
+   "Automatic sprinklers",
+   "Smoke control systems and roof vents",
+   "Detection and alarm systems",
+   "Building elements that meet well-defined fire performance requirements"
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 88"
+ },
+ {
+  "n": 121,
+  "d": 4,
+  "q": "There are four classes of fire extinguishers — A, B, C, and D. A B-rated fire extinguisher should ONLY be used on which class of fire?",
+  "o": [
+   "Flammable liquids",
+   "Ordinary combustibles",
+   "Combustible metals",
+   "Electrical equipment"
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 89"
+ },
+ {
+  "n": 122,
+  "d": 2,
+  "q": "The time value of money is a financial concept that illustrates:",
+  "o": [
+   "That a dollar today is equivalent to a dollar in the future.",
+   "That the value of a safety investment is determined when costs are incurred and benefits accrue.",
+   "The need to involve financial professionals when planning capital budget safety projects.",
+   "That return on investment and cost benefit analysis are equivalent metrics."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 90"
+ },
+ {
+  "n": 123,
+  "d": 4,
+  "q": "You are summoned to a building's cooking facility (i.e., kitchen). There is a minor fire confined to a grease vat. Due to a recent audit of the hazards that exist in this room, you know that all of the required fire protective equipment is accessible. When you enter the room, which class of fire extinguisher should you choose to extinguish the fire?",
+  "o": [
+   "Class A",
+   "Class B",
+   "Class K",
+   "Class C"
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 91"
+ },
+ {
+  "n": 124,
+  "d": 4,
+  "q": "Small, solid particles formed by the condensation of vapors of solid materials are called:",
+  "o": [
+   "Dusts.",
+   "Particulates.",
+   "Smoke.",
+   "Fumes."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 92"
+ },
+ {
+  "n": 125,
+  "d": 5,
+  "q": "Which reason is frequently associated with hazardous material releases from underground storage tanks?",
+  "o": [
+   "Piping failure",
+   "Thermal shock",
+   "Tampering",
+   "Soil subsidence"
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 93"
+ },
+ {
+  "n": 126,
+  "d": 2,
+  "q": "There are many theories about accident causation. The human factors theory of accident causation attributes accidents to a chain of events created by human error. The three major types of human error are inappropriate response, inappropriate activity, and:",
+  "o": [
+   "Mind not on task.",
+   "Overload.",
+   "Lack of knowledge.",
+   "Inappropriate supervision."
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 94"
+ },
+ {
+  "n": 127,
+  "d": 2,
+  "q": "Management Oversight and Risk Tree (MORT) analysis is a system safety tool used to:",
+  "o": [
+   "Allocate safety resources in an economically sound manner.",
+   "Forecast safety outcomes using detailed statistical modeling.",
+   "Identify safety-related errors, oversights, and omissions that lead to mishaps.",
+   "Establish project management guidelines for complex safety initiatives."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 95"
+ },
+ {
+  "n": 128,
+  "d": 4,
+  "q": "What is the MOST serious type of heat stress disorder that can sometimes be life-threatening?",
+  "o": [
+   "Heat cramps",
+   "Heat exhaustion",
+   "Heat syncope",
+   "Heat stroke"
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 96"
+ },
+ {
+  "n": 129,
+  "d": 4,
+  "q": "When should a sound level meter be calibrated to assure accurate noise measurements?",
+  "o": [
+   "Before, during, and after each use",
+   "Monthly",
+   "Following exposure to noise levels exceeding the sound level meter's upper measurement limit",
+   "After recharging or battery replacement"
+  ],
+  "a": "A",
+  "ref": "BCSP CSP Self-Assessment, item 97"
+ },
+ {
+  "n": 130,
+  "d": 5,
+  "q": "Adding flanges parallel to the face of exhaust hoods has the effect of reducing flow rates needed to achieve a given capture velocity for airborne contaminants. In practice, what percentage of flow rate reductions can flanges provide?",
+  "o": [
+   "50%",
+   "25%",
+   "75%",
+   "33%"
+  ],
+  "a": "B",
+  "ref": "BCSP CSP Self-Assessment, item 98"
+ },
+ {
+  "n": 131,
+  "d": 2,
+  "q": "What is a supervisor's FIRST duty following notification of an industrial accident?",
+  "o": [
+   "Photograph the accident site to document all relevant facts.",
+   "Secure the accident site to preserve evidence.",
+   "Take immediate action to get medical attention for the injured employee.",
+   "Make a list of witnesses."
+  ],
+  "a": "C",
+  "ref": "BCSP CSP Self-Assessment, item 99"
+ },
+ {
+  "n": 132,
+  "d": 2,
+  "q": "Barriers to establishing or improving an organization's safety culture include lack of trust, consistency over time, poor employee engagement, and:",
+  "o": [
+   "Geographically distributed operations.",
+   "Ineffective leadership.",
+   "Top-down management systems.",
+   "Losing focus on safety and health."
+  ],
+  "a": "D",
+  "ref": "BCSP CSP Self-Assessment, item 100"
+ },
+ {
+  "n": 133,
+  "d": 1,
+  "q": "Three components in series have reliabilities of 0.95, 0.90, and 0.80. What is the system reliability?",
+  "o": [
+   "0.684",
+   "0.883",
+   "0.950",
+   "0.800"
+  ],
+  "a": "A",
+  "ref": "Series reliability: R = R1 x R2 x R3"
+ },
+ {
+  "n": 134,
+  "d": 1,
+  "q": "A component has a constant failure rate of 0.0002 failures per hour. What is its reliability over 1,000 hours?",
+  "o": [
+   "0.200",
+   "0.819",
+   "0.800",
+   "0.980"
+  ],
+  "a": "B",
+  "ref": "R = e^(-lambda t)"
+ },
+ {
+  "n": 135,
+  "d": 1,
+  "q": "A device has a constant failure rate of 0.0005 failures per hour. What is its mean time between failures?",
+  "o": [
+   "500 hours",
+   "5,000 hours",
+   "2,000 hours",
+   "20,000 hours"
+  ],
+  "a": "C",
+  "ref": "MTBF = 1/lambda"
+ },
+ {
+  "n": 136,
+  "d": 1,
+  "q": "A 10 L volume of gas at 1 atm is compressed to 2.5 atm at constant temperature. What is the new volume?",
+  "o": [
+   "10 L",
+   "2.5 L",
+   "25 L",
+   "4 L"
+  ],
+  "a": "D",
+  "ref": "Boyle's law: P1V1 = P2V2"
+ },
+ {
+  "n": 137,
+  "d": 1,
+  "q": "Convert 50 ppm of toluene (MW 92.14) to mg/m3 at 25 C and 1 atm.",
+  "o": [
+   "188 mg/m3",
+   "53 mg/m3",
+   "115 mg/m3",
+   "4,610 mg/m3"
+  ],
+  "a": "A",
+  "ref": "mg/m3 = ppm x MW / 24.45"
+ },
+ {
+  "n": 138,
+  "d": 1,
+  "q": "Two machines each produce 90 dB at a work location. What is the combined sound level?",
+  "o": [
+   "180 dB",
+   "93 dB",
+   "90 dB",
+   "96 dB"
+  ],
+  "a": "B",
+  "ref": "Decibel addition: equal sources add 3 dB"
+ },
+ {
+  "n": 139,
+  "d": 1,
+  "q": "A point source measures 100 dB at 1 m in a free field. What level is expected at 4 m?",
+  "o": [
+   "75 dB",
+   "97 dB",
+   "88 dB",
+   "94 dB"
+  ],
+  "a": "C",
+  "ref": "Inverse square law: 6 dB drop per doubling of distance"
+ },
+ {
+  "n": 140,
+  "d": 1,
+  "q": "Two independent events feed an OR gate in a fault tree with probabilities of 0.1 and 0.2. What is the probability of the top event?",
+  "o": [
+   "0.15",
+   "0.30",
+   "0.02",
+   "0.28"
+  ],
+  "a": "D",
+  "ref": "OR gate: P = 1 - (1 - P1)(1 - P2)"
+ },
+ {
+  "n": 141,
+  "d": 1,
+  "q": "In a normal distribution, approximately what percentage of values fall within plus or minus two standard deviations of the mean?",
+  "o": [
+   "95%",
+   "68%",
+   "99.7%",
+   "50%"
+  ],
+  "a": "A",
+  "ref": "Empirical rule for the normal distribution"
+ },
+ {
+  "n": 142,
+  "d": 1,
+  "q": "What amount must be invested today at 6% annual interest to have $50,000 in 5 years?",
+  "o": [
+   "$47,000",
+   "$37,363",
+   "$66,911",
+   "$35,000"
+  ],
+  "a": "B",
+  "ref": "P = F / (1 + i)^n"
+ },
+ {
+  "n": 143,
+  "d": 1,
+  "q": "An object falls freely from a height of 20 m. What is its approximate velocity at impact? (g = 9.81 m/s2)",
+  "o": [
+   "39.2 m/s",
+   "196 m/s",
+   "19.8 m/s",
+   "9.8 m/s"
+  ],
+  "a": "C",
+  "ref": "v = square root of (2gh)"
+ },
+ {
+  "n": 144,
+  "d": 1,
+  "q": "A solution has a hydrogen ion concentration of 1 x 10^-3 mol/L. What is its pH?",
+  "o": [
+   "11",
+   "0.001",
+   "7",
+   "3"
+  ],
+  "a": "D",
+  "ref": "pH = -log[H+]"
+ },
+ {
+  "n": 145,
+  "d": 1,
+  "q": "A 240 V circuit has a resistance of 48 ohms. What current flows?",
+  "o": [
+   "5 A",
+   "0.2 A",
+   "288 A",
+   "11,520 A"
+  ],
+  "a": "A",
+  "ref": "Ohm's law: I = V/R"
+ },
+ {
+  "n": 146,
+  "d": 1,
+  "q": "Approximately what pressure does a 10 m column of water exert at its base?",
+  "o": [
+   "1 kPa (0.15 psi)",
+   "98 kPa (14.2 psi)",
+   "9.8 kPa (1.4 psi)",
+   "980 kPa (142 psi)"
+  ],
+  "a": "B",
+  "ref": "P = rho g h"
+ },
+ {
+  "n": 147,
+  "d": 1,
+  "q": "A correlation coefficient of -0.9 between two variables indicates:",
+  "o": [
+   "A weak positive relationship.",
+   "No relationship between the variables.",
+   "A strong negative linear relationship.",
+   "That one variable causes the other."
+  ],
+  "a": "C",
+  "ref": "Pearson correlation coefficient interpretation"
+ },
+ {
+  "n": 148,
+  "d": 1,
+  "q": "In hypothesis testing, a Type I error occurs when you:",
+  "o": [
+   "Use a biased sample.",
+   "Make a measurement error.",
+   "Fail to reject a null hypothesis that is false.",
+   "Reject a null hypothesis that is actually true."
+  ],
+  "a": "D",
+  "ref": "Statistical hypothesis testing"
+ },
+ {
+  "n": 149,
+  "d": 3,
+  "q": "The NIOSH Revised Lifting Equation uses a load constant of:",
+  "o": [
+   "51 lb (23 kg)",
+   "35 lb (15.9 kg)",
+   "50 lb (22.7 kg)",
+   "70 lb (31.8 kg)"
+  ],
+  "a": "A",
+  "ref": "NIOSH Applications Manual for the Revised Lifting Equation"
+ },
+ {
+  "n": 150,
+  "d": 3,
+  "q": "A NIOSH lifting index greater than 1.0 means:",
+  "o": [
+   "The task is acceptable for nearly all workers.",
+   "The task poses an increased risk of lifting-related low back pain for some workers.",
+   "The load exceeds the OSHA lifting limit.",
+   "The task must always be performed by two people."
+  ],
+  "a": "B",
+  "ref": "NIOSH Applications Manual for the Revised Lifting Equation"
+ },
+ {
+  "n": 151,
+  "d": 3,
+  "q": "In the NIOSH lifting equation, the horizontal multiplier is 10/H in inches. What is the multiplier when the load is held 20 in from the body?",
+  "o": [
+   "0.25",
+   "1.0",
+   "0.5",
+   "2.0"
+  ],
+  "a": "C",
+  "ref": "NIOSH Revised Lifting Equation: HM = 10/H"
+ },
+ {
+  "n": 152,
+  "d": 3,
+  "q": "For precision work, the work surface should generally be:",
+  "o": [
+   "At hip height.",
+   "Well below elbow height.",
+   "At shoulder height.",
+   "Slightly above elbow height."
+  ],
+  "a": "D",
+  "ref": "Ergonomic workstation design guidelines"
+ },
+ {
+  "n": 153,
+  "d": 3,
+  "q": "For heavy work that requires downward force, the work surface should generally be:",
+  "o": [
+   "About 4 to 6 in below elbow height.",
+   "Slightly above elbow height.",
+   "At shoulder height.",
+   "At eye level."
+  ],
+  "a": "A",
+  "ref": "Ergonomic workstation design guidelines"
+ },
+ {
+  "n": 154,
+  "d": 3,
+  "q": "Carpal tunnel syndrome results from compression of which nerve?",
+  "o": [
+   "Radial nerve",
+   "Median nerve",
+   "Sciatic nerve",
+   "Ulnar nerve"
+  ],
+  "a": "B",
+  "ref": "NIOSH, Musculoskeletal Disorders and Workplace Factors"
+ },
+ {
+  "n": 155,
+  "d": 3,
+  "q": "Vibration white finger is a form of:",
+  "o": [
+   "Lateral epicondylitis.",
+   "De Quervain's tenosynovitis.",
+   "Hand-arm vibration syndrome.",
+   "Trigger finger."
+  ],
+  "a": "C",
+  "ref": "ISO 5349 and NIOSH criteria on hand-arm vibration"
+ },
+ {
+  "n": 156,
+  "d": 3,
+  "q": "Fitts's law predicts:",
+  "o": [
+   "Reaction time based on the number of choices.",
+   "The rate of learning a new task.",
+   "The onset of muscle fatigue.",
+   "The time to move to a target based on its distance and size."
+  ],
+  "a": "D",
+  "ref": "Human factors engineering principles"
+ },
+ {
+  "n": 157,
+  "d": 3,
+  "q": "The Hick-Hyman law states that reaction time:",
+  "o": [
+   "Increases as the number of choices increases.",
+   "Is unaffected by the number of choices.",
+   "Depends only on the age of the operator.",
+   "Decreases as the number of choices increases."
+  ],
+  "a": "A",
+  "ref": "Human factors engineering principles"
+ },
+ {
+  "n": 158,
+  "d": 3,
+  "q": "In human error classification, a mistake is:",
+  "o": [
+   "A deliberate violation of a rule.",
+   "An error in planning or intention, where the action goes as planned but the plan is wrong.",
+   "A correct intention carried out incorrectly.",
+   "Forgetting a step in a familiar task."
+  ],
+  "a": "B",
+  "ref": "Reason, Human Error"
+ },
+ {
+  "n": 159,
+  "d": 3,
+  "q": "In the United States, users expect that turning a control knob clockwise will:",
+  "o": [
+   "Decrease the value.",
+   "Have no particular effect.",
+   "Increase the value.",
+   "Stop the process."
+  ],
+  "a": "C",
+  "ref": "Population stereotypes in control design"
+ },
+ {
+  "n": 160,
+  "d": 3,
+  "q": "Forward-rotating shift schedules (day to evening to night) are generally preferred because they:",
+  "o": [
+   "Eliminate night work.",
+   "Are required by OSHA.",
+   "Reduce total hours worked.",
+   "Fit the body's natural tendency to lengthen the day."
+  ],
+  "a": "D",
+  "ref": "NIOSH, Plain Language About Shiftwork"
+ },
+ {
+  "n": 161,
+  "d": 3,
+  "q": "Clearance dimensions such as doorway height should be designed for:",
+  "o": [
+   "The 95th percentile or larger of the user population.",
+   "The average of men and women.",
+   "The 5th percentile of the user population.",
+   "The 50th percentile of the user population."
+  ],
+  "a": "A",
+  "ref": "Anthropometric design principles"
+ },
+ {
+  "n": 162,
+  "d": 2,
+  "q": "Under ANSI/ASSP Z10, the management review of the OHS management system is performed by:",
+  "o": [
+   "The safety committee only.",
+   "Top management.",
+   "External auditors.",
+   "OSHA compliance officers."
+  ],
+  "a": "B",
+  "ref": "ANSI/ASSP Z10, Management Review"
+ },
+ {
+  "n": 163,
+  "d": 2,
+  "q": "A bow-tie diagram shows:",
+  "o": [
+   "Cost data for hazard controls.",
+   "Training records for each task.",
+   "Threats, preventive barriers, the top event, mitigating barriers, and consequences.",
+   "Only the root causes of an incident."
+  ],
+  "a": "C",
+  "ref": "Bow-tie risk analysis method"
+ },
+ {
+  "n": 164,
+  "d": 2,
+  "q": "The ALARP principle means risk is reduced until:",
+  "o": [
+   "The insurer approves the controls.",
+   "The risk is zero.",
+   "The regulatory limit is just met.",
+   "The cost of further reduction is grossly disproportionate to the benefit."
+  ],
+  "a": "D",
+  "ref": "ALARP, UK HSE guidance"
+ },
+ {
+  "n": 165,
+  "d": 2,
+  "q": "A safety management system audit primarily evaluates:",
+  "o": [
+   "Whether the management system is implemented and effective.",
+   "Physical conditions only.",
+   "The behavior of individual workers.",
+   "Equipment calibration records."
+  ],
+  "a": "A",
+  "ref": "ISO 19011, Guidelines for auditing management systems"
+ },
+ {
+  "n": 166,
+  "d": 2,
+  "q": "The purpose of the 5 Whys technique is to:",
+  "o": [
+   "Estimate the cost of an incident.",
+   "Get past symptoms to the underlying causes.",
+   "Rank hazards by severity.",
+   "Assign blame for an incident."
+  ],
+  "a": "B",
+  "ref": "Root cause analysis methods"
+ },
+ {
+  "n": 167,
+  "d": 2,
+  "q": "Under OSHA PSM, a pre-startup safety review is required before:",
+  "o": [
+   "Every shift change.",
+   "Each annual compliance audit.",
+   "Introducing highly hazardous chemicals to a new or significantly modified process.",
+   "Hiring a new contractor."
+  ],
+  "a": "C",
+  "ref": "29 CFR 1910.119(i)"
+ },
+ {
+  "n": 168,
+  "d": 4,
+  "q": "The flash point of a liquid is the:",
+  "o": [
+   "Temperature at which it ignites without an external ignition source.",
+   "Temperature at which it sustains burning after ignition.",
+   "Temperature at which it boils at atmospheric pressure.",
+   "Lowest temperature at which it gives off enough vapor to form an ignitable mixture near its surface."
+  ],
+  "a": "D",
+  "ref": "NFPA 30, Flammable and Combustible Liquids Code"
+ },
+ {
+  "n": 169,
+  "d": 4,
+  "q": "Under NFPA 30, a Class IB flammable liquid has a:",
+  "o": [
+   "Flash point below 73 F and a boiling point at or above 100 F.",
+   "Flash point at or above 73 F and below 100 F.",
+   "Flash point at or above 100 F and below 140 F.",
+   "Flash point below 73 F and a boiling point below 100 F."
+  ],
+  "a": "A",
+  "ref": "NFPA 30, Liquid classification"
+ },
+ {
+  "n": 170,
+  "d": 4,
+  "q": "The most important factor in the severity of an electrical shock injury is the:",
+  "o": [
+   "Type of insulation on the tool.",
+   "Amount of current through the body and its path.",
+   "Voltage alone.",
+   "Color of the conductor insulation."
+  ],
+  "a": "B",
+  "ref": "OSHA, Electrical Safety; NIOSH 98-131"
+ },
+ {
+  "n": 171,
+  "d": 4,
+  "q": "Under OSHA's lockout/tagout standard, a lockout device should be removed by:",
+  "o": [
+   "Any supervisor on shift.",
+   "The next shift's operator.",
+   "The employee who applied it, except under specific documented removal procedures.",
+   "The maintenance manager at any time."
+  ],
+  "a": "C",
+  "ref": "29 CFR 1910.147(e)(3)"
+ },
+ {
+  "n": 172,
+  "d": 4,
+  "q": "BLEVE stands for:",
+  "o": [
+   "Bulk liquid evaporation and vapor emission.",
+   "Boiling limit of explosive vapor energy.",
+   "Burning liquid external vapor event.",
+   "Boiling liquid expanding vapor explosion."
+  ],
+  "a": "D",
+  "ref": "NFPA 58 and CCPS process safety guidance"
+ },
+ {
+  "n": 173,
+  "d": 4,
+  "q": "The fire tetrahedron adds which element to the fire triangle?",
+  "o": [
+   "Uninhibited chemical chain reaction",
+   "Pressure",
+   "Smoke",
+   "Moisture"
+  ],
+  "a": "A",
+  "ref": "NFPA Fire Protection Handbook"
+ },
+ {
+  "n": 174,
+  "d": 5,
+  "q": "A radioactive isotope has a half-life of 8 days. What fraction of the original activity remains after 24 days?",
+  "o": [
+   "33%",
+   "12.5%",
+   "25%",
+   "3%"
+  ],
+  "a": "B",
+  "ref": "A = A0 (1/2)^(t/T)"
+ },
+ {
+  "n": 175,
+  "d": 5,
+  "q": "A worker is exposed to 100 ppm for 4 hours and 50 ppm for 4 hours. What is the 8-hour TWA?",
+  "o": [
+   "50 ppm",
+   "100 ppm",
+   "75 ppm",
+   "150 ppm"
+  ],
+  "a": "C",
+  "ref": "TWA = sum(C x T) / 8"
+ },
+ {
+  "n": 176,
+  "d": 5,
+  "q": "A worker is exposed to two chemicals with additive effects: 50 ppm (limit 100 ppm) and 30 ppm (limit 50 ppm). How does the combined exposure compare to the mixture limit?",
+  "o": [
+   "The exposures cannot be combined.",
+   "It is within the limit (0.8).",
+   "It is within the limit at 80 ppm.",
+   "It exceeds the limit (1.1)."
+  ],
+  "a": "D",
+  "ref": "29 CFR 1910.1000(d)(2)(i)"
+ },
+ {
+  "n": 177,
+  "d": 5,
+  "q": "Under OSHA's noise standard, what is the permissible exposure time at 95 dBA?",
+  "o": [
+   "4 hours",
+   "2 hours",
+   "8 hours",
+   "6 hours"
+  ],
+  "a": "A",
+  "ref": "29 CFR 1910.95, Table G-16"
+ },
+ {
+  "n": 178,
+  "d": 5,
+  "q": "A worker is exposed to 90 dBA for 4 hours and 95 dBA for 4 hours. What is the noise dose?",
+  "o": [
+   "75%",
+   "150%",
+   "125%",
+   "100%"
+  ],
+  "a": "B",
+  "ref": "29 CFR 1910.95: D = 100 x sum(C/T)"
+ },
+ {
+  "n": 179,
+  "d": 5,
+  "q": "The OSHA action level for a hearing conservation program is an 8-hour TWA of:",
+  "o": [
+   "100 dBA",
+   "80 dBA",
+   "85 dBA",
+   "90 dBA"
+  ],
+  "a": "C",
+  "ref": "29 CFR 1910.95(c)"
+ },
+ {
+  "n": 180,
+  "d": 5,
+  "q": "The OSHA assigned protection factor for a half-mask air-purifying respirator is:",
+  "o": [
+   "50",
+   "1,000",
+   "25",
+   "10"
+  ],
+  "a": "D",
+  "ref": "29 CFR 1910.134(d)(3)(i)(A)"
+ },
+ {
+  "n": 181,
+  "d": 5,
+  "q": "A half-mask respirator has an APF of 10 and the PEL is 50 ppm. What is the maximum use concentration?",
+  "o": [
+   "500 ppm",
+   "5 ppm",
+   "5,000 ppm",
+   "60 ppm"
+  ],
+  "a": "A",
+  "ref": "MUC = APF x PEL, 29 CFR 1910.134"
+ },
+ {
+  "n": 182,
+  "d": 5,
+  "q": "Capture velocity is the air velocity:",
+  "o": [
+   "Of general room air movement.",
+   "At the point of contaminant generation needed to draw the contaminant into the hood.",
+   "Inside the duct needed to keep particles suspended.",
+   "At the face of a laboratory fume hood."
+  ],
+  "a": "B",
+  "ref": "ACGIH, Industrial Ventilation Manual"
+ },
+ {
+  "n": 183,
+  "d": 5,
+  "q": "A duct has a velocity pressure of 1.0 in. w.g. at standard air conditions. What is the duct velocity?",
+  "o": [
+   "1,000 fpm",
+   "2,000 fpm",
+   "4,005 fpm",
+   "400 fpm"
+  ],
+  "a": "C",
+  "ref": "V = 4005 x square root of VP"
+ },
+ {
+  "n": 184,
+  "d": 5,
+  "q": "The indoor WBGT (no solar load) is calculated as:",
+  "o": [
+   "0.5 natural wet bulb + 0.5 globe temperature",
+   "Dry bulb temperature only",
+   "0.7 natural wet bulb + 0.2 globe + 0.1 dry bulb",
+   "0.7 natural wet bulb + 0.3 globe temperature"
+  ],
+  "a": "D",
+  "ref": "ACGIH TLV for heat stress"
+ },
+ {
+  "n": 185,
+  "d": 5,
+  "q": "The OSHA PEL for asbestos is:",
+  "o": [
+   "0.1 f/cc as an 8-hour TWA",
+   "10 f/cc as an 8-hour TWA",
+   "1.0 f/cc as an 8-hour TWA",
+   "0.01 f/cc as an 8-hour TWA"
+  ],
+  "a": "A",
+  "ref": "29 CFR 1910.1001(c)"
+ },
+ {
+  "n": 186,
+  "d": 5,
+  "q": "The OSHA PEL for respirable crystalline silica is:",
+  "o": [
+   "25 micrograms/m3 as an 8-hour TWA",
+   "50 micrograms/m3 as an 8-hour TWA",
+   "100 micrograms/m3 as an 8-hour TWA",
+   "500 micrograms/m3 as an 8-hour TWA"
+  ],
+  "a": "B",
+  "ref": "29 CFR 1910.1053(c)"
+ },
+ {
+  "n": 187,
+  "d": 5,
+  "q": "Under RCRA, the four characteristics of hazardous waste are:",
+  "o": [
+   "Persistence, bioaccumulation, toxicity, and mobility.",
+   "Volatility, solubility, density, and pH.",
+   "Ignitability, corrosivity, reactivity, and toxicity.",
+   "Flammability, explosivity, carcinogenicity, and mutagenicity."
+  ],
+  "a": "C",
+  "ref": "40 CFR 261, Subpart C"
+ },
+ {
+  "n": 188,
+  "d": 5,
+  "q": "The Clean Air Act Risk Management Program requires covered facilities to:",
+  "o": [
+   "Prepare oil spill prevention plans.",
+   "Obtain NPDES discharge permits.",
+   "Clean up abandoned waste sites.",
+   "Perform a hazard assessment that includes worst-case release scenarios."
+  ],
+  "a": "D",
+  "ref": "40 CFR Part 68"
+ },
+ {
+  "n": 189,
+  "d": 5,
+  "q": "SPCC plans are required for facilities that:",
+  "o": [
+   "Store oil above threshold quantities and could discharge to navigable waters.",
+   "Remove asbestos-containing materials.",
+   "Emit hazardous air pollutants.",
+   "Use radioactive sources."
+  ],
+  "a": "A",
+  "ref": "40 CFR Part 112"
+ },
+ {
+  "n": 190,
+  "d": 5,
+  "q": "EPCRA Tier II reporting requires:",
+  "o": [
+   "Hazardous waste manifests.",
+   "An annual inventory of hazardous chemicals stored above threshold amounts, filed with state, local, and fire officials.",
+   "Worker exposure monitoring records.",
+   "The annual Toxics Release Inventory (Form R)."
+  ],
+  "a": "B",
+  "ref": "EPCRA Section 312, 40 CFR Part 370"
+ },
+ {
+  "n": 191,
+  "d": 6,
+  "q": "Under the BCSP Code of Ethics, certificants must hold paramount the:",
+  "o": [
+   "Interests of the certifying body.",
+   "Profitability of the employer.",
+   "Safety and health of people, protection of the environment, and protection of property.",
+   "Confidentiality of the client above all else."
+  ],
+  "a": "C",
+  "ref": "BCSP Code of Ethics"
+ },
+ {
+  "n": 192,
+  "d": 6,
+  "q": "In product liability, strict liability means a manufacturer can be held liable:",
+  "o": [
+   "Only when intent to harm is proven.",
+   "Only when a government agency is involved.",
+   "Only when a written contract exists.",
+   "For a defective product that is unreasonably dangerous, without proof of negligence."
+  ],
+  "a": "D",
+  "ref": "Restatement (Second) of Torts, Section 402A"
+ },
+ {
+  "n": 193,
+  "d": 6,
+  "q": "OSHA classifies a violation as serious when:",
+  "o": [
+   "There is a substantial probability of death or serious physical harm and the employer knew or should have known of the hazard.",
+   "It has no direct relationship to safety or health.",
+   "The employer intentionally disregarded the requirement.",
+   "The same violation was cited before."
+  ],
+  "a": "A",
+  "ref": "OSH Act Section 17(k)"
+ },
+ {
+  "n": 194,
+  "d": 6,
+  "q": "How long must the OSHA 300 log be retained?",
+  "o": [
+   "3 years",
+   "5 years following the end of the calendar year it covers",
+   "1 year",
+   "30 years"
+  ],
+  "a": "B",
+  "ref": "29 CFR 1904.33"
+ },
+ {
+  "n": 195,
+  "d": 6,
+  "q": "How long must employee medical records be retained under OSHA's access to records standard?",
+  "o": [
+   "5 years",
+   "Until the employee leaves the company",
+   "For the duration of employment plus 30 years",
+   "10 years after the last exposure"
+  ],
+  "a": "C",
+  "ref": "29 CFR 1910.1020(d)(1)(i)"
+ },
+ {
+  "n": 196,
+  "d": 6,
+  "q": "According to adult learning theory, adults are most motivated when training is:",
+  "o": [
+   "Driven only by external rewards.",
+   "Delivered entirely by lecture.",
+   "Based on rote memorization.",
+   "Relevant and problem-centered."
+  ],
+  "a": "D",
+  "ref": "Knowles, The Adult Learner"
+ },
+ {
+  "n": 197,
+  "d": 6,
+  "q": "The ADDIE instructional design model stands for:",
+  "o": [
+   "Analysis, design, development, implementation, and evaluation.",
+   "Analysis, delivery, direction, improvement, and education.",
+   "Assessment, delivery, documentation, instruction, and examination.",
+   "Audit, design, deploy, inspect, and enforce."
+  ],
+  "a": "A",
+  "ref": "ADDIE instructional systems design"
+ },
+ {
+  "n": 198,
+  "d": 6,
+  "q": "The first step in a training needs assessment is to:",
+  "o": [
+   "Purchase training materials.",
+   "Identify the gap between current and desired performance.",
+   "Schedule the classes.",
+   "Write the final test."
+  ],
+  "a": "B",
+  "ref": "ANSI/ASSP Z490.1, Criteria for Accepted Practices in Safety Training"
+ },
+ {
+  "n": 199,
+  "d": 6,
+  "q": "In a negligence lawsuit, the defense that the plaintiff knowingly accepted a known danger is called:",
+  "o": [
+   "Res ipsa loquitur.",
+   "Respondeat superior.",
+   "Assumption of risk.",
+   "Strict liability."
+  ],
+  "a": "C",
+  "ref": "Tort law principles"
+ },
+ {
+  "n": 200,
+  "d": 6,
+  "q": "The doctrine of respondeat superior holds that:",
+  "o": [
+   "A contractor is always liable for the owner's acts.",
+   "The injured party must prove intent.",
+   "Each worker is solely liable for their own acts.",
+   "An employer is liable for the acts of employees within the scope of their employment."
+  ],
+  "a": "D",
+  "ref": "Agency law principles"
+ }
+]

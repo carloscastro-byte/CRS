@@ -1,0 +1,2602 @@
+[
+ {
+  "n": 1,
+  "q": "Connectors on a steel erection project work at 28 ft on the third story of the frame. Under Subpart R, what is correct?",
+  "o": [
+   "Fall protection is required above 15 ft or two stories, whichever is less",
+   "Fall protection is required only above 30 ft",
+   "Connectors may work up to two stories or 30 ft, whichever is less, without fall protection, but must be trained and equipped to tie off",
+   "Fall protection is required at 6 ft like all construction workers"
+  ],
+  "a": "C",
+  "ref": "1926.760(b)",
+  "d": 1
+ },
+ {
+  "n": 2,
+  "q": "A sub created an unguarded floor edge where its crew works. The GC superintendent saw it and did not correct it. Under the multi-employer citation policy, who can be cited?",
+  "o": [
+   "Only the subcontractor",
+   "Only the GC",
+   "Both the sub (creating/exposing) and the GC (controlling)",
+   "Nobody; the owner's rep is responsible"
+  ],
+  "a": "C",
+  "ref": "OSHA CPL 02-00-124",
+  "d": 3
+ },
+ {
+  "n": 3,
+  "q": "A crew cuts block outdoors with a handheld saw with integrated water, following Table 1, for about 6 hours. Required respiratory protection under 1926.1153?",
+  "o": [
+   "None, water is in use",
+   "APF 10, because the task exceeds 4 hours",
+   "Full-facepiece APF 50 regardless of duration",
+   "None outdoors; APF 10 only indoors"
+  ],
+  "a": "B",
+  "ref": "1926.1153 Table 1",
+  "d": 1
+ },
+ {
+  "n": 4,
+  "q": "A crawler crane sets rooftop air handlers; the operator loses sight of the load over the parapet. Under Subpart CC, what is required?",
+  "o": [
+   "A signal person, because the operator's view is obstructed",
+   "Nothing extra if the operator is certified",
+   "A lift director on the roof; signal person optional",
+   "A tagline is sufficient"
+  ],
+  "a": "A",
+  "ref": "1926.1419",
+  "d": 1
+ },
+ {
+  "n": 5,
+  "q": "An electrician in a guardrailed articulating boom lift basket at 8 ft says he does not need to tie off. Under 1926.453, what is correct?",
+  "o": [
+   "No tie-off needed because of guardrails",
+   "No tie-off needed below 10 ft",
+   "Body harness with lanyard attached to the boom or basket, regardless of height",
+   "Must tie off to a nearby structural beam"
+  ],
+  "a": "C",
+  "ref": "1926.453(b)(2)(v)",
+  "d": 1
+ },
+ {
+  "n": 6,
+  "q": "A 22-ft-deep trench is planned using a competent person's sloping plan from Appendix B. Under Subpart P, what is correct?",
+  "o": [
+   "Acceptable if the competent person classified the soil",
+   "A registered professional engineer must design the protective system",
+   "A trench box is mandatory; sloping prohibited",
+   "Acceptable if slope is 1.5:1 or flatter"
+  ],
+  "a": "B",
+  "ref": "1926.652(b)/(c)",
+  "d": 1
+ },
+ {
+  "n": 7,
+  "q": "A subcontractor's prequalification shows an EMR of 1.35. What does this indicate?",
+  "o": [
+   "Losses about 35% better than average",
+   "Losses about 35% worse than expected; higher premiums",
+   "TRIR of 1.35",
+   "35% fewer lost-time cases than last year"
+  ],
+  "a": "B",
+  "ref": "Workers comp EMR",
+  "d": 3
+ },
+ {
+  "n": 8,
+  "q": "At what height must guardrails or PFAS be provided on a supported scaffold under Subpart L?",
+  "o": [
+   "6 ft",
+   "10 ft",
+   "15 ft",
+   "4 ft"
+  ],
+  "a": "B",
+  "ref": "1926.451(g)(1)",
+  "d": 1
+ },
+ {
+  "n": 9,
+  "q": "What is the maximum distance from the face of the work to the front edge of a scaffold platform (general rule) before guardrails or PFAS are needed on that side?",
+  "o": [
+   "14 in",
+   "18 in",
+   "12 in",
+   "24 in"
+  ],
+  "a": "A",
+  "ref": "1926.451(b)(3)",
+  "d": 1
+ },
+ {
+  "n": 10,
+  "q": "A scaffold and its components must support their own weight plus how many times the maximum intended load?",
+  "o": [
+   "2 times",
+   "4 times",
+   "6 times",
+   "10 times"
+  ],
+  "a": "B",
+  "ref": "1926.451(a)(1)",
+  "d": 1
+ },
+ {
+  "n": 11,
+  "q": "A two-leg bridle lifts a 10,000-lb load with legs at 30 degrees from horizontal. Approximate tension in each leg?",
+  "o": [
+   "5,000 lb",
+   "7,070 lb",
+   "10,000 lb",
+   "5,770 lb"
+  ],
+  "a": "C",
+  "ref": "Sling angle 30 deg = 2.0 factor",
+  "d": 1
+ },
+ {
+  "n": 12,
+  "q": "Under Subpart K, what may an employer use as an alternative to GFCIs on construction sites?",
+  "o": [
+   "Assured Equipment Grounding Conductor Program",
+   "Double-insulated tools only",
+   "12-gauge extension cords",
+   "Lockout/tagout"
+  ],
+  "a": "A",
+  "ref": "1926.404(b)(1)(iii)",
+  "d": 1
+ },
+ {
+  "n": 13,
+  "q": "On a permit-required confined space entry, who signs the permit to authorize entry?",
+  "o": [
+   "Attendant",
+   "Entry supervisor",
+   "Entrant",
+   "Any competent person"
+  ],
+  "a": "B",
+  "ref": "1926.1205",
+  "d": 1
+ },
+ {
+  "n": 14,
+  "q": "Which action is a confined space attendant NOT permitted to take?",
+  "o": [
+   "Monitor entrants' status",
+   "Summon rescue services",
+   "Enter the space to perform rescue",
+   "Maintain an accurate count of entrants"
+  ],
+  "a": "C",
+  "ref": "1926.1209",
+  "d": 1
+ },
+ {
+  "n": 15,
+  "q": "What is the acceptable oxygen range for safe entry into a confined space?",
+  "o": [
+   "18% to 25%",
+   "19.5% to 23.5%",
+   "20.9% to 23%",
+   "16% to 21%"
+  ],
+  "a": "B",
+  "ref": "1926.1202",
+  "d": 1
+ },
+ {
+  "n": 16,
+  "q": "A flammable atmosphere is considered hazardous when it exceeds what percentage of its LFL?",
+  "o": [
+   "5%",
+   "10%",
+   "20%",
+   "25%"
+  ],
+  "a": "B",
+  "ref": "1926.1202",
+  "d": 1
+ },
+ {
+  "n": 17,
+  "q": "When must a competent person inspect an excavation under Subpart P?",
+  "o": [
+   "Daily before work starts, as needed during the shift, and after rainstorms or other hazard-increasing events",
+   "Weekly",
+   "Only after rain",
+   "Only when depth exceeds 20 ft"
+  ],
+  "a": "A",
+  "ref": "1926.651(k)",
+  "d": 1
+ },
+ {
+  "n": 18,
+  "q": "Atmospheric testing in an excavation is required where an oxygen-deficient or hazardous atmosphere could reasonably exist and depth exceeds:",
+  "o": [
+   "4 ft",
+   "5 ft",
+   "6 ft",
+   "20 ft"
+  ],
+  "a": "A",
+  "ref": "1926.651(g)",
+  "d": 1
+ },
+ {
+  "n": 19,
+  "q": "Unless the excavation is entirely in stable rock, a protective system is required at what depth?",
+  "o": [
+   "4 ft",
+   "5 ft",
+   "6 ft",
+   "10 ft"
+  ],
+  "a": "B",
+  "ref": "1926.652(a)",
+  "d": 1
+ },
+ {
+  "n": 20,
+  "q": "Safety nets must be installed as close as practicable under the work surface, but never more than how far below?",
+  "o": [
+   "10 ft",
+   "20 ft",
+   "25 ft",
+   "30 ft"
+  ],
+  "a": "D",
+  "ref": "1926.502(c)(1)",
+  "d": 1
+ },
+ {
+  "n": 21,
+  "q": "On a low-slope roof, a warning line system must be erected no less than how far from the roof edge (general roofing work)?",
+  "o": [
+   "4 ft",
+   "6 ft",
+   "10 ft",
+   "15 ft"
+  ],
+  "a": "B",
+  "ref": "1926.502(f)(1)",
+  "d": 1
+ },
+ {
+  "n": 22,
+  "q": "Under Subpart M, a low-slope roof has a slope of less than or equal to:",
+  "o": [
+   "2 in 12",
+   "3 in 12",
+   "4 in 12",
+   "6 in 12"
+  ],
+  "a": "C",
+  "ref": "1926.500(b)",
+  "d": 1
+ },
+ {
+  "n": 23,
+  "q": "When using a personal fall arrest system, what does OSHA require for rescue?",
+  "o": [
+   "Rescue within 1 hour",
+   "Prompt rescue of employees after a fall, or assurance they can self-rescue",
+   "Calling the fire department only",
+   "Rescue within 15 minutes, by regulation text"
+  ],
+  "a": "B",
+  "ref": "1926.502(d)(20)",
+  "d": 2
+ },
+ {
+  "n": 24,
+  "q": "A positioning device system must be rigged so the worker cannot free fall more than:",
+  "o": [
+   "2 ft",
+   "4 ft",
+   "6 ft",
+   "3.5 ft"
+  ],
+  "a": "A",
+  "ref": "1926.502(e)(1)",
+  "d": 1
+ },
+ {
+  "n": 25,
+  "q": "Minimum clearance for unqualified workers and equipment near overhead lines of 50 kV or less:",
+  "o": [
+   "6 ft",
+   "10 ft",
+   "15 ft",
+   "20 ft"
+  ],
+  "a": "B",
+  "ref": "1926.1408 / 1926.416",
+  "d": 1
+ },
+ {
+  "n": 26,
+  "q": "Flexible cords used on construction sites must be:",
+  "o": [
+   "Rated hard or extra-hard usage",
+   "Rated light duty",
+   "SJ type only",
+   "Any UL-listed cord"
+  ],
+  "a": "A",
+  "ref": "1926.405(g)",
+  "d": 1
+ },
+ {
+  "n": 27,
+  "q": "Under NFPA 70E, the arc flash boundary is the distance at which incident energy equals:",
+  "o": [
+   "1.2 cal/cm2",
+   "4 cal/cm2",
+   "8 cal/cm2",
+   "40 cal/cm2"
+  ],
+  "a": "A",
+  "ref": "NFPA 70E 130.5",
+  "d": 1
+ },
+ {
+  "n": 28,
+  "q": "Under NFPA 70E, an energized electrical work permit is generally required when:",
+  "o": [
+   "Work is within the restricted approach boundary or the arc flash boundary of energized parts (with testing/troubleshooting exemptions)",
+   "Any work on de-energized equipment",
+   "Only over 600 V",
+   "Only during voltage testing"
+  ],
+  "a": "A",
+  "ref": "NFPA 70E 130.2",
+  "d": 1
+ },
+ {
+  "n": 29,
+  "q": "Who must supervise crane assembly and disassembly under Subpart CC?",
+  "o": [
+   "An A/D director who meets competent and qualified criteria",
+   "The crane operator",
+   "The signal person",
+   "Any rigger"
+  ],
+  "a": "A",
+  "ref": "1926.1404",
+  "d": 1
+ },
+ {
+  "n": 30,
+  "q": "Crane operator certification under 1926.1427 is obtained through:",
+  "o": [
+   "An accredited crane operator testing organization (or an audited employer program)",
+   "Employer sign-off only",
+   "OSHA",
+   "The crane manufacturer"
+  ],
+  "a": "A",
+  "ref": "1926.1427",
+  "d": 1
+ },
+ {
+  "n": 31,
+  "q": "When must a rigger be a qualified rigger under Subpart CC?",
+  "o": [
+   "During assembly/disassembly and when hooking, unhooking, or guiding loads within the fall zone",
+   "Never",
+   "Only for loads over 10 tons",
+   "Only for tower cranes"
+  ],
+  "a": "A",
+  "ref": "1926.1404(r) / 1926.1425",
+  "d": 1
+ },
+ {
+  "n": 32,
+  "q": "Under Subpart CC, who conducts the shift inspection of a crane?",
+  "o": [
+   "A qualified person, annually only",
+   "A competent person, each shift",
+   "The operator, weekly",
+   "A third party, monthly"
+  ],
+  "a": "B",
+  "ref": "1926.1412(d)",
+  "d": 1
+ },
+ {
+  "n": 33,
+  "q": "Earthmoving equipment with an obstructed rear view must have:",
+  "o": [
+   "A reverse signal alarm audible above surrounding noise, or an observer signaling it is safe",
+   "A horn only",
+   "Strobe lights only",
+   "Nothing if it travels slowly"
+  ],
+  "a": "A",
+  "ref": "1926.602(a)(9)",
+  "d": 1
+ },
+ {
+  "n": 34,
+  "q": "Workers exposed to traffic in a highway work zone should wear high-visibility apparel meeting ANSI/ISEA 107:",
+  "o": [
+   "Class 1",
+   "Any orange shirt",
+   "Class 2 or Class 3",
+   "Class E only"
+  ],
+  "a": "C",
+  "ref": "MUTCD 6D.03 / ANSI 107",
+  "d": 1
+ },
+ {
+  "n": 35,
+  "q": "The OSHA PEL for lead in construction (8-hr TWA) is:",
+  "o": [
+   "30 ug/m3",
+   "50 ug/m3",
+   "100 ug/m3",
+   "5 ug/m3"
+  ],
+  "a": "B",
+  "ref": "1926.62",
+  "d": 1
+ },
+ {
+  "n": 36,
+  "q": "The action level for respirable crystalline silica under 1926.1153 is:",
+  "o": [
+   "25 ug/m3",
+   "50 ug/m3",
+   "100 ug/m3",
+   "10 ug/m3"
+  ],
+  "a": "A",
+  "ref": "1926.1153",
+  "d": 1
+ },
+ {
+  "n": 37,
+  "q": "The OSHA PEL for asbestos (8-hr TWA) is:",
+  "o": [
+   "0.1 f/cc",
+   "1.0 f/cc",
+   "0.5 f/cc",
+   "0.01 f/cc"
+  ],
+  "a": "A",
+  "ref": "1926.1101",
+  "d": 1
+ },
+ {
+  "n": 38,
+  "q": "Under GHS-aligned HazCom, which signal word indicates the more severe hazard?",
+  "o": [
+   "Caution",
+   "Warning",
+   "Danger",
+   "Notice"
+  ],
+  "a": "C",
+  "ref": "1910.1200 App C",
+  "d": 1
+ },
+ {
+  "n": 39,
+  "q": "OSHA's exchange rate for noise exposure is:",
+  "o": [
+   "3 dB",
+   "5 dB",
+   "10 dB",
+   "6 dB"
+  ],
+  "a": "B",
+  "ref": "1910.95 / 1926.52",
+  "d": 1
+ },
+ {
+  "n": 40,
+  "q": "Which index best evaluates environmental heat stress by combining temperature, humidity, radiant heat, and air movement?",
+  "o": [
+   "Dry bulb temperature",
+   "WBGT",
+   "Relative humidity",
+   "Wind chill"
+  ],
+  "a": "B",
+  "ref": "ACGIH / NIOSH heat",
+  "d": 1
+ },
+ {
+  "n": 41,
+  "q": "The load constant in the revised NIOSH lifting equation is:",
+  "o": [
+   "35 lb",
+   "51 lb",
+   "50 lb",
+   "70 lb"
+  ],
+  "a": "B",
+  "ref": "NIOSH lifting equation",
+  "d": 1
+ },
+ {
+  "n": 42,
+  "q": "Which of the following is a leading indicator?",
+  "o": [
+   "DART rate",
+   "Near-miss reports and safety observations completed",
+   "Lost workday rate",
+   "Workers' comp costs"
+  ],
+  "a": "B",
+  "ref": "Leading indicators",
+  "d": 3
+ },
+ {
+  "n": 43,
+  "q": "A contractor had 4 DART cases in 400,000 hours worked. What is the DART rate?",
+  "o": [
+   "1",
+   "2",
+   "4",
+   "0.5"
+  ],
+  "a": "B",
+  "ref": "4 x 200,000 / 400,000",
+  "d": 3
+ },
+ {
+  "n": 44,
+  "q": "The OSHA 300A summary must be posted during what period?",
+  "o": [
+   "Jan 1 to Mar 31",
+   "Feb 1 to Apr 30",
+   "All year",
+   "Mar 1 to May 31"
+  ],
+  "a": "B",
+  "ref": "1904.32",
+  "d": 3
+ },
+ {
+  "n": 45,
+  "q": "How long must OSHA 300 logs be retained?",
+  "o": [
+   "3 years",
+   "5 years following the year covered",
+   "7 years",
+   "30 years"
+  ],
+  "a": "B",
+  "ref": "1904.33",
+  "d": 3
+ },
+ {
+  "n": 46,
+  "q": "Employee exposure records must generally be retained for:",
+  "o": [
+   "5 years",
+   "10 years",
+   "30 years",
+   "Duration of employment only"
+  ],
+  "a": "C",
+  "ref": "1910.102",
+  "d": 3
+ },
+ {
+  "n": 47,
+  "q": "An employer wishing to contest an OSHA citation must file a notice of contest within:",
+  "o": [
+   "10 calendar days",
+   "15 working days",
+   "30 calendar days",
+   "5 working days"
+  ],
+  "a": "B",
+  "ref": "OSH Act Sec 10",
+  "d": 3
+ },
+ {
+  "n": 48,
+  "q": "An OSHA citation must be posted at or near the place of the violation for:",
+  "o": [
+   "3 working days or until abated, whichever is longer",
+   "1 day",
+   "10 days",
+   "Until the informal conference"
+  ],
+  "a": "A",
+  "ref": "1903.16",
+  "d": 3
+ },
+ {
+  "n": 49,
+  "q": "What is the first step in conducting a Job Hazard Analysis?",
+  "o": [
+   "Identify controls",
+   "Select the job and break it into steps",
+   "Train the crew",
+   "Have workers sign it"
+  ],
+  "a": "B",
+  "ref": "OSHA 3071",
+  "d": 1
+ },
+ {
+  "n": 50,
+  "q": "An approved safety can for flammable liquids has a maximum capacity of:",
+  "o": [
+   "1 gal",
+   "2 gal",
+   "5 gal",
+   "10 gal"
+  ],
+  "a": "C",
+  "ref": "1926.152",
+  "d": 1
+ },
+ {
+  "n": 51,
+  "q": "Under Subpart X, a stairway needs at least one handrail and a stair rail system on unprotected sides when it has:",
+  "o": [
+   "2 or more risers",
+   "4 or more risers or rises more than 30 in",
+   "6 or more risers",
+   "Any rise over 48 in"
+  ],
+  "a": "B",
+  "ref": "1926.1052(c)(1)",
+  "d": 1
+ },
+ {
+  "n": 52,
+  "q": "Rungs on a portable ladder must be spaced:",
+  "o": [
+   "8 to 12 in apart",
+   "10 to 14 in apart",
+   "12 to 16 in apart",
+   "14 to 18 in apart"
+  ],
+  "a": "B",
+  "ref": "1926.1053(a)(3)",
+  "d": 1
+ },
+ {
+  "n": 53,
+  "q": "Under 1926.1053, cages, wells, ladder safety devices, or self-retracting lifelines are required on fixed ladders when the climb length is:",
+  "o": [
+   "10 ft or more",
+   "20 ft or more",
+   "24 ft or more",
+   "30 ft or more"
+  ],
+  "a": "C",
+  "ref": "1926.1053(a)(19)",
+  "d": 1
+ },
+ {
+  "n": 54,
+  "q": "A crew forms footings with protruding rebar below a walkway. Under 1926.701(b), what is required?",
+  "o": [
+   "Warning signs only",
+   "Guard the rebar to eliminate the impalement hazard",
+   "Flag the rebar with orange tape",
+   "Nothing if the rebar is under 6 in"
+  ],
+  "a": "B",
+  "ref": "1926.701(b)",
+  "d": 1
+ },
+ {
+  "n": 55,
+  "q": "A masonry wall under construction requires a limited access zone. How wide must it be?",
+  "o": [
+   "Equal to the wall height",
+   "Wall height plus 4 ft",
+   "10 ft",
+   "Wall height plus 10 ft"
+  ],
+  "a": "B",
+  "ref": "1926.706(a)",
+  "d": 1
+ },
+ {
+  "n": 56,
+  "q": "During post-tensioning of concrete, what does 1926.701(c) prohibit?",
+  "o": [
+   "Using hydraulic jacks",
+   "Employees behind the jack during tensioning, except those essential to the operation",
+   "Tensioning in cold weather",
+   "Tensioning without an engineer present"
+  ],
+  "a": "B",
+  "ref": "1926.701(c)",
+  "d": 1
+ },
+ {
+  "n": 57,
+  "q": "Before demolition starts, what does 1926.850(a) require?",
+  "o": [
+   "A city permit",
+   "An engineering survey by a competent person",
+   "A PE-stamped demolition plan for every job",
+   "Asbestos abatement by the owner"
+  ],
+  "a": "B",
+  "ref": "1926.850(a)",
+  "d": 1
+ },
+ {
+  "n": 58,
+  "q": "Demolition debris chutes must be fully enclosed when the chute angle from horizontal is more than:",
+  "o": [
+   "30 degrees",
+   "45 degrees",
+   "60 degrees",
+   "75 degrees"
+  ],
+  "a": "B",
+  "ref": "1926.852(a)",
+  "d": 1
+ },
+ {
+  "n": 59,
+  "q": "Under 1910.252, how long must a fire watch be kept after hot work is completed?",
+  "o": [
+   "10 minutes",
+   "At least 30 minutes",
+   "2 hours",
+   "Until the end of the shift"
+  ],
+  "a": "B",
+  "ref": "1910.252(a)(2)(iii)",
+  "d": 2
+ },
+ {
+  "n": 60,
+  "q": "Who can operate a powder-actuated tool under 1926.302(e)?",
+  "o": [
+   "Any journeyman",
+   "Only employees trained in operating that specific tool",
+   "Only licensed electricians",
+   "Anyone 18 or older"
+  ],
+  "a": "B",
+  "ref": "1926.302(e)(1)",
+  "d": 1
+ },
+ {
+  "n": 61,
+  "q": "On a bench grinder, the maximum clearance between the work rest and the wheel is:",
+  "o": [
+   "1/16 in",
+   "1/8 in",
+   "1/4 in",
+   "1/2 in"
+  ],
+  "a": "B",
+  "ref": "1926.303(c)(2)",
+  "d": 1
+ },
+ {
+  "n": 62,
+  "q": "Compressed air used for cleaning must be reduced to less than:",
+  "o": [
+   "15 psi",
+   "30 psi",
+   "50 psi",
+   "90 psi"
+  ],
+  "a": "B",
+  "ref": "1926.302(b)(4)",
+  "d": 1
+ },
+ {
+  "n": 63,
+  "q": "In construction, scissor lifts are regulated mainly under:",
+  "o": [
+   "1926.453, aerial lifts",
+   "Subpart L, as mobile supported scaffolds",
+   "Subpart CC",
+   "Subpart N"
+  ],
+  "a": "B",
+  "ref": "1926.451/452(w)",
+  "d": 1
+ },
+ {
+  "n": 64,
+  "q": "Without guying, tying, or bracing, a supported scaffold's maximum height-to-base-width ratio is:",
+  "o": [
+   "2:1",
+   "3:1",
+   "4:1",
+   "6:1"
+  ],
+  "a": "C",
+  "ref": "1926.451(c)(1)",
+  "d": 1
+ },
+ {
+  "n": 65,
+  "q": "When scaffold planks are overlapped to create a long platform, the overlap must be at least:",
+  "o": [
+   "6 in",
+   "12 in",
+   "18 in",
+   "24 in"
+  ],
+  "a": "B",
+  "ref": "1926.451(b)(7)",
+  "d": 1
+ },
+ {
+  "n": 66,
+  "q": "On a two-point adjustable suspension scaffold, workers must be protected by:",
+  "o": [
+   "Guardrails only",
+   "PFAS only",
+   "Both a guardrail system and a PFAS",
+   "Safety nets"
+  ],
+  "a": "C",
+  "ref": "1926.451(g)(1)(ii)",
+  "d": 1
+ },
+ {
+  "n": 67,
+  "q": "Under HazCom, additional training is required when:",
+  "o": [
+   "Each year",
+   "A new chemical hazard is introduced into the work area",
+   "Only when an SDS is revised",
+   "At the start of each project only"
+  ],
+  "a": "B",
+  "ref": "1910.1200(h)",
+  "d": 4
+ },
+ {
+  "n": 68,
+  "q": "Under 1910.134, what must happen before a worker is fit tested?",
+  "o": [
+   "Annual training",
+   "A medical evaluation",
+   "A spirometry test",
+   "A supervisor sign-off"
+  ],
+  "a": "B",
+  "ref": "1910.134(e)",
+  "d": 1
+ },
+ {
+  "n": 69,
+  "q": "The assigned protection factor of a half-mask air-purifying respirator is:",
+  "o": [
+   "5",
+   "10",
+   "25",
+   "50"
+  ],
+  "a": "B",
+  "ref": "1910.134 Table 1",
+  "d": 1
+ },
+ {
+  "n": 70,
+  "q": "The assigned protection factor of a full-facepiece air-purifying respirator is:",
+  "o": [
+   "10",
+   "25",
+   "50",
+   "1,000"
+  ],
+  "a": "C",
+  "ref": "1910.134 Table 1",
+  "d": 1
+ },
+ {
+  "n": 71,
+  "q": "Under 1926.1153, what must a written silica exposure control plan include?",
+  "o": [
+   "An industrial hygienist's signature",
+   "A description of tasks, controls, housekeeping, and procedures to restrict access",
+   "Quarterly air sampling",
+   "OSHA approval"
+  ],
+  "a": "B",
+  "ref": "1926.1153(g)",
+  "d": 1
+ },
+ {
+  "n": 72,
+  "q": "Silica medical surveillance is required when a worker must wear a respirator under the standard for:",
+  "o": [
+   "10 or more days per year",
+   "30 or more days per year",
+   "60 or more days per year",
+   "Any day"
+  ],
+  "a": "B",
+  "ref": "1926.1153(h)",
+  "d": 1
+ },
+ {
+  "n": 73,
+  "q": "Under the lead standard for construction, a worker must be medically removed when blood lead is at or above:",
+  "o": [
+   "30 ug/dL",
+   "40 ug/dL",
+   "50 ug/dL",
+   "60 ug/dL"
+  ],
+  "a": "C",
+  "ref": "1926.62(k)",
+  "d": 1
+ },
+ {
+  "n": 74,
+  "q": "Removing thermal system insulation that contains asbestos is classified as:",
+  "o": [
+   "Class I",
+   "Class II",
+   "Class III",
+   "Class IV"
+  ],
+  "a": "A",
+  "ref": "1926.1101(b)",
+  "d": 1
+ },
+ {
+  "n": 75,
+  "q": "Under OSHA's 5-dB exchange rate, how many hours of exposure are allowed at 95 dBA?",
+  "o": [
+   "2",
+   "4",
+   "6",
+   "8"
+  ],
+  "a": "B",
+  "ref": "1926.52 Table D-2",
+  "d": 1
+ },
+ {
+  "n": 76,
+  "q": "A worker in the heat becomes confused and has hot skin. What should you do first?",
+  "o": [
+   "Give salt tablets",
+   "Call 911 and start cooling the worker immediately",
+   "Have the worker rest in the sun",
+   "Wait to see if symptoms get better"
+  ],
+  "a": "B",
+  "ref": "OSHA heat illness",
+  "d": 2
+ },
+ {
+  "n": 77,
+  "q": "A nuclear density gauge is used on site. Which three principles reduce radiation exposure?",
+  "o": [
+   "Time, distance, shielding",
+   "PPE, signage, training",
+   "Ventilation, monitoring, rotation",
+   "Labeling, storage, disposal"
+  ],
+  "a": "A",
+  "ref": "Radiation protection",
+  "d": 1
+ },
+ {
+  "n": 78,
+  "q": "Under 1910.1030, the hepatitis B vaccine must be offered to designated first aid providers within:",
+  "o": [
+   "24 hours",
+   "10 working days of initial assignment",
+   "30 days",
+   "90 days"
+  ],
+  "a": "B",
+  "ref": "1910.1030(f)(2)",
+  "d": 2
+ },
+ {
+  "n": 79,
+  "q": "Under 1926.50, when no medical facility is reasonably accessible, a trained first aid person must be available. OSHA generally interprets reasonably accessible for life-threatening injuries as:",
+  "o": [
+   "3 to 4 minutes",
+   "15 minutes",
+   "30 minutes",
+   "1 hour"
+  ],
+  "a": "A",
+  "ref": "OSHA interpretation 1926.50",
+  "d": 2
+ },
+ {
+  "n": 80,
+  "q": "Under ANSI Z358.1, an emergency eyewash must be reachable within:",
+  "o": [
+   "10 seconds",
+   "30 seconds",
+   "1 minute",
+   "100 ft"
+  ],
+  "a": "A",
+  "ref": "ANSI Z358.1",
+  "d": 2
+ },
+ {
+  "n": 81,
+  "q": "Under 1926.51, how many toilets are required for a site with 20 or fewer employees?",
+  "o": [
+   "1",
+   "2",
+   "3",
+   "None if portable facilities are nearby"
+  ],
+  "a": "A",
+  "ref": "1926.51 Table D-1",
+  "d": 1
+ },
+ {
+  "n": 82,
+  "q": "The minimum illumination for general construction areas under 1926.56 is:",
+  "o": [
+   "3 foot-candles",
+   "5 foot-candles",
+   "10 foot-candles",
+   "30 foot-candles"
+  ],
+  "a": "B",
+  "ref": "1926.56 Table D-3",
+  "d": 1
+ },
+ {
+  "n": 83,
+  "q": "Where more than 5 gallons of flammable liquids are in use, a fire extinguisher rated at least 10B must be within:",
+  "o": [
+   "25 ft",
+   "50 ft",
+   "75 ft",
+   "100 ft"
+  ],
+  "a": "B",
+  "ref": "1926.150(c)(1)(iv)",
+  "d": 2
+ },
+ {
+  "n": 84,
+  "q": "Outside an approved storage cabinet, how much flammable liquid can be stored in a single room under 1926.152?",
+  "o": [
+   "10 gal",
+   "25 gal",
+   "60 gal",
+   "120 gal"
+  ],
+  "a": "B",
+  "ref": "1926.152(b)(1)",
+  "d": 1
+ },
+ {
+  "n": 85,
+  "q": "The maximum amount of Class I or II flammable liquid allowed in a single storage cabinet is:",
+  "o": [
+   "25 gal",
+   "60 gal",
+   "120 gal",
+   "200 gal"
+  ],
+  "a": "B",
+  "ref": "1926.152(b)(3)",
+  "d": 1
+ },
+ {
+  "n": 86,
+  "q": "Under 1926.153, how must LP-gas cylinders be stored?",
+  "o": [
+   "Inside buildings near heaters",
+   "Not inside buildings",
+   "In any locked room",
+   "Lying horizontally"
+  ],
+  "a": "B",
+  "ref": "1926.153(j)",
+  "d": 1
+ },
+ {
+  "n": 87,
+  "q": "What is the main goal of an incident investigation?",
+  "o": [
+   "Finding who's to blame",
+   "Identifying root causes so you can prevent it happening again",
+   "Satisfying the insurance carrier",
+   "Completing the OSHA 301"
+  ],
+  "a": "B",
+  "ref": "Incident investigation",
+  "d": 2
+ },
+ {
+  "n": 88,
+  "q": "An Ishikawa diagram used in root cause analysis is also known as a:",
+  "o": [
+   "Pareto chart",
+   "Fishbone diagram",
+   "Fault tree",
+   "Gantt chart"
+  ],
+  "a": "B",
+  "ref": "Root cause tools",
+  "d": 2
+ },
+ {
+  "n": 89,
+  "q": "In a risk matrix, risk is usually calculated as:",
+  "o": [
+   "Severity plus exposure",
+   "Severity times likelihood",
+   "Hazards divided by controls",
+   "Frequency times cost"
+  ],
+  "a": "B",
+  "ref": "Risk assessment",
+  "d": 3
+ },
+ {
+  "n": 90,
+  "q": "Watching workers apply training on the job measures which Kirkpatrick level?",
+  "o": [
+   "Level 1, reaction",
+   "Level 2, learning",
+   "Level 3, behavior",
+   "Level 4, results"
+  ],
+  "a": "C",
+  "ref": "Kirkpatrick model",
+  "d": 4
+ },
+ {
+  "n": 91,
+  "q": "Which ANSI standard covers criteria for accepted practices in safety, health, and environmental training?",
+  "o": [
+   "ANSI Z10",
+   "ANSI Z490.1",
+   "ANSI A10.32",
+   "ANSI Z359.1"
+  ],
+  "a": "B",
+  "ref": "ANSI/ASSP Z490.1",
+  "d": 4
+ },
+ {
+  "n": 92,
+  "q": "Which international standard covers occupational health and safety management systems?",
+  "o": [
+   "ISO 9001",
+   "ISO 14001",
+   "ISO 45001",
+   "ISO 31000"
+  ],
+  "a": "C",
+  "ref": "ISO 45001",
+  "d": 3
+ },
+ {
+  "n": 93,
+  "q": "The ANSI/ASSP A10 series of standards covers:",
+  "o": [
+   "General industry machine guarding",
+   "Construction and demolition operations",
+   "Laboratory safety",
+   "Maritime operations"
+  ],
+  "a": "B",
+  "ref": "ANSI/ASSP A10",
+  "d": 3
+ },
+ {
+  "n": 94,
+  "q": "A contractor has 60 lost workdays and 300,000 hours worked. What is the severity rate?",
+  "o": [
+   "20",
+   "40",
+   "60",
+   "200"
+  ],
+  "a": "B",
+  "ref": "60 x 200,000 / 300,000",
+  "d": 3
+ },
+ {
+  "n": 95,
+  "q": "Which treatment makes an injury OSHA recordable?",
+  "o": [
+   "An ice pack",
+   "A prescription medication",
+   "A tetanus shot",
+   "Butterfly bandages"
+  ],
+  "a": "B",
+  "ref": "1904.7(b)(5)",
+  "d": 3
+ },
+ {
+  "n": 96,
+  "q": "Under 1904.29, a recordable case must be entered on the OSHA 300 log within:",
+  "o": [
+   "24 hours",
+   "7 calendar days",
+   "14 days",
+   "30 days"
+  ],
+  "a": "B",
+  "ref": "1904.29(b)(3)",
+  "d": 3
+ },
+ {
+  "n": 97,
+  "q": "Who records injuries of temporary staffing-agency workers on the OSHA 300 log?",
+  "o": [
+   "The staffing agency, always",
+   "The host employer that supervises them day to day",
+   "Both employers",
+   "Neither"
+  ],
+  "a": "B",
+  "ref": "1904.31(b)(2)",
+  "d": 3
+ },
+ {
+  "n": 98,
+  "q": "Which type of OSHA inspection gets the highest priority?",
+  "o": [
+   "Programmed inspections",
+   "Imminent danger",
+   "Employee complaints",
+   "Follow-ups"
+  ],
+  "a": "B",
+  "ref": "OSHA FOM Ch 2",
+  "d": 3
+ },
+ {
+  "n": 99,
+  "q": "OSHA's General Duty Clause is found in:",
+  "o": [
+   "Section 5(a)(1) of the OSH Act",
+   "Section 11(c)",
+   "29 CFR 1926.20",
+   "Section 17"
+  ],
+  "a": "A",
+  "ref": "OSH Act 5(a)(1)",
+  "d": 3
+ },
+ {
+  "n": 100,
+  "q": "Under Section 11(c), how long does a worker have to file a retaliation complaint?",
+  "o": [
+   "10 days",
+   "30 days",
+   "90 days",
+   "180 days"
+  ],
+  "a": "B",
+  "ref": "OSH Act 11(c)",
+  "d": 3
+ },
+ {
+  "n": 101,
+  "q": "Under 1926.552, who may ride a material hoist?",
+  "o": [
+   "Anyone wearing a harness",
+   "No one, except for inspection and maintenance",
+   "Supervisors only",
+   "Workers carrying materials"
+  ],
+  "a": "B",
+  "ref": "1926.552(b)",
+  "d": 1
+ },
+ {
+  "n": 102,
+  "q": "For a crane-suspended personnel platform, the hoisted platform and its load must not exceed what share of the crane's rated capacity?",
+  "o": [
+   "25%",
+   "50%",
+   "75%",
+   "100%"
+  ],
+  "a": "B",
+  "ref": "1926.1431(f)",
+  "d": 1
+ },
+ {
+  "n": 103,
+  "q": "When is a trial lift with a personnel platform required under 1926.1431?",
+  "o": [
+   "Once per project",
+   "Each shift before hoisting personnel, and after the crane is moved or set up again",
+   "Weekly",
+   "Only for lifts over 100 ft"
+  ],
+  "a": "B",
+  "ref": "1926.1431(h)",
+  "d": 1
+ },
+ {
+  "n": 104,
+  "q": "Under 1926.251, how often must rigging slings be inspected?",
+  "o": [
+   "Monthly",
+   "Each day before use, by a competent person",
+   "Annually",
+   "Only after overloading"
+  ],
+  "a": "B",
+  "ref": "1926.251(a)(6)",
+  "d": 1
+ },
+ {
+  "n": 105,
+  "q": "An alloy steel chain sling must have a permanently attached tag showing:",
+  "o": [
+   "Only the manufacturer",
+   "Size, grade, rated capacity, and reach",
+   "Purchase date",
+   "Last inspection date only"
+  ],
+  "a": "B",
+  "ref": "1926.251(b)",
+  "d": 1
+ },
+ {
+  "n": 106,
+  "q": "Which wire rope condition requires removing the rope from service?",
+  "o": [
+   "Light surface rust",
+   "Birdcaging, kinking, or crushing",
+   "Lubricant on the rope",
+   "Normal stretch"
+  ],
+  "a": "B",
+  "ref": "1926.1413",
+  "d": 1
+ },
+ {
+  "n": 107,
+  "q": "A crane will work near a 345 kV line. What's the minimum clearance under Table A of 1926.1408?",
+  "o": [
+   "15 ft",
+   "20 ft",
+   "25 ft",
+   "35 ft"
+  ],
+  "a": "B",
+  "ref": "1926.1408 Table A",
+  "d": 1
+ },
+ {
+  "n": 108,
+  "q": "Under 1926.1402, who is responsible for making sure ground conditions can support the crane?",
+  "o": [
+   "The crane operator",
+   "The controlling entity",
+   "The rigger",
+   "The crane rental company"
+  ],
+  "a": "B",
+  "ref": "1926.1402(c)",
+  "d": 1
+ },
+ {
+  "n": 109,
+  "q": "Under 1926.1424, what is required for the swing radius of the crane's rotating superstructure?",
+  "o": [
+   "Nothing if a spotter is present",
+   "Mark or barricade the area to keep workers out",
+   "Post signs only",
+   "Use a tagline"
+  ],
+  "a": "B",
+  "ref": "1926.1424(a)",
+  "d": 1
+ },
+ {
+  "n": 110,
+  "q": "Before steel erection starts, the controlling contractor must give written notice that concrete in footings and piers has reached what share of its intended minimum compressive strength?",
+  "o": [
+   "50%",
+   "75%",
+   "90%",
+   "100%"
+  ],
+  "a": "B",
+  "ref": "1926.752(a)",
+  "d": 1
+ },
+ {
+  "n": 111,
+  "q": "Under Subpart R, columns must be anchored with at least how many anchor rods?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "a": "C",
+  "ref": "1926.755(a)(1)",
+  "d": 1
+ },
+ {
+  "n": 112,
+  "q": "In a controlled decking zone, the maximum area of unsecured decking is:",
+  "o": [
+   "1,000 sq ft",
+   "2,000 sq ft",
+   "3,000 sq ft",
+   "5,000 sq ft"
+  ],
+  "a": "C",
+  "ref": "1926.760(c)",
+  "d": 1
+ },
+ {
+  "n": 113,
+  "q": "In a multiple lift (Christmas tree) during steel erection, the maximum number of members is:",
+  "o": [
+   "3",
+   "4",
+   "5",
+   "6"
+  ],
+  "a": "C",
+  "ref": "1926.753(e)",
+  "d": 1
+ },
+ {
+  "n": 114,
+  "q": "Why must field-installed shear connectors wait until decking is in place?",
+  "o": [
+   "To speed up welding",
+   "To remove a tripping hazard on the beams' top flanges",
+   "Because of welding code rules",
+   "To protect the paint"
+  ],
+  "a": "B",
+  "ref": "1926.754(c)",
+  "d": 1
+ },
+ {
+  "n": 115,
+  "q": "The ground pin is missing from a three-prong power tool plug. What should happen?",
+  "o": [
+   "Use it only with a GFCI",
+   "Remove the tool from service until it's repaired",
+   "Tape over the plug",
+   "Use an adapter"
+  ],
+  "a": "B",
+  "ref": "1926.404(f)",
+  "d": 1
+ },
+ {
+  "n": 116,
+  "q": "Under 1926.405, how must temporary lighting lamps be protected?",
+  "o": [
+   "With guards against accidental contact or breakage",
+   "With colored bulbs",
+   "At least 10 ft high",
+   "No requirement"
+  ],
+  "a": "A",
+  "ref": "1926.405(a)(2)(ii)(E)",
+  "d": 1
+ },
+ {
+  "n": 117,
+  "q": "What is the minimum depth of working space in front of electrical equipment rated 600 V or less under 1926.403?",
+  "o": [
+   "2 ft",
+   "3 ft",
+   "4 ft",
+   "6 ft"
+  ],
+  "a": "B",
+  "ref": "1926.403(i)(1)",
+  "d": 1
+ },
+ {
+  "n": 118,
+  "q": "Under NFPA 70E, what is the minimum arc rating for PPE Category 2?",
+  "o": [
+   "4 cal/cm2",
+   "8 cal/cm2",
+   "25 cal/cm2",
+   "40 cal/cm2"
+  ],
+  "a": "B",
+  "ref": "NFPA 70E 130.7",
+  "d": 1
+ },
+ {
+  "n": 119,
+  "q": "When can an unqualified person cross the limited approach boundary?",
+  "o": [
+   "Never",
+   "When escorted and advised by a qualified person",
+   "When wearing rubber gloves",
+   "When the voltage is under 600 V"
+  ],
+  "a": "B",
+  "ref": "NFPA 70E 130.4",
+  "d": 1
+ },
+ {
+  "n": 120,
+  "q": "Water is building up in a trench. What does Subpart P require?",
+  "o": [
+   "Stop all work permanently",
+   "No work in it unless there are adequate precautions, such as water removal monitored by a competent person",
+   "Workers must wear boots",
+   "Only pumps rated by a PE"
+  ],
+  "a": "B",
+  "ref": "1926.651(h)",
+  "d": 1
+ },
+ {
+  "n": 121,
+  "q": "Type A soil has an unconfined compressive strength of:",
+  "o": [
+   "0.5 tsf or less",
+   "0.5 to 1.5 tsf",
+   "1.5 tsf or more",
+   "3.0 tsf or more"
+  ],
+  "a": "C",
+  "ref": "1926 Subpart P App A",
+  "d": 1
+ },
+ {
+  "n": 122,
+  "q": "What is the maximum allowable slope for Type A soil in an excavation under 20 ft deep?",
+  "o": [
+   "1/2:1",
+   "3/4:1",
+   "1:1",
+   "1.5:1"
+  ],
+  "a": "B",
+  "ref": "1926 Subpart P App B",
+  "d": 1
+ },
+ {
+  "n": 123,
+  "q": "What is the maximum allowable slope for Type B soil?",
+  "o": [
+   "3/4:1",
+   "1:1",
+   "1.5:1",
+   "2:1"
+  ],
+  "a": "B",
+  "ref": "1926 Subpart P App B",
+  "d": 1
+ },
+ {
+  "n": 124,
+  "q": "Which of these is a manual soil classification test?",
+  "o": [
+   "Visual check for fissures",
+   "Thumb penetration test",
+   "Checking the weather",
+   "Measuring trench length"
+  ],
+  "a": "B",
+  "ref": "1926 Subpart P App A",
+  "d": 1
+ },
+ {
+  "n": 125,
+  "q": "How deep may earth be excavated below the bottom of a trench shield, if the shield is designed for it?",
+  "o": [
+   "1 ft",
+   "2 ft",
+   "3 ft",
+   "4 ft"
+  ],
+  "a": "B",
+  "ref": "1926.652(g)(2)",
+  "d": 1
+ },
+ {
+  "n": 126,
+  "q": "As excavation approaches the estimated location of a utility, what must the contractor do?",
+  "o": [
+   "Speed up digging",
+   "Find the exact location by safe and acceptable means, such as hand digging or vacuum excavation",
+   "Rely only on paint marks",
+   "Call OSHA"
+  ],
+  "a": "B",
+  "ref": "1926.651(b)(3)",
+  "d": 1
+ },
+ {
+  "n": 127,
+  "q": "Concrete bull float handles used near energized lines must be:",
+  "o": [
+   "Aluminum",
+   "Nonconductive or insulated",
+   "Steel",
+   "Wooden only if painted"
+  ],
+  "a": "B",
+  "ref": "1926.702(i)",
+  "d": 1
+ },
+ {
+  "n": 128,
+  "q": "While a concrete bucket is being hoisted, what is required?",
+  "o": [
+   "Workers can stand under it if they wear hard hats",
+   "No employee may be under the bucket",
+   "A tagline only",
+   "A spotter under the bucket"
+  ],
+  "a": "B",
+  "ref": "1926.702(e)",
+  "d": 1
+ },
+ {
+  "n": 129,
+  "q": "When can formwork and shores be removed?",
+  "o": [
+   "After 24 hours",
+   "When the concrete has reached enough strength, as shown by plans, specs, or tests",
+   "After 7 days, always",
+   "When the forms look dry"
+  ],
+  "a": "B",
+  "ref": "1926.703(e)",
+  "d": 1
+ },
+ {
+  "n": 130,
+  "q": "Under 1926.502(k), a fall protection plan for leading edge, precast, or residential work, when conventional protection is infeasible, must be prepared by:",
+  "o": [
+   "Any foreman",
+   "A qualified person",
+   "OSHA",
+   "The owner"
+  ],
+  "a": "B",
+  "ref": "1926.502(k)",
+  "d": 1
+ },
+ {
+  "n": 131,
+  "q": "A controlled access zone line must be set back from the leading edge by:",
+  "o": [
+   "2 to 6 ft",
+   "6 to 25 ft",
+   "10 to 50 ft",
+   "25 to 100 ft"
+  ],
+  "a": "B",
+  "ref": "1926.502(g)",
+  "d": 1
+ },
+ {
+  "n": 132,
+  "q": "Under Subpart M, a hole is a gap or void of at least:",
+  "o": [
+   "1 in",
+   "2 in",
+   "6 in",
+   "12 in"
+  ],
+  "a": "B",
+  "ref": "1926.500(b)",
+  "d": 1
+ },
+ {
+  "n": 133,
+  "q": "The minimum height of a toeboard is:",
+  "o": [
+   "2 in",
+   "3.5 in",
+   "4 in",
+   "6 in"
+  ],
+  "a": "B",
+  "ref": "1926.502(j)",
+  "d": 1
+ },
+ {
+  "n": 134,
+  "q": "A guardrail top rail must hold a force of at least:",
+  "o": [
+   "100 lb",
+   "150 lb",
+   "200 lb",
+   "300 lb"
+  ],
+  "a": "C",
+  "ref": "1926.502(b)(3)",
+  "d": 1
+ },
+ {
+  "n": 135,
+  "q": "A guardrail midrail must hold a force of at least:",
+  "o": [
+   "75 lb",
+   "150 lb",
+   "200 lb",
+   "250 lb"
+  ],
+  "a": "B",
+  "ref": "1926.502(b)(5)",
+  "d": 1
+ },
+ {
+  "n": 136,
+  "q": "A self-retracting lifeline that limits free fall to 2 ft or less must have a minimum breaking strength of:",
+  "o": [
+   "3,000 lb",
+   "5,000 lb",
+   "1,800 lb",
+   "2,000 lb"
+  ],
+  "a": "A",
+  "ref": "1926.502(d)(12)",
+  "d": 1
+ },
+ {
+  "n": 137,
+  "q": "Under Subpart M, snaphooks used in PFAS must be:",
+  "o": [
+   "Any type",
+   "The locking type",
+   "Non-locking with gates",
+   "Steel only"
+  ],
+  "a": "B",
+  "ref": "1926.502(d)(5)",
+  "d": 1
+ },
+ {
+  "n": 138,
+  "q": "When must a full-body harness be inspected?",
+  "o": [
+   "Monthly",
+   "Before each use",
+   "Annually",
+   "After a fall only"
+  ],
+  "a": "B",
+  "ref": "1926.502(d)(21)",
+  "d": 1
+ },
+ {
+  "n": 139,
+  "q": "Since 1998, body belts in construction are:",
+  "o": [
+   "Allowed for fall arrest",
+   "Prohibited for fall arrest, though still allowed in positioning systems",
+   "Required for ironworkers",
+   "Allowed below 15 ft"
+  ],
+  "a": "B",
+  "ref": "1926.502(d)",
+  "d": 1
+ },
+ {
+  "n": 140,
+  "q": "Under 1926.1053, single-rail ladders are:",
+  "o": [
+   "Allowed under 10 ft",
+   "Prohibited",
+   "Allowed with a spotter",
+   "Allowed for electrical work"
+  ],
+  "a": "B",
+  "ref": "1926.1053(b)(19)",
+  "d": 1
+ },
+ {
+  "n": 141,
+  "q": "What is the duty rating of a Type IA extra heavy-duty ladder?",
+  "o": [
+   "200 lb",
+   "250 lb",
+   "300 lb",
+   "375 lb"
+  ],
+  "a": "C",
+  "ref": "ANSI A14",
+  "d": 1
+ },
+ {
+  "n": 142,
+  "q": "Ladders used where workers or the ladder could contact energized equipment must have:",
+  "o": [
+   "Metal side rails",
+   "Nonconductive side rails",
+   "Rubber feet only",
+   "Hooks"
+  ],
+  "a": "B",
+  "ref": "1926.1053(b)(12)",
+  "d": 1
+ },
+ {
+  "n": 143,
+  "q": "Scaffold access is required when the platform is how far above or below the point of access?",
+  "o": [
+   "More than 1 ft",
+   "More than 2 ft",
+   "More than 4 ft",
+   "More than 6 ft"
+  ],
+  "a": "B",
+  "ref": "1926.451(e)(1)",
+  "d": 1
+ },
+ {
+  "n": 144,
+  "q": "In general, what is the minimum width of a scaffold work platform?",
+  "o": [
+   "12 in",
+   "18 in",
+   "24 in",
+   "30 in"
+  ],
+  "a": "B",
+  "ref": "1926.451(b)(2)",
+  "d": 1
+ },
+ {
+  "n": 145,
+  "q": "Can scaffold cross braces be used as a means of access?",
+  "o": [
+   "Yes",
+   "No",
+   "Yes, with a harness",
+   "Yes, under 10 ft"
+  ],
+  "a": "B",
+  "ref": "1926.451(e)(1)",
+  "d": 1
+ },
+ {
+  "n": 146,
+  "q": "Under 1926.454, who must train workers who use scaffolds?",
+  "o": [
+   "A competent person",
+   "A qualified person",
+   "Any coworker",
+   "OSHA"
+  ],
+  "a": "B",
+  "ref": "1926.454(a)",
+  "d": 4
+ },
+ {
+  "n": 147,
+  "q": "During storms or high winds, scaffold work is:",
+  "o": [
+   "Allowed with hard hats",
+   "Prohibited unless a competent person decides it's safe and workers have PFAS or windscreens",
+   "Always prohibited",
+   "Allowed below 20 ft"
+  ],
+  "a": "B",
+  "ref": "1926.451(f)(12)",
+  "d": 1
+ },
+ {
+  "n": 148,
+  "q": "Suspension scaffold ropes must support at least how many times the maximum intended load?",
+  "o": [
+   "4",
+   "6",
+   "8",
+   "10"
+  ],
+  "a": "B",
+  "ref": "1926.451(a)(3)",
+  "d": 1
+ },
+ {
+  "n": 149,
+  "q": "Under 1926.25, what must be done with form and scrap lumber that has protruding nails?",
+  "o": [
+   "Pile it near walkways",
+   "Clear it from work areas, passageways, and stairs",
+   "Burn it on site",
+   "Leave it until the end of the project"
+  ],
+  "a": "B",
+  "ref": "1926.25(a)",
+  "d": 1
+ },
+ {
+  "n": 150,
+  "q": "Under 1926.301, wrenches with sprung jaws are:",
+  "o": [
+   "Allowed for light work",
+   "Prohibited",
+   "Allowed if taped",
+   "Allowed with gloves"
+  ],
+  "a": "B",
+  "ref": "1926.301(b)",
+  "d": 1
+ },
+ {
+  "n": 151,
+  "q": "Under the Clean Water Act, construction sites disturbing at least how much land need NPDES stormwater permit coverage and a SWPPP?",
+  "o": [
+   "0.5 acre",
+   "1 acre",
+   "5 acres",
+   "10 acres"
+  ],
+  "a": "B",
+  "ref": "EPA CGP",
+  "d": 3
+ },
+ {
+  "n": 152,
+  "q": "SPCC rules apply when total aboveground oil storage capacity is more than:",
+  "o": [
+   "660 gal",
+   "1,320 gal",
+   "5,000 gal",
+   "10,000 gal"
+  ],
+  "a": "B",
+  "ref": "40 CFR 112",
+  "d": 3
+ },
+ {
+  "n": 153,
+  "q": "Under RCRA, what document tracks hazardous waste from cradle to grave?",
+  "o": [
+   "SDS",
+   "Uniform Hazardous Waste Manifest",
+   "Bill of lading only",
+   "OSHA 300 log"
+  ],
+  "a": "B",
+  "ref": "40 CFR 262",
+  "d": 3
+ },
+ {
+  "n": 154,
+  "q": "Which of these is a universal waste?",
+  "o": [
+   "Used batteries and fluorescent lamps",
+   "Concrete washout",
+   "Wood scraps",
+   "Topsoil"
+  ],
+  "a": "A",
+  "ref": "40 CFR 273",
+  "d": 3
+ },
+ {
+  "n": 155,
+  "q": "What is the most common control for fugitive dust on haul roads?",
+  "o": [
+   "Removing signage",
+   "Applying water",
+   "Lowering speed limits only",
+   "Using respirators"
+  ],
+  "a": "B",
+  "ref": "Dust control",
+  "d": 3
+ },
+ {
+  "n": 156,
+  "q": "Under 1926.35, an employer with 10 or fewer employees may communicate the emergency action plan:",
+  "o": [
+   "Not at all",
+   "Orally",
+   "Only in writing",
+   "Only by email"
+  ],
+  "a": "B",
+  "ref": "1926.35(e)",
+  "d": 2
+ },
+ {
+  "n": 157,
+  "q": "Under the 30/30 lightning guideline, when can outdoor work resume?",
+  "o": [
+   "10 minutes after the last thunder",
+   "30 minutes after the last thunder",
+   "When the rain stops",
+   "After 1 hour"
+  ],
+  "a": "B",
+  "ref": "NWS / NOAA",
+  "d": 2
+ },
+ {
+  "n": 158,
+  "q": "Which OSHA provision is used to cite workplace violence hazards?",
+  "o": [
+   "1926.2",
+   "The General Duty Clause",
+   "1910.12",
+   "1926.95"
+  ],
+  "a": "B",
+  "ref": "OSH Act 5(a)(1)",
+  "d": 3
+ },
+ {
+  "n": 159,
+  "q": "In behavior-based safety, what does ABC stand for?",
+  "o": [
+   "Audit, behavior, compliance",
+   "Antecedent, behavior, consequence",
+   "Action, barrier, control",
+   "Assess, brief, check"
+  ],
+  "a": "B",
+  "ref": "BBS",
+  "d": 4
+ },
+ {
+  "n": 160,
+  "q": "The domino theory of accident causation was developed by:",
+  "o": [
+   "James Reason",
+   "H.W. Heinrich",
+   "Frank Bird",
+   "W. Edwards Deming"
+  ],
+  "a": "B",
+  "ref": "Heinrich 1931",
+  "d": 3
+ },
+ {
+  "n": 161,
+  "q": "The Swiss cheese model of accident causation is credited to:",
+  "o": [
+   "Heinrich",
+   "James Reason",
+   "Bird",
+   "Petersen"
+  ],
+  "a": "B",
+  "ref": "Reason 1990",
+  "d": 3
+ },
+ {
+  "n": 162,
+  "q": "Unplanned indirect costs of injuries, like lost productivity and retraining, are usually:",
+  "o": [
+   "Smaller than direct costs",
+   "Larger than direct costs (the iceberg effect)",
+   "Equal to direct costs",
+   "Covered by insurance"
+  ],
+  "a": "B",
+  "ref": "Bird / iceberg",
+  "d": 3
+ },
+ {
+  "n": 163,
+  "q": "In workers' compensation, exclusive remedy means:",
+  "o": [
+   "Workers can always sue their employer",
+   "Workers' comp is generally the worker's sole remedy against the employer",
+   "Employers pick the doctor",
+   "OSHA pays the claim"
+  ],
+  "a": "B",
+  "ref": "Workers comp",
+  "d": 3
+ },
+ {
+  "n": 164,
+  "q": "Which of these is a lagging indicator?",
+  "o": [
+   "Safety audits completed",
+   "TRIR",
+   "Training hours",
+   "Pre-task plans reviewed"
+  ],
+  "a": "B",
+  "ref": "Lagging indicators",
+  "d": 3
+ },
+ {
+  "n": 165,
+  "q": "When should management of change be triggered on a project?",
+  "o": [
+   "Only after an incident",
+   "When equipment, processes, methods, or key personnel change",
+   "Only once a year",
+   "Never on construction projects"
+  ],
+  "a": "B",
+  "ref": "MOC",
+  "d": 3
+ },
+ {
+  "n": 166,
+  "q": "Which practice makes a toolbox talk most effective?",
+  "o": [
+   "Reading from a script for 45 minutes",
+   "Keeping it short, task-specific, and interactive",
+   "Holding it monthly",
+   "Having only supervisors attend"
+  ],
+  "a": "B",
+  "ref": "Training",
+  "d": 4
+ },
+ {
+  "n": 167,
+  "q": "Long-term use of vibrating hand tools can cause:",
+  "o": [
+   "Carpal tunnel only",
+   "Hand-arm vibration syndrome (white finger)",
+   "Hearing loss",
+   "Tinnitus"
+  ],
+  "a": "B",
+  "ref": "NIOSH HAVS",
+  "d": 1
+ },
+ {
+  "n": 168,
+  "q": "What is the OSHA construction PEL for carbon monoxide?",
+  "o": [
+   "25 ppm",
+   "35 ppm",
+   "50 ppm",
+   "200 ppm"
+  ],
+  "a": "C",
+  "ref": "1926.55 App A",
+  "d": 1
+ },
+ {
+  "n": 169,
+  "q": "Why is smell an unreliable warning for hydrogen sulfide?",
+  "o": [
+   "H2S has no odor",
+   "High concentrations cause olfactory fatigue",
+   "It smells pleasant",
+   "It's heavier than air"
+  ],
+  "a": "B",
+  "ref": "H2S hazard",
+  "d": 1
+ },
+ {
+  "n": 170,
+  "q": "Welding or cutting stainless steel can expose workers to:",
+  "o": [
+   "Hexavalent chromium",
+   "Asbestos",
+   "Silica",
+   "Benzene"
+  ],
+  "a": "A",
+  "ref": "1926.1126",
+  "d": 1
+ },
+ {
+  "n": 171,
+  "q": "Isocyanates from spray polyurethane foam are mainly a:",
+  "o": [
+   "Simple asphyxiant",
+   "Respiratory and skin sensitizer",
+   "Radiation hazard",
+   "Noise hazard"
+  ],
+  "a": "B",
+  "ref": "EPA / OSHA SPF",
+  "d": 1
+ },
+ {
+  "n": 172,
+  "q": "Workers demolishing a structure with heavy pigeon droppings face what fungal disease risk?",
+  "o": [
+   "Lyme disease",
+   "Histoplasmosis",
+   "Tetanus",
+   "Legionnaires' disease"
+  ],
+  "a": "B",
+  "ref": "NIOSH",
+  "d": 1
+ },
+ {
+  "n": 173,
+  "q": "Hypothermia generally occurs when core body temperature drops below:",
+  "o": [
+   "98.6 F",
+   "97 F",
+   "95 F",
+   "90 F"
+  ],
+  "a": "C",
+  "ref": "OSHA cold stress",
+  "d": 1
+ },
+ {
+  "n": 174,
+  "q": "For moderate heat work, OSHA guidance on water intake is about:",
+  "o": [
+   "1 cup every 15 to 20 minutes",
+   "1 gallon per hour",
+   "Only at lunch",
+   "1 cup per hour"
+  ],
+  "a": "A",
+  "ref": "OSHA heat",
+  "d": 1
+ },
+ {
+  "n": 175,
+  "q": "Under the MUTCD, what is the preferred hand-signaling device for flaggers?",
+  "o": [
+   "Red flag",
+   "STOP/SLOW paddle",
+   "Flashlight",
+   "Hand signals only"
+  ],
+  "a": "B",
+  "ref": "MUTCD 6E",
+  "d": 1
+ },
+ {
+  "n": 176,
+  "q": "Temporary traffic control in work zones is covered by:",
+  "o": [
+   "MUTCD Part 6",
+   "NFPA 241",
+   "ANSI Z10",
+   "1926 Subpart P"
+  ],
+  "a": "A",
+  "ref": "MUTCD Part 6",
+  "d": 1
+ },
+ {
+  "n": 177,
+  "q": "Under 1926.601, seat belts are required in motor vehicles:",
+  "o": [
+   "Only on highways",
+   "Where the vehicle has seat belts installed (required on vehicles subject to DOT standards)",
+   "Never on site",
+   "Only for passengers"
+  ],
+  "a": "B",
+  "ref": "1926.601(b)(9)",
+  "d": 1
+ },
+ {
+  "n": 178,
+  "q": "Which equipment requires ROPS under Subpart W?",
+  "o": [
+   "Scrapers, dozers, loaders, and similar earthmoving equipment",
+   "Pickup trucks",
+   "Tower cranes",
+   "Aerial lifts"
+  ],
+  "a": "A",
+  "ref": "1926.1",
+  "d": 1
+ },
+ {
+  "n": 179,
+  "q": "A powered industrial truck operator's performance must be re-evaluated at least every:",
+  "o": [
+   "1 year",
+   "2 years",
+   "3 years",
+   "5 years"
+  ],
+  "a": "C",
+  "ref": "1910.178(l)(4)",
+  "d": 1
+ },
+ {
+  "n": 180,
+  "q": "Forklift tip-over risk is described by the:",
+  "o": [
+   "Fire triangle",
+   "Stability triangle",
+   "Hierarchy of controls",
+   "Load chart only"
+  ],
+  "a": "B",
+  "ref": "1910.178 App A",
+  "d": 1
+ },
+ {
+  "n": 181,
+  "q": "Which step in lockout/tagout deals with stored hydraulic or pneumatic energy?",
+  "o": [
+   "Notification",
+   "Releasing, bleeding, or blocking stored energy",
+   "Removing the tags",
+   "Training"
+  ],
+  "a": "B",
+  "ref": "1910.147(d)(5)",
+  "d": 1
+ },
+ {
+  "n": 182,
+  "q": "The lower guard on a portable circular saw must:",
+  "o": [
+   "Be removed for ripping",
+   "Automatically return to the covering position",
+   "Be wedged open",
+   "Be optional"
+  ],
+  "a": "B",
+  "ref": "1926.304(d)",
+  "d": 1
+ },
+ {
+  "n": 183,
+  "q": "Kickback on a chain saw mostly happens when the chain hits an object with the:",
+  "o": [
+   "Bottom of the bar",
+   "Upper quadrant of the bar tip",
+   "Side of the bar",
+   "Engine housing"
+  ],
+  "a": "B",
+  "ref": "Chain saw safety",
+  "d": 1
+ },
+ {
+  "n": 184,
+  "q": "Which pneumatic nailer trigger reduces unintended discharge injuries the most?",
+  "o": [
+   "Contact trip",
+   "Full sequential trigger",
+   "Bump fire",
+   "Single actuation with the trigger held"
+  ],
+  "a": "B",
+  "ref": "NIOSH nail gun",
+  "d": 1
+ },
+ {
+  "n": 185,
+  "q": "Under NFPA 51B, what is the radius of concern for combustibles around hot work?",
+  "o": [
+   "10 ft",
+   "20 ft",
+   "35 ft",
+   "50 ft"
+  ],
+  "a": "C",
+  "ref": "NFPA 51B",
+  "d": 2
+ },
+ {
+  "n": 186,
+  "q": "A Class D fire involves:",
+  "o": [
+   "Ordinary combustibles",
+   "Flammable liquids",
+   "Energized electrical equipment",
+   "Combustible metals"
+  ],
+  "a": "D",
+  "ref": "NFPA 10",
+  "d": 2
+ },
+ {
+  "n": 187,
+  "q": "The fourth element of the fire tetrahedron is:",
+  "o": [
+   "Smoke",
+   "Chemical chain reaction",
+   "Water",
+   "Carbon dioxide"
+  ],
+  "a": "B",
+  "ref": "Fire science",
+  "d": 2
+ },
+ {
+  "n": 188,
+  "q": "During high-rise construction, standpipes must be kept no more than how far below the highest forms, staging, and decking?",
+  "o": [
+   "One floor",
+   "Two floors",
+   "Three floors",
+   "50 ft"
+  ],
+  "a": "A",
+  "ref": "1926.150(d)(1)",
+  "d": 2
+ },
+ {
+  "n": 189,
+  "q": "Treating all human blood and certain body fluids as if infectious is known as:",
+  "o": [
+   "Engineering controls",
+   "Universal precautions",
+   "Post-exposure follow-up",
+   "Exposure determination"
+  ],
+  "a": "B",
+  "ref": "1910.103",
+  "d": 2
+ },
+ {
+  "n": 190,
+  "q": "Which tool ranks causes so you can focus on the vital few (the 80/20 rule)?",
+  "o": [
+   "Fishbone diagram",
+   "Pareto chart",
+   "Control chart",
+   "Scatter plot"
+  ],
+  "a": "B",
+  "ref": "Quality tools",
+  "d": 3
+ },
+ {
+  "n": 191,
+  "q": "How is a safety audit different from a routine inspection?",
+  "o": [
+   "They're the same",
+   "An audit evaluates how well the management system works, not just physical conditions",
+   "An audit is done daily",
+   "An inspection is done by OSHA only"
+  ],
+  "a": "B",
+  "ref": "Auditing",
+  "d": 3
+ },
+ {
+  "n": 192,
+  "q": "An OSHA 30-hour Outreach card is:",
+  "o": [
+   "An OSHA certification",
+   "Proof of completed voluntary outreach training, not a certification",
+   "Required by OSHA for all workers federally",
+   "A license"
+  ],
+  "a": "B",
+  "ref": "OSHA Outreach",
+  "d": 4
+ },
+ {
+  "n": 193,
+  "q": "Under the BCSP Code of Ethics, a certificant must first:",
+  "o": [
+   "Protect the employer's profits",
+   "Hold paramount the safety and health of people, property, and the environment",
+   "Follow the client's instructions above all",
+   "Keep all hazards confidential"
+  ],
+  "a": "B",
+  "ref": "BCSP Code of Ethics",
+  "d": 4
+ },
+ {
+  "n": 194,
+  "q": "Who generally has the duty to keep a construction site secure from public access after hours?",
+  "o": [
+   "The public",
+   "The controlling contractor",
+   "OSHA",
+   "The local police"
+  ],
+  "a": "B",
+  "ref": "Site security",
+  "d": 3
+ },
+ {
+  "n": 195,
+  "q": "What is the main reason for a pre-task plan?",
+  "o": [
+   "Paperwork compliance",
+   "Identifying hazards and controls for that day's specific work before starting",
+   "Payroll tracking",
+   "Scheduling deliveries"
+  ],
+  "a": "B",
+  "ref": "Pre-task planning",
+  "d": 4
+ },
+ {
+  "n": 196,
+  "q": "On a hyperscale data center job, energizing permanent switchgear during construction mainly calls for:",
+  "o": [
+   "Nothing new",
+   "An energization plan with clear boundaries, LOTO, and coordination of who controls the equipment",
+   "Removing all GFCIs",
+   "Waiting for the commissioning agent to leave"
+  ],
+  "a": "B",
+  "ref": "NFPA 70E / LOTO",
+  "d": 1
+ },
+ {
+  "n": 197,
+  "q": "Elevated work over a busy walkway requires protecting people below from falling objects by:",
+  "o": [
+   "Signs only",
+   "Toeboards, screens, canopies, or barricading the area below",
+   "Hard hats only",
+   "Nothing below 10 ft"
+  ],
+  "a": "B",
+  "ref": "1926.502(j)",
+  "d": 1
+ },
+ {
+  "n": 198,
+  "q": "A good safety performance metric should be:",
+  "o": [
+   "Vague and long-term",
+   "Specific, measurable, and linked to actions people can control",
+   "Based only on injuries",
+   "Kept confidential"
+  ],
+  "a": "B",
+  "ref": "Metrics",
+  "d": 3
+ },
+ {
+  "n": 199,
+  "q": "In construction, OSHA's training requirements under 1926.21(b)(2) require employers to:",
+  "o": [
+   "Train only supervisors",
+   "Teach each employee to recognize and avoid unsafe conditions",
+   "Give OSHA 30 to everyone",
+   "Train once per career"
+  ],
+  "a": "B",
+  "ref": "1926.21(b)(2)",
+  "d": 4
+ },
+ {
+  "n": 200,
+  "q": "Who generally provides PPE at no cost to employees under 1926.95?",
+  "o": [
+   "The employee",
+   "The employer, with limited exceptions such as ordinary safety-toe footwear",
+   "The union",
+   "OSHA"
+  ],
+  "a": "B",
+  "ref": "1926.95(d)",
+  "d": 3
+ }
+]

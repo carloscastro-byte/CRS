@@ -1,0 +1,2602 @@
+[
+ {
+  "n": 1,
+  "d": 1,
+  "q": "ISO 45001 structures an occupational health and safety management system around which cycle?",
+  "o": [
+   "Plan-Do-Check-Act",
+   "Identify-Assess-Control",
+   "Analyze-Design-Develop",
+   "Observe-Orient-Decide-Act"
+  ],
+  "a": "A",
+  "ref": "ISO 45001:2018"
+ },
+ {
+  "n": 2,
+  "d": 1,
+  "q": "Which ISO 45001 clause addresses consultation and participation of workers?",
+  "o": [
+   "4.1",
+   "8.2",
+   "5.4",
+   "10.3"
+  ],
+  "a": "C",
+  "ref": "ISO 45001:2018 clause 5.4"
+ },
+ {
+  "n": 3,
+  "d": 3,
+  "q": "Which is a lagging indicator?",
+  "o": [
+   "Safety observations completed",
+   "Training completion rate",
+   "Days away from work cases",
+   "Inspections performed"
+  ],
+  "a": "C",
+  "ref": "ANSI/ASSP Z16.1"
+ },
+ {
+  "n": 4,
+  "d": 2,
+  "q": "What is the correct order of steps in a job hazard analysis?",
+  "o": [
+   "Pick controls, find hazards, list steps",
+   "Break the job into steps, identify hazards in each step, then develop controls",
+   "Write the procedure, then train",
+   "Review injury logs only"
+  ],
+  "a": "B",
+  "ref": "OSHA 3071, Job Hazard Analysis"
+ },
+ {
+  "n": 5,
+  "d": 2,
+  "q": "Which control is higher in the hierarchy than administrative controls?",
+  "o": [
+   "PPE",
+   "Warning signs",
+   "Training",
+   "Engineering controls"
+  ],
+  "a": "D",
+  "ref": "ANSI/ASSP Z10.0"
+ },
+ {
+  "n": 6,
+  "d": 3,
+  "q": "What is the main purpose of an incident investigation?",
+  "o": [
+   "Assign discipline",
+   "Satisfy insurers",
+   "Find root causes and prevent recurrence",
+   "Close the case quickly"
+  ],
+  "a": "C",
+  "ref": "ANSI/ASSP Z10.0, incident investigation"
+ },
+ {
+  "n": 7,
+  "d": 3,
+  "q": "A company has 3 recordable cases in 150,000 hours worked. What is its TRIR?",
+  "o": [
+   "4.0",
+   "2.0",
+   "3.0",
+   "0.5"
+  ],
+  "a": "A",
+  "ref": "TRIR = cases x 200,000 / hours"
+ },
+ {
+  "n": 8,
+  "d": 3,
+  "q": "A company has 2 DART cases in 200,000 hours worked. What is its DART rate?",
+  "o": [
+   "1.0",
+   "4.0",
+   "0.2",
+   "2.0"
+  ],
+  "a": "D",
+  "ref": "DART rate = DART cases x 200,000 / hours"
+ },
+ {
+  "n": 9,
+  "d": 3,
+  "q": "An experience modification rate (EMR) of 0.85 means the company's losses are:",
+  "o": [
+   "Worse than expected for its industry and size",
+   "Better than expected for its industry and size",
+   "Exactly average",
+   "Not yet rated"
+  ],
+  "a": "B",
+  "ref": "NCCI experience rating"
+ },
+ {
+  "n": 10,
+  "d": 3,
+  "q": "Which of these makes an injury OSHA recordable?",
+  "o": [
+   "Using a non-prescription drug at non-prescription strength",
+   "Getting a tetanus shot",
+   "Getting a prescription medication from a physician",
+   "Cleaning a wound"
+  ],
+  "a": "C",
+  "ref": "1904.7(b)(5)"
+ },
+ {
+  "n": 11,
+  "d": 3,
+  "q": "How long must OSHA 300 logs be kept?",
+  "o": [
+   "5 years after the end of the calendar year they cover",
+   "1 year",
+   "3 years",
+   "Permanently"
+  ],
+  "a": "A",
+  "ref": "1904.33(a)"
+ },
+ {
+  "n": 12,
+  "d": 1,
+  "q": "A contractor prequalification review usually looks at:",
+  "o": [
+   "Only the bid price",
+   "Number of trucks",
+   "Office location",
+   "EMR, incident rates, written safety programs, and OSHA citation history"
+  ],
+  "a": "D",
+  "ref": "ANSI/ASSP A10.33; contractor management practices"
+ },
+ {
+  "n": 13,
+  "d": 2,
+  "q": "When should a management of change review happen?",
+  "o": [
+   "After the change is complete",
+   "Before a change to equipment, process, staffing, or procedures is put in place",
+   "Only after an incident",
+   "Once a year"
+  ],
+  "a": "B",
+  "ref": "ISO 45001 clause 8.1.3"
+ },
+ {
+  "n": 14,
+  "d": 4,
+  "q": "Behavior-based safety programs mainly rely on:",
+  "o": [
+   "Discipline for unsafe acts",
+   "Cash incentives for zero injuries",
+   "Observing work and giving feedback on critical behaviors",
+   "Annual audits"
+  ],
+  "a": "C",
+  "ref": "Behavior-based safety principles"
+ },
+ {
+  "n": 15,
+  "d": 4,
+  "q": "A just culture separates which three types of behavior?",
+  "o": [
+   "Human error, at-risk behavior, and reckless behavior",
+   "Good, bad, and neutral",
+   "Planned, unplanned, and routine",
+   "Supervisor, worker, and contractor errors"
+  ],
+  "a": "A",
+  "ref": "Marx, Just Culture model"
+ },
+ {
+  "n": 16,
+  "d": 4,
+  "q": "Under the ADDIE model, what is the first step in building a training program?",
+  "o": [
+   "Deliver the course",
+   "Write the test",
+   "Buy materials",
+   "Analyze needs"
+  ],
+  "a": "D",
+  "ref": "ADDIE instructional design; ANSI/ASSP Z490.1"
+ },
+ {
+  "n": 17,
+  "d": 4,
+  "q": "Which consensus standard covers criteria for safety, health, and environmental training?",
+  "o": [
+   "ANSI Z359.1",
+   "ANSI/ASSP Z490.1",
+   "NFPA 70E",
+   "ANSI Z87.1"
+  ],
+  "a": "B",
+  "ref": "ANSI/ASSP Z490.1"
+ },
+ {
+  "n": 18,
+  "d": 2,
+  "q": "Employers with 10 or fewer employees may communicate their emergency action plan:",
+  "o": [
+   "Only in writing",
+   "By posting it online",
+   "Orally",
+   "They are exempt from having one"
+  ],
+  "a": "C",
+  "ref": "1910.38(b)"
+ },
+ {
+  "n": 19,
+  "d": 1,
+  "q": "How does a safety audit differ from an inspection?",
+  "o": [
+   "An audit evaluates the management system and its effectiveness; an inspection looks for physical hazards",
+   "They are identical",
+   "An inspection is always done by OSHA",
+   "An audit only checks PPE"
+  ],
+  "a": "A",
+  "ref": "ANSI/ASSP Z10.0, audits"
+ },
+ {
+  "n": 20,
+  "d": 3,
+  "q": "After a corrective action is put in place, what should happen next?",
+  "o": [
+   "Close it right away",
+   "Wait for the next incident",
+   "Remove it from the tracking log",
+   "Verify it is effective"
+  ],
+  "a": "D",
+  "ref": "ISO 45001 clause 10.2"
+ },
+ {
+  "n": 21,
+  "d": 1,
+  "q": "The \"iceberg\" model of incident costs says that:",
+  "o": [
+   "Direct costs always exceed indirect costs",
+   "Indirect costs, such as lost productivity and retraining, often exceed direct costs",
+   "Incidents have no hidden costs",
+   "Only insurance costs matter"
+  ],
+  "a": "B",
+  "ref": "Incident cost models"
+ },
+ {
+  "n": 22,
+  "d": 2,
+  "q": "The risk that remains after controls are in place is called:",
+  "o": [
+   "Initial risk",
+   "Inherent risk",
+   "Residual risk",
+   "Zero risk"
+  ],
+  "a": "C",
+  "ref": "ANSI/ASSP Z590.3"
+ },
+ {
+  "n": 23,
+  "d": 4,
+  "q": "Stop-work authority means:",
+  "o": [
+   "Any worker can stop a task they believe is unsafe without fear of retaliation",
+   "Only the safety manager can stop work",
+   "Work stops only after OSHA arrives",
+   "Stopping work requires owner approval"
+  ],
+  "a": "A",
+  "ref": "Safety leadership practices"
+ },
+ {
+  "n": 24,
+  "d": 4,
+  "q": "Which tool best measures how employees perceive safety culture?",
+  "o": [
+   "The OSHA 300 log",
+   "Insurance loss runs",
+   "Payroll records",
+   "A perception survey"
+  ],
+  "a": "D",
+  "ref": "Safety culture assessment"
+ },
+ {
+  "n": 25,
+  "d": 4,
+  "q": "Hazard communication training is required:",
+  "o": [
+   "Only once in a career",
+   "At initial assignment and whenever a new chemical hazard is introduced",
+   "Every month",
+   "Only for supervisors"
+  ],
+  "a": "B",
+  "ref": "1910.1200(h)(1)"
+ },
+ {
+  "n": 26,
+  "d": 1,
+  "q": "Top management commitment in a safety management system is best shown by:",
+  "o": [
+   "Signing the policy once",
+   "Delegating everything to the safety department",
+   "Providing resources, taking part in reviews, and holding people accountable",
+   "Requiring zero injuries"
+  ],
+  "a": "C",
+  "ref": "ISO 45001 clause 5.1"
+ },
+ {
+  "n": 27,
+  "d": 2,
+  "q": "Which is the best example of an engineering control for noise?",
+  "o": [
+   "Enclosing the noise source",
+   "Earplugs",
+   "Rotating workers",
+   "Warning signs"
+  ],
+  "a": "A",
+  "ref": "Hierarchy of controls"
+ },
+ {
+  "n": 28,
+  "d": 3,
+  "q": "Under Heinrich and Bird's safety triangle concept, near misses are:",
+  "o": [
+   "Irrelevant",
+   "Only useful for insurance",
+   "The same as fatalities",
+   "Warning signs that should be reported and investigated"
+  ],
+  "a": "D",
+  "ref": "Bird and Germain, loss causation"
+ },
+ {
+  "n": 29,
+  "d": 1,
+  "q": "A written safety policy should include:",
+  "o": [
+   "Only legal disclaimers",
+   "A commitment to prevent injury and ill health, meet legal requirements, and improve continually",
+   "The price of PPE",
+   "A list of past injuries"
+  ],
+  "a": "B",
+  "ref": "ISO 45001 clause 5.2"
+ },
+ {
+  "n": 30,
+  "d": 2,
+  "q": "Which is the most effective way to control a trip hazard from cords across a walkway?",
+  "o": [
+   "Put up a sign",
+   "Tell workers to be careful",
+   "Reroute the cords overhead or along walls",
+   "Issue safety shoes"
+  ],
+  "a": "C",
+  "ref": "Hierarchy of controls"
+ },
+ {
+  "n": 31,
+  "d": 1,
+  "q": "Safety management systems require several basic elements to be successful. Which is one of those elements?",
+  "o": [
+   "Hazard analysis and prevention",
+   "Injury rates",
+   "Experience modification rate",
+   "Reduced worker compensation premiums"
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 1"
+ },
+ {
+  "n": 32,
+  "d": 1,
+  "q": "Worker involvement in an effective safety management program is important. Which element is essential to achieving this commitment?",
+  "o": [
+   "Highly skilled workers",
+   "Safety culture",
+   "Safety performance incentive",
+   "Disciplinary program"
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 2"
+ },
+ {
+  "n": 33,
+  "d": 1,
+  "q": "To effectively perform a job safety analysis, a safety manager should strive to:",
+  "o": [
+   "Use a consistent form and numbered work tasks for ease of use on every analysis.",
+   "Identify every possible occurrence involved with the task.",
+   "Make certain it is signed by every team member.",
+   "Empower the work team to compile the analysis and discuss it at the work location."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 3"
+ },
+ {
+  "n": 34,
+  "d": 1,
+  "q": "Senior executive commitment to an effective safety management program must:",
+  "o": [
+   "Be visible to all workers.",
+   "Include safety as a topic at the company's year-end meeting.",
+   "Use delegation to take safety to the lowest level possible.",
+   "Include safety incentives in the annual budget."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 4"
+ },
+ {
+  "n": 35,
+  "d": 1,
+  "q": "Asa site or team safety manager, knowledge of the applicable regulations, rules, and program elements is critical. Which management philosophy promotes long-term support for safe work behaviors with employees?",
+  "o": [
+   "Regulation-based",
+   "Commitment",
+   "Compliance",
+   "Top down"
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 5"
+ },
+ {
+  "n": 36,
+  "d": 1,
+  "q": "Safety performance goals should provide workers with:",
+  "o": [
+   "A method to receive a promotion and a wage increase.",
+   "An opportunity to participate on a committee.",
+   "Information on where potential hazards have been identified.",
+   "Direction, purpose, and an expected level of performance."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 6"
+ },
+ {
+  "n": 37,
+  "d": 1,
+  "q": "Within a safety management program, internal safety inspections serve the primary function of:",
+  "o": [
+   "Identifying compliant and non-compliant issues in the workplace.",
+   "Accurately forecasting future incidents/ accidents.",
+   "Providing documentation to justify disciplinary actions.",
+   "Serving as a risk assessment tool."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 7"
+ },
+ {
+  "n": 38,
+  "d": 1,
+  "q": "Safety training and education traditionally fall into two categories: formal and informal. Informal training:",
+  "o": [
+   "Is only used outside the work environment.",
+   "Accounts for 90% of adult learning.",
+   "Requires 75% more time than formal training of the same information.",
+   "Includes on-the-job training and online curriculum."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 8"
+ },
+ {
+  "n": 39,
+  "d": 1,
+  "q": "Safety training of workers is required. Which is the MOST important result of this training?",
+  "o": [
+   "Requiring certification for a specific task assignment",
+   "Receiving a passing score on the training exam",
+   "Confirming knowledge transfer by job performance",
+   "Seeing a reduction in reported injuries"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 9"
+ },
+ {
+  "n": 40,
+  "d": 1,
+  "q": "Safety training records, certifications earned, and total hours trained are:",
+  "o": [
+   "Confirmation of a positive return on investment.",
+   "Required by all regulatory agencies.",
+   "A valid reason for promotion or a raise in a worker's wage.",
+   "Admissible in a legal action."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 10"
+ },
+ {
+  "n": 41,
+  "d": 1,
+  "q": "Corrective actions related to safe work practices are MOST effective when they are:",
+  "o": [
+   "Related to an occurrence, a behavior, and a consequence.",
+   "Coupled with retraining.",
+   "Ordered by senior management.",
+   "Associated with disciplinary action."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 11"
+ },
+ {
+  "n": 42,
+  "d": 1,
+  "q": "An incident/injury causal analysis identifies four main areas of concern. Three of these areas are equipment, management, and personnel. Which is the fourth main area of concern?",
+  "o": [
+   "Risk tolerance",
+   "Environment",
+   "Schedule",
+   "Budget"
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 12"
+ },
+ {
+  "n": 43,
+  "d": 1,
+  "q": "The management of change process covers four primary concepts, regardless of the type of change. Three of these are: identification of hazards associated with the change; assessment of the risks associated with the change; and consideration of the hazards and risks prior to the change. Which is the fourth primary concept?",
+  "o": [
+   "Performance of a \"what if\" analysis to identify expected risks",
+   "Hiring of additional management personnel to oversee and direct organizational change",
+   "Implementation of controls needed to address hazards and risks associated with the change",
+   "Compliance with all applicable regulatory guidelines regarding changes in an occupational health and safety management program"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 13"
+ },
+ {
+  "n": 44,
+  "d": 1,
+  "q": "Successful workplace safety programs contain many elements. The three responsibility categories considered to be key are:",
+  "o": [
+   "Budget/ finance, equipment/tools, and emergency response/ medical care.",
+   "Subcontractor management/prequalification, site safety orientation/ training, and facility security/ maintenance.",
+   "Discipline/accountability, training/ development, and safety management/ auditing.",
+   "Administrative/management, operational/ technical, and cultural/ behavioral."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 14"
+ },
+ {
+  "n": 45,
+  "d": 1,
+  "q": "When performing a hazard assessment for a new product or process at your facility, a systems approach would focus on the product, process, equipment, and tools involved. An industrial safety approach would focus on:",
+  "o": [
+   "Controlling potential incidents at the job level.",
+   "Conversion to robotics and automated work tasks.",
+   "The environment of the work.",
+   "Those specific to the recognized industry hazards."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 15"
+ },
+ {
+  "n": 46,
+  "d": 1,
+  "q": "Safety performance must be measured to ensure the safety management program is effective. The BEST performance data to use are:",
+  "o": [
+   "Total case incident rates.",
+   "Leading indicators.",
+   "Experience modification rates.",
+   "Annual injury trend analyses."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 16"
+ },
+ {
+  "n": 47,
+  "d": 1,
+  "q": "Managing work teams includes schedule, production, budget, and effective use of available resources. In managing those teams from a safety perspective, the safety professional should be aware of:",
+  "o": [
+   "Personality differences and habits.",
+   "Fear of failure and discipline.",
+   "Unconscious and deliberate risky behaviors.",
+   "Cultural diversity and ethnicity."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 17"
+ },
+ {
+  "n": 48,
+  "d": 1,
+  "q": "How can a safety manager use leading indicators to engage workers?",
+  "o": [
+   "Require workers to attend safety training after a regular work shift.",
+   "Show that injuries have declined over 12 months.",
+   "Award incentives to workers who have worked injury-free for 30 days.",
+   "Recognize a worker for stopping a coworker from working unsafely."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 18"
+ },
+ {
+  "n": 49,
+  "d": 1,
+  "q": "Safety goals for any organization must be:",
+  "o": [
+   "Achievable and measurable.",
+   "Based on injury rates.",
+   "Established by executive management.",
+   "General enough to ensure they will be achieved."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 19"
+ },
+ {
+  "n": 50,
+  "d": 1,
+  "q": "Several minor hand and arm lacerations have occurred recently in one of your manufacturing plants. As the company safety manager, which action would you take FIRST to prevent this type of injury in the future?",
+  "o": [
+   "Retrain all workers in hand and arm safety.",
+   "Perform a root cause analysis.",
+   "Conduct a training needs assessment.",
+   "Purchase additional personal protective equipment and require workers to use it."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 20"
+ },
+ {
+  "n": 51,
+  "d": 2,
+  "q": "An effective method to improve worker's attitudes about safe work practices includes:",
+  "o": [
+   "Hiring more safety professionals.",
+   "Using a three-step discipline program for unsafe behavior.",
+   "Identifying and communicating the desired behavior.",
+   "Paying higher wages to all employees."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 21"
+ },
+ {
+  "n": 52,
+  "d": 2,
+  "q": "The management of workers' physical health and mental well-being is important to their overall safety. Through a network of professional services and trained providers a program that can help employees with personal, physical, or stress related issues is called:",
+  "o": [
+   "Acorporate support program.",
+   "Asocio-psychological group.",
+   "A wellness program.",
+   "Anemployee assistance program."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 22"
+ },
+ {
+  "n": 53,
+  "d": 2,
+  "q": "Effectively managing potential risk at the task level can be achieved by:",
+  "o": [
+   "Compiling and discussing a job safety analysis with workers.",
+   "Hiring workers certified in performing the task.",
+   "Keeping other workers out of the work area.",
+   "Using the proper personal protective equipment."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 23"
+ },
+ {
+  "n": 54,
+  "d": 2,
+  "q": "The basic elements that should be used in an effective safety management program are:",
+  "o": [
+   "Preplanning, distribution, communication, action.",
+   "Plan, do, check, act.",
+   "Produce, distribute, confirm, activate.",
+   "Philosophy, demand, cooperation, achievement."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 24"
+ },
+ {
+  "n": 55,
+  "d": 2,
+  "q": "Design safety reviews focus on reducing risk related to the life cycle of a process. Which element should be the FIRST to be considered?",
+  "o": [
+   "Operation",
+   "Process",
+   "Design",
+   "Construction"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 25"
+ },
+ {
+  "n": 56,
+  "d": 2,
+  "q": "To provide and maintain a safe and healthy workplace, organizations must be aware of indoor air quality (IAQ) basics. Which item(s) would MOST likely compromise IAQ?",
+  "o": [
+   "Cleaning products",
+   "High interior humidity",
+   "Unfiltered sunlight",
+   "Inadequate ventilation"
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 26"
+ },
+ {
+  "n": 57,
+  "d": 2,
+  "q": "Insurance coverage for your company may take many different forms. The type of insurance that would cover injuries to a member of the public, injured as a result of your company's activities, is called:",
+  "o": [
+   "Liability insurance.",
+   "Inland marine insurance.",
+   "Compensation insurance.",
+   "Pedestrian insurance."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 27"
+ },
+ {
+  "n": 58,
+  "d": 2,
+  "q": "Property insurance covers physical items and assets such as buildings and non-mobile equipment. This type of policy coverage should:",
+  "o": [
+   "Cover the costs of injuries to your employees.",
+   "Reflect replacement cost of the property.",
+   "Include materials and equipment in transit to or from your facility.",
+   "Pay for costs to property not owned by your company."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 28"
+ },
+ {
+  "n": 59,
+  "d": 2,
+  "q": "The basic premise behind the hierarchy of controls is to:",
+  "o": [
+   "Implement all possible controls to effectively remove all risk from the activity.",
+   "Provide several options to prevent incident or injury.",
+   "Eliminate the hazard before it becomes a risk.",
+   "Use any method available to protect the worker from injury."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 29"
+ },
+ {
+  "n": 60,
+  "d": 2,
+  "q": "Which resources would be MOST beneficial in identifying potential hazards associated with a recently purchased piece of heavy equipment?",
+  "o": [
+   "Regulatory agencies' reports of incidents",
+   "Insurance company claims related to the specific equipment",
+   "Other companies who use the same equipment",
+   "Manufacturers' product information and operation manuals"
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 30"
+ },
+ {
+  "n": 61,
+  "d": 2,
+  "q": "Once a hazard has been identified, which is the NEXT step in compiling a risk-reduction/elimination strategy?",
+  "o": [
+   "Define the risk.",
+   "Determine severity potential of the hazard.",
+   "Perform a fault tree diagram.",
+   "Present training to affected workers about the hazard."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 31"
+ },
+ {
+  "n": 62,
+  "d": 2,
+  "q": "Which are the key elements of a \"what if\" hazard analysis?",
+  "o": [
+   "Requires minimal time, has few resources, and needs little preparation",
+   "Cost effective, uses a multi-skilled team, and is qualitative in its approach",
+   "Fulfills regulatory requirement for pre-task planning",
+   "Designed to support a root cause analysis"
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 32"
+ },
+ {
+  "n": 63,
+  "d": 2,
+  "q": "Understanding the risk management function of an organization is important to the overall success of the safety management program. Which element is a risk management function?",
+  "o": [
+   "Experience modification rate",
+   "Root cause analysis",
+   "Identification and assessment",
+   "Injury report"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 33"
+ },
+ {
+  "n": 64,
+  "d": 2,
+  "q": "Which initiative is MOST effective in reducing the potential for serious injury or fatality in a workplace?",
+  "o": [
+   "Requiring use of personal protective equipment",
+   "Hiring an on-site safety professional",
+   "Establishing a weekly safety meeting",
+   "Having pre-job planning and safety analysis"
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 34"
+ },
+ {
+  "n": 65,
+  "d": 2,
+  "q": "Which would be an effective method to judge the effectiveness of safety protocols and controls designed to prevent hand injuries?",
+  "o": [
+   "Compare incident and injury data before and after control implementation.",
+   "Monitor proper use of personal protective equipment.",
+   "Conduct a perception survey of all employees regarding the hand safety controls.",
+   "Perform weekly safety audits."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 35"
+ },
+ {
+  "n": 66,
+  "d": 2,
+  "q": "A risk matrix is traditionally based upon two general elements. Those elements are:",
+  "o": [
+   "Skill of worker and work environment.",
+   "Likelihood of occurrence and severity of outcome.",
+   "Body part affected and cost of medical treatment.",
+   "Frequency of task and number of workers involved."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 36"
+ },
+ {
+  "n": 67,
+  "d": 2,
+  "q": "The generally accepted hierarchy of controls states that personal protective equipment (PPE) should be the last control considered. Which elements of a task may validate using PPE as the FIRST control to be used?",
+  "o": [
+   "Budget limitations",
+   "Schedule requirements",
+   "Severity and duration of risk exposure",
+   "Convenience and comfort of the worker"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 37"
+ },
+ {
+  "n": 68,
+  "d": 2,
+  "q": "The primary purpose of the Globally Harmonized System (GHS) is to provide a standardized set of criteria for:",
+  "o": [
+   "Hazardous spill cleanup, medical protocol, and remediation of accidental discharges.",
+   "Appropriate packaging, handling, transportation, and use of hazardous chemicals.",
+   "End users of chemicals or other hazardous materials.",
+   "Classification of health, physical, and environmental hazards, safety data sheets, and labels."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 38"
+ },
+ {
+  "n": 69,
+  "d": 2,
+  "q": "Using the hierarchy of controls, which is the BEST method to control a fall risk in your facility?",
+  "o": [
+   "Barriers to prevent access to the fall hazard",
+   "Safety net to prevent striking surface below",
+   "Signage warning of a fall hazard",
+   "Fall protection harness and lanyard"
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 39"
+ },
+ {
+  "n": 70,
+  "d": 2,
+  "q": "The most effective method to eliminate potential electrocution when working on electrical equipment is to de- energize and lock out all sources of energy. If this is not possible, which is the next MOST effective method of protecting workers from injury?",
+  "o": [
+   "Training workers to recognize potential hazards of the work",
+   "Using properly rated personal protective equipment that is properly inspected and used",
+   "Assigning a safety monitor to warn workers of their proximity to the hazard",
+   "Delivering a safety talk about electrical hazards in the workplace"
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 40"
+ },
+ {
+  "n": 71,
+  "d": 2,
+  "q": "When your workers must enter a permit-required confined space, which control methods must be implemented to ensure their safety?",
+  "o": [
+   "Ladder, air exchange equipment, personal protective equipment, and waterproof clothing",
+   "Two worker team, fully charged cell phone, hardhat, and waterproof gloves",
+   "Atmospheric testing, means of rescue, method of communication, entry permit, and an entry attendant",
+   "Self-contained breathing apparatus, fall protection, and battery powered lighting"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 41"
+ },
+ {
+  "n": 72,
+  "d": 2,
+  "q": "A large hydraulic press in your facility requires maintenance. Which process should be implemented FIRST to ensure the work can be performed safely?",
+  "o": [
+   "Confirm all required maintenance items are in stock and available.",
+   "Confirm appropriate personal protective equipment is available for workers.",
+   "Inform the production supervisor the press will be out of service.",
+   "Establish and put in place a machine-specific lock out/tag out protocol."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 42"
+ },
+ {
+  "n": 73,
+  "d": 2,
+  "q": "If workers must risk a bloodborne pathogen exposure, such as administering first aid, which control measures must be in place?",
+  "o": [
+   "Face shield, latex gloves, and a disposable apron",
+   "Antiseptic hand soap and disposable paper towels",
+   "Chlorine-based bleach wipes and a surgical mask that covers the mouth and nose",
+   "Eye wash station and a deluge shower"
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 43"
+ },
+ {
+  "n": 74,
+  "d": 2,
+  "q": "Lead is commonly found in many building products, paints, and industrial coatings. Exposure to lead may be hazardous due to its adverse health effects. Which MOST accurately describes the controls associated with lead hazards?",
+  "o": [
+   "Wearing rubber gloves, using a full-face shield, and having an N95 dust mask is needed.",
+   "Use of proper respirator selection, good personal hygiene, and disposing of clothing that may be contaminated is needed.",
+   "Lead is a naturally occurring element, therefore exhausting airborne lead dust to the outside atmosphere will pose no threat.",
+   "Use of a self-contained breathing apparatus is the only control to prevent the dust from entering the lungs."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 44"
+ },
+ {
+  "n": 75,
+  "d": 2,
+  "q": "The MOST effective control method to prevent asbestos fibers from entering the respiratory system is to:",
+  "o": [
+   "Work with an N95 or two-strap dust mask.",
+   "Provide full containment and negative air pressure for any work with asbestos.",
+   "Prevent asbestos from becoming friable.",
+   "Use aclean 100% cotton cloth covering the mouth and nose."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 45"
+ },
+ {
+  "n": 76,
+  "d": 2,
+  "q": "Cellular and microwave antennas create non-ionizing radio frequency radiation during transmission. Which strategy is MOST effective in eliminating the potential hazard to workers in the proximity of these antennas?",
+  "o": [
+   "Limit exposure duration and dose.",
+   "Wear lead-lined clothing.",
+   "Use a radio frequency monitor to detect exposure time and dose.",
+   "Shut down and lock out the transmitter."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 46"
+ },
+ {
+  "n": 77,
+  "d": 2,
+  "q": "Ina work environment where temperatures may change drastically and even become extreme throughout the work shift, which method can help workers maintain a safe core body temperature?",
+  "o": [
+   "Layered clothing",
+   "Frequent breaks",
+   "Portable heating/cooling units",
+   "Adequate hydration"
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 47"
+ },
+ {
+  "n": 78,
+  "d": 2,
+  "q": "The use of ait-powered impact tools may expose workers to excessive vibration. Which initiative should be implemented FIRST to eliminate, or greatly reduce, the injury potential?",
+  "o": [
+   "Train workers to recognize symptoms of vibration-related disorders.",
+   "Provide tools that are engineered with anti-vibration properties.",
+   "Provide workers with vibration dampening gloves.",
+   "Implement job rotation to allow rest cycles."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 48"
+ },
+ {
+  "n": 79,
+  "d": 2,
+  "q": "To help prevent long term hearing loss due to excessive noise, which hazard control(s) would be MOST effective?",
+  "o": [
+   "Require all workers to wear wool caps covering their ears, while in noisy areas.",
+   "Limit exposure to high noise levels to a maximum of two hours per 8-hour shift.",
+   "Monitor noise level regularly, isolate noise producing tasks, and install noise absorption panels.",
+   "Require all workers to wear disposable foam ear plugs."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 49"
+ },
+ {
+  "n": 80,
+  "d": 2,
+  "q": "Several workers on an assembly line have complained of hand numbness at the end of their 8-hour shift. These workers manually install nuts and bolts into an assembly. As the company safety manager, which should you do FIRST?",
+  "o": [
+   "Rearrange the work area to eliminate repetitive motions.",
+   "Arrange for workers to rotate between tasks using different physical demands.",
+   "Observe the work operation to determine the likely cause of hand numbness.",
+   "Medically evaluate the affected employees to determine the source of the numbness."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 50"
+ },
+ {
+  "n": 81,
+  "d": 2,
+  "q": "A written hazard communication program is comprised of several elements, including labeling, type of labeling, safety data sheet management, and training and information. Which element should also be included?",
+  "o": [
+   "List of known chemicals in the workplace",
+   "Identification of emergency response personnel",
+   "Quantities of hazardous chemicals on site",
+   "Reportable quantity requirements"
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 51"
+ },
+ {
+  "n": 82,
+  "d": 2,
+  "q": "Worker job satisfaction, morale, and job stress levels have been shown to influence:",
+  "o": [
+   "Unexpected weight gain.",
+   "Work-related injuries/incidents.",
+   "Poor sleep quality.",
+   "Lower productivity."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 52"
+ },
+ {
+  "n": 83,
+  "d": 2,
+  "q": "Successful post-injury return-to-work programs are important to the employer because they:",
+  "o": [
+   "Increase productivity.",
+   "Eliminate the need to hire and train replacement workers.",
+   "Increase employee morale and self-esteem.",
+   "Help reduce long-term disability costs."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 53"
+ },
+ {
+  "n": 84,
+  "d": 2,
+  "q": "To determine areas within your facility that are most prone to slip, trip, or fall hazards, which tool would be MOST appropriate for you to use?",
+  "o": [
+   "Root cause analysis of previous slip, trip, or fall incidents",
+   "Near miss reports related to unsafe conditions",
+   "Facility floor plan showing locations of related injuries for the past 12 months",
+   "Inspection reports indicating potential risk factors for walking and working surfaces"
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 54"
+ },
+ {
+  "n": 85,
+  "d": 2,
+  "q": "A technician in your facility is performing testing and calibration work on an air-handling unit. The work is limited to the control system, which is rated at 50 volts AC or less. Which BEST describes the potential hazard?",
+  "o": [
+   "Voltage is secondary. Current above 75 milliamp may cause atrial fibrillation.",
+   "Only voltage exceeding 110 volt AC is hazardous.",
+   "Test equipment is fully insulated so there is no risk to the worker.",
+   "Less than 50 volt AC can cause severe burns to skin tissue."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 55"
+ },
+ {
+  "n": 86,
+  "d": 2,
+  "q": "Confined spaces may pose a variety of risks to workers. The MOST likely risks to be encountered include:",
+  "o": [
+   "Drowning, panic attack, and hyperventilation.",
+   "Engulfment, asphyxiation, and electrocution.",
+   "Musculoskeletal disorder, repetitive motion syndrome, and hearing loss.",
+   "Cardiac arrest, lead poisoning, and chemical burns."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 56"
+ },
+ {
+  "n": 87,
+  "d": 2,
+  "q": "Risks posed by machinery and equipment typically include caught-in and struck-by injuries. A hazardous condition that should be considered is a:",
+  "o": [
+   "Single strobe beacon that is mounted on the roll-over protection of a forklift.",
+   "Punch press that is equipped with a two-hand operator control.",
+   "Modified pulley guard that is used to allow adjustments during operation.",
+   "Backup alarm that is used on earth-moving equipment."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 57"
+ },
+ {
+  "n": 88,
+  "d": 2,
+  "q": "Workers are removing gypsum wallboard and framing materials from a basement office in a facility. The safety concerns that the onsite safety professional needs to train workers on include:",
+  "o": [
+   "Detecting oxygen-deficient atmosphere testing and air exchange.",
+   "Working with caught-in hazards.",
+   "Training on working within confined spaces, evacuation methods, and asphyxiation potential.",
+   "Recognizing the potential for mold and allergen exposure, observation techniques, and controls."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 58"
+ },
+ {
+  "n": 89,
+  "d": 2,
+  "q": "Bodily fluids may contain hazardous elements that can infect, injure, or sicken people who come in contact with them. Which is the correct term for this type of element?",
+  "o": [
+   "Bloodborne pathogens",
+   "Tetro hydrochlorides",
+   "Body fluid hemotoxins",
+   "Toxic human elements"
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 59"
+ },
+ {
+  "n": 90,
+  "d": 2,
+  "q": "Your company has started a remodeling project on a single-family home built in the 1920s. Your scope of work is limited to stripping and refinishing interior woodwork, baseboard, window frames, and floors. To prepare a comprehensive project safety plan, which potential exposure(s) must be covered in the plan?",
+  "o": [
+   "Fall hazards",
+   "Lead poisoning",
+   "Caught-in and struck-by hazards",
+   "Bloodborne pathogen exposure"
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 60"
+ },
+ {
+  "n": 91,
+  "d": 2,
+  "q": "Asbestos is MOST hazardous when it assumes what form?",
+  "o": [
+   "Water soaked",
+   "Sheet or block",
+   "Friable",
+   "Natural or in situ"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 61"
+ },
+ {
+  "n": 92,
+  "d": 2,
+  "q": "A structural engineer will be using X-ray scanning of all four levels of your cast-in-place concrete office building. The building is at full capacity with workers on all levels. Which controls should be used to eliminate any potential risk?",
+  "o": [
+   "Cover all electronics with lead shields.",
+   "Evacuate scanned areas for seven days.",
+   "There is no risk because X-rays are not dangerous to humans.",
+   "Areas adjacent to scan must be vacated."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 62"
+ },
+ {
+  "n": 93,
+  "d": 2,
+  "q": "Symptoms of cold related illness/injuries may include:",
+  "o": [
+   "Pale skin, numbness, and swelling of the tissues.",
+   "Coughing, sneezing, and sore throat.",
+   "Skin sensitivity to touch and appearance of dark patches on exposed skin.",
+   "Shivering, excessive thirst, and perspiring profusely."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 63"
+ },
+ {
+  "n": 94,
+  "d": 2,
+  "q": "Several forklift operators in your warehouse have been observed having difficulty walking, bending at the waist, and related upper body movements at the end of their 8-hour shift. Which should be done NEXT?",
+  "o": [
+   "Nothing should be done because no report or complaint has been filed.",
+   "Interview affected workers to gather more information.",
+   "Recommend hiring younger forklift operators.",
+   "Impose a lower speed limit for all forklift operations."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 64"
+ },
+ {
+  "n": 95,
+  "d": 2,
+  "q": "Long-term noise related injuries are often indicated by which conditions?",
+  "o": [
+   "Bleeding from the ear",
+   "Temporary sensitivity to familiar sounds",
+   "Ringing in the ear and difficulty in hearing normal conversation",
+   "Disorientation and loss of balance"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 65"
+ },
+ {
+  "n": 96,
+  "d": 2,
+  "q": "Construction workers in your facility are observed carrying 80-pound (36.29 kilograms) bags of material up four flights of stairs. Recognizing the potential for incident/injury, which should be the on-site safety manager's FIRST action?",
+  "o": [
+   "Conduct a safety meeting to discuss proper material handling and body positioning.",
+   "Immediately stop the work.",
+   "Provide a hoisting device to raise the materials to the 4th floor.",
+   "Assess the work for duration, stress, work rotation, and material handling concerns."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 66"
+ },
+ {
+  "n": 97,
+  "d": 2,
+  "q": "Your company uses an acid washing process to prepare parts for paint. Workers in that department have recently shown signs of respiratory irritation, difficulty in breathing, and headaches. What step(s) should the safety manager implement to address this situation?",
+  "o": [
+   "Investigate work area and process to determine conditions that have changed recently.",
+   "Evaluate and monitor proper use of required personal protective equipment.",
+   "Confirm proper operation of general/local exhaust systems.",
+   "Retrain affected workers in respirator fit, usage, cleaning, and storage."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 67"
+ },
+ {
+  "n": 98,
+  "d": 2,
+  "q": "Your company has experienced rapid growth and a second shift has been added to your production facility. Many of the first-shift workers will transfer to the second shift. Which concern would be ptioritized FIRST?",
+  "o": [
+   "Management and training of new work groups",
+   "Disruption of worker work and rest patterns",
+   "Disruption of established work groups and morale",
+   "Adequate lighting, heating, and cooling for workers"
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 68"
+ },
+ {
+  "n": 99,
+  "d": 2,
+  "q": "Hazards in the workplace are often obvious and visible, while some are not. Which hazard may not be obvious to workers?",
+  "o": [
+   "Methane",
+   "Silica",
+   "Carbon monoxide",
+   "Liquefied petroleum gas"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 69"
+ },
+ {
+  "n": 100,
+  "d": 2,
+  "q": "Which precursors are often associated with workplace violence?",
+  "o": [
+   "Morale and marital challenges",
+   "Security cameras and background checks",
+   "Promotion and pay raise",
+   "Alcohol and drug abuse"
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 70"
+ },
+ {
+  "n": 101,
+  "d": 3,
+  "q": "The incident/injury investigation process uses a causal factor analysis to determine factors directly contributing to the occurrence. This is commonly referred to as a:",
+  "o": [
+   "Root cause analysis.",
+   "Corrective action analysis.",
+   "Disciplinary action report.",
+   "Responsibility matrix."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 71"
+ },
+ {
+  "n": 102,
+  "d": 3,
+  "q": "Following an injury, the investigation should be conducted:",
+  "o": [
+   "Based on the evidence only because witness statements are usually biased or hearsay.",
+   "Individually, with all direct and indirect witnesses as soon as possible.",
+   "Immediately, with all witnesses simultaneously to get the most accurate statements.",
+   "The next working day after emotions have settled down."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 72"
+ },
+ {
+  "n": 103,
+  "d": 3,
+  "q": "Following an accident, removal of debris, equipment, tools, and other related items:",
+  "o": [
+   "Should be done immediately as other workers do not want to be reminded of the accident.",
+   "Will eliminate any hazards created by the accident.",
+   "Must be delayed until an accurate and comprehensive investigation has been performed.",
+   "Shall be preserved in place for 24 hours after the incident."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 73"
+ },
+ {
+  "n": 104,
+  "d": 3,
+  "q": "The goal of all incident/injury investigations is to:",
+  "o": [
+   "Involve management in all phases of the investigation.",
+   "Develop a legal defense.",
+   "Find individual or systemic fault.",
+   "Determine cause and how to prevent recurrence."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 74"
+ },
+ {
+  "n": 105,
+  "d": 3,
+  "q": "Organizational programs that are designed to manage an incident/injury involving a worker must contain which components to be effective?",
+  "o": [
+   "Investigation, root cause analysis, and elimination of the causal factor",
+   "Medical case management and human resources oversight",
+   "Fault tree analysis and accountability discipline",
+   "Implementation of a return-to-work program and restricted duty protocol"
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 75"
+ },
+ {
+  "n": 106,
+  "d": 3,
+  "q": "The required elements of an emergency incident management program are:",
+  "o": [
+   "Cause, time, cost, and care.",
+   "Command, control, communication, cooperation, and coordination.",
+   "Security, public relations, media management, and medical services.",
+   "Public safety, containment, hazard remediation, and restoration."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 76"
+ },
+ {
+  "n": 107,
+  "d": 3,
+  "q": "Common components of an emergency response plan should MINIMALLY include which elements?",
+  "o": [
+   "Fire-fighting equipment, chemical spill clean-up kit, trained medical professionals, dedicated communication equipment, and evacuation equipment",
+   "A public relations spokesperson, company officer, emergency transportation vehicles, and legal representation",
+   "Awritten plan, identified chain of command, emergency response team, training, medical assistance provision, and personal protective equipment",
+   "Food, water, extra clothing, and accommodations for evacuees"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 77"
+ },
+ {
+  "n": 108,
+  "d": 3,
+  "q": "In an emergency response scenario, the structure of command responsibilities must include:",
+  "o": [
+   "Trained hazardous materials responder, personal protective equipment, and self-contained breathing apparatus certified.",
+   "Authority to issue orders to employees, first aid trained, multi-lingual, and be a certified first responder.",
+   "Safety of property, materials, and the public.",
+   "Directing all emergency activities, ensuring outside emergency services are notified, and directin g shutdown or evacuation of the affected facility."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 78"
+ },
+ {
+  "n": 109,
+  "d": 3,
+  "q": "Emergency and disaster planning and emergency response protocols and resources dedicated to these actions are important to the protection of employees, the community, and companies. Which is the MOST common failure related to these initiatives?",
+  "o": [
+   "Practice drills and testing of systems and communication channels are not performed regularly.",
+   "Fire extinguisher inspections are not performed regularly.",
+   "Identified emergency response personnel are not available.",
+   "There is an assumption that public safety agencies will manage any disaster or emergency situation."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 79"
+ },
+ {
+  "n": 110,
+  "d": 3,
+  "q": "Workers' compensation insurance is designed to provide, at a minimum:",
+  "o": [
+   "A guarantee of employment for the balance of their career.",
+   "Payment for all medical costs and a defined percentage of their regular wage.",
+   "Alump sum settlement only, determined by classification of injury.",
+   "Payment for all medical costs associated with a work-related injury."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 80"
+ },
+ {
+  "n": 111,
+  "d": 3,
+  "q": "The computation of incident/injury rates vary widely, depending on corporate and regulatory requirements and the anticipated use of the information. Common elements of these lagging indicator rates may consider:",
+  "o": [
+   "Number of fatalities, average number of employees, and total settlement costs.",
+   "Hours of training received, wage, and length of employment.",
+   "Number of total employee hours worked and total number of incidents/ injuries.",
+   "Length of time away from work, total medical costs, and body part(s) affected."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 81"
+ },
+ {
+  "n": 112,
+  "d": 3,
+  "q": "Asa safety manager, what is the MOST effective method you can use to validate to senior management the value realized by investing in additional safety training and/or additional safety professionals?",
+  "o": [
+   "Compile a return on investment (ROI) analysis showing an ROI of 15%.",
+   "Forecast where the investment is most visible to employees.",
+   "Compare safety equipment costs to safety education & staffing costs.",
+   "Use a cost/benefit analysis that compares these costs to injury/ incident costs."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 82"
+ },
+ {
+  "n": 113,
+  "d": 3,
+  "q": "Costs associated with incidents/injuries traditionally fall into two categories: direct or indirect costs. An example of an indirect injury cost is:",
+  "o": [
+   "Negative public and client relations.",
+   "Retraining cost.",
+   "Higher insurance costs due to higher claims.",
+   "Medical treatment expense."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 83"
+ },
+ {
+  "n": 114,
+  "d": 3,
+  "q": "How is experience modification rate (EMR) important to overall profitability?",
+  "o": [
+   "It is determined by industry associations and rates customer satisfaction.",
+   "The EMR directly affects your company's future insurance premium costs.",
+   "It is only a rating of safety performance.",
+   "The EMR ranks your company and your company's competitors regarding experience and how long you have been in business."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 84"
+ },
+ {
+  "n": 115,
+  "d": 3,
+  "q": "Creating a positive safety culture is key to achieving \"world class\" safety within your company. Which is/are the MOST important action(s) your senior leaders must take to support this cultural change?",
+  "o": [
+   "Discipline those workers who violate safety rules and have them attend a safety seminar",
+   "Delegate safety responsibility to mid-level managers",
+   "Personal and visible involvement, lead by example, and exhibit expected behavior",
+   "Follow regulatory requirements for safety compliance"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 85"
+ },
+ {
+  "n": 116,
+  "d": 3,
+  "q": "As an organization's culture shifts to become more safety-centric, which indicators should be witnessed by stakeholders?",
+  "o": [
+   "Additional safety professionals, more formal training, and monetary incentives",
+   "Increased safety audits, revised disciplinary program, and mandatory performance goals",
+   "Reduction in injury reports, fewer regulatory citations, and higher profits",
+   "Management support, open communication, and company-wide participation"
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 86"
+ },
+ {
+  "n": 117,
+  "d": 3,
+  "q": "A variety of communication tools are available to organizations, for both internal and external information sharing. Which should be included when considering the specific transfer of hazard and hazard control information to internal stakeholders (i.e. management, supervisors, and workers)?",
+  "o": [
+   "Information that is clear, specific to the situation, and the expected outcome",
+   "A signature sheet to confirm the information was received",
+   "All available technical data, safety data sheets, diagrams, photos, and regulations related to the hazard",
+   "An email containing several links to additional reference information"
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 87"
+ },
+ {
+  "n": 118,
+  "d": 3,
+  "q": "Which best practice should be used when delivering safety-related material to employees?",
+  "o": [
+   "Speak very slowly, without inflection, so everyone can understand you.",
+   "Be enthusiastic, use hand gestures, smile, make eye contact, and vary the pace of speech.",
+   "Keep yourself centered on the audience and maintain a consistent pace.",
+   "Hold all questions until the end of the presentation, if there is time."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 88"
+ },
+ {
+  "n": 119,
+  "d": 3,
+  "q": "Which method is effective as a starting point to defuse conflict?",
+  "o": [
+   "Reason",
+   "Threat",
+   "Empathy",
+   "Discipline"
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 89"
+ },
+ {
+  "n": 120,
+  "d": 3,
+  "q": "Safety leadership is a personal philosophy. Which behavior BEST supports this trait?",
+  "o": [
+   "When a hazard is identified, encourage an elevated risk tolerance among your workers.",
+   "Follow directions without question.",
+   "Hold profit, quality, and safety as equally important in the workplace.",
+   "Lead by example."
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 90"
+ },
+ {
+  "n": 121,
+  "d": 3,
+  "q": "The BCSP Code of Ethics:",
+  "o": [
+   "States the professional standards, including sustaining integrity, honor, and prestige of the safety profession.",
+   "Advocates and supports stronger regulatory discipline for unsafe workers.",
+   "Guarantees your qualifications carry across all industries.",
+   "Requires certification holders to share safety knowledge only when paid for the service."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 91"
+ },
+ {
+  "n": 122,
+  "d": 3,
+  "q": "The Chief Financial Officer has asked you to justify the expense of safety training all your company's employees. How should you respond to this request?",
+  "o": [
+   "Compare number of reported injuries before and after the training.",
+   "Develop a cost and benefit analysis.",
+   "Create an injury trend analysis covering the past five years.",
+   "Calculate the return on investment rate."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 92"
+ },
+ {
+  "n": 123,
+  "d": 3,
+  "q": "Lagging indicators give your organization:",
+  "o": [
+   "Qualitative data regarding the state of your safety culture.",
+   "Accurate forecasting of future injuries or incidents.",
+   "Useful information for benchmarking performance.",
+   "The ability to respond quickly to emerging safety risks."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 93"
+ },
+ {
+  "n": 124,
+  "d": 3,
+  "q": "As with any investment strategy, the goal is to realize a tangible gain on the resources expended. Which goal-setting strategies may prove effective to justify the initial investment in additional or new safety initiatives?",
+  "o": [
+   "Strategic corporate goals, limit areas of improvement, and start with an idea situation",
+   "Profit projections",
+   "Lagging safety metrics",
+   "Specific, measurable, attainable, realistic and timely"
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 94"
+ },
+ {
+  "n": 125,
+  "d": 3,
+  "q": "As the safety manager, your input in the development of the corporate business plan has what impact on safety management and performance goals?",
+  "o": [
+   "The business plan incorporates all aspects of the company including safety goals.",
+   "The business plan identifies areas of required improvement and establishes a quantitative goal to be achieved.",
+   "The business plan defines resources needed to achieve zero injury.",
+   "The business plan identifies corporate direction for resources and profit projection."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 95"
+ },
+ {
+  "n": 126,
+  "d": 3,
+  "q": "As worksites become larger — both in area and in the number of contractors/employees — so too does the challenge of communicating with all project team members. Which method of communication and team engagement is BEST suited and has proven to be of great benefit in fostering a unified worksite safety culture?",
+  "o": [
+   "Alarge and powerful public address system",
+   "A multi-employer/contractor project safety committee",
+   "Aproject-wide weekly safety meeting every Monday morning",
+   "Aweekly safety summary report"
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 96"
+ },
+ {
+  "n": 127,
+  "d": 3,
+  "q": "Safety stand downs have proven to be beneficial in increasing workers' awareness and engagement in a work place. The stand down process gains the MOST value when:",
+  "o": [
+   "A subject matter expert lectures the workers on a given topic.",
+   "Visual aids are projected onto a screen for all to see.",
+   "Work teams participate, become engaged, and learn from each other.",
+   "The supervisor in charge presents the stand down topic and curriculum."
+  ],
+  "a": "C",
+  "ref": "BCSP SMS1 Self-Assessment, item 97"
+ },
+ {
+  "n": 128,
+  "d": 3,
+  "q": "Delivery of safety-related information is a role inherent to the safety profession. Communication of safety performance, injury trends, project safety planning, and training are all part of your responsibility. Which method BEST conveys information effectively?",
+  "o": [
+   "Take charge of the communication, limit questions, or other feedback",
+   "Use of social media or email",
+   "Structured and qualitative lecture style",
+   "Communicate benefits, lessons learned, and serve as an advocate to participants"
+  ],
+  "a": "D",
+  "ref": "BCSP SMS1 Self-Assessment, item 98"
+ },
+ {
+  "n": 129,
+  "d": 3,
+  "q": "The communication of safety or risk-related information to the general public may be required of your company. Effectively managing these communications is important to ensure the message is:",
+  "o": [
+   "Clear, brief, and provides only the necessary information.",
+   "Places fault, provides reasons for the incident/injury, or admits guilt.",
+   "Carried by all mass communication methods.",
+   "Compliant with all regulatory requirements for content, timeliness, and responsibility."
+  ],
+  "a": "A",
+  "ref": "BCSP SMS1 Self-Assessment, item 99"
+ },
+ {
+  "n": 130,
+  "d": 3,
+  "q": "To effectively communicate the company risk management plan to all employees, which consideration(s) should be made?",
+  "o": [
+   "Send the entire plan as an email attachment to all employees, so nothing is left out.",
+   "Know your audience, their relative level of understanding, education, and knowledge.",
+   "Summarize the elements of the plan you feel are important so there is no confusion.",
+   "Distribute a printed version and require a signature to prove they received it."
+  ],
+  "a": "B",
+  "ref": "BCSP SMS1 Self-Assessment, item 100"
+ },
+ {
+  "n": 131,
+  "d": 1,
+  "q": "ANSI/ASSP Z10 is a consensus standard for:",
+  "o": [
+   "Control of hazardous energy.",
+   "Respiratory protection programs.",
+   "Occupational health and safety management systems.",
+   "Fall protection systems."
+  ],
+  "a": "C",
+  "ref": "ANSI/ASSP Z10"
+ },
+ {
+  "n": 132,
+  "d": 1,
+  "q": "In ISO 45001, the planning clause includes:",
+  "o": [
+   "Continual improvement.",
+   "Management review.",
+   "Leadership and worker participation.",
+   "Actions to address risks and opportunities."
+  ],
+  "a": "D",
+  "ref": "ISO 45001, Clause 6"
+ },
+ {
+  "n": 133,
+  "d": 1,
+  "q": "OSHA's Recommended Practices for Safety and Health Programs include management leadership, worker participation, hazard identification and assessment, and:",
+  "o": [
+   "Hazard prevention and control.",
+   "Incentive programs.",
+   "A discipline policy.",
+   "Insurance coverage."
+  ],
+  "a": "A",
+  "ref": "OSHA, Recommended Practices for Safety and Health Programs"
+ },
+ {
+  "n": 134,
+  "d": 1,
+  "q": "OSHA VPP Star status recognizes worksites that:",
+  "o": [
+   "Are under an open OSHA inspection.",
+   "Have exemplary safety and health management systems and injury rates below their industry average.",
+   "Have fewer than 10 employees.",
+   "Were cited for the first time."
+  ],
+  "a": "B",
+  "ref": "OSHA Voluntary Protection Programs"
+ },
+ {
+  "n": 135,
+  "d": 1,
+  "q": "The main purpose of document control for safety programs is to:",
+  "o": [
+   "Reduce paper use.",
+   "Limit employee access to procedures.",
+   "Make sure only current, approved versions are in use.",
+   "Meet marketing requirements."
+  ],
+  "a": "C",
+  "ref": "ISO 45001, Clause 7.5"
+ },
+ {
+  "n": 136,
+  "d": 1,
+  "q": "Contractor safety prequalification typically reviews:",
+  "o": [
+   "Bid price only.",
+   "Company size and logo.",
+   "Number of employees only.",
+   "EMR, injury rates, written programs, and training records."
+  ],
+  "a": "D",
+  "ref": "ANSI/ASSP A10.33 and contractor safety guidance"
+ },
+ {
+  "n": 137,
+  "d": 1,
+  "q": "An integrated management system combines occupational health and safety with:",
+  "o": [
+   "Quality and environmental management systems, such as ISO 9001 and ISO 14001.",
+   "Marketing and sales plans.",
+   "IT security systems only.",
+   "Payroll and accounting systems."
+  ],
+  "a": "A",
+  "ref": "ISO harmonized structure (Annex SL)"
+ },
+ {
+  "n": 138,
+  "d": 1,
+  "q": "An effective safety committee:",
+  "o": [
+   "Discusses only past incidents.",
+   "Has a defined charter, management and worker members, and acts on its recommendations.",
+   "Includes only managers.",
+   "Meets once a year."
+  ],
+  "a": "B",
+  "ref": "OSHA, Recommended Practices: Worker Participation"
+ },
+ {
+  "n": 139,
+  "d": 1,
+  "q": "A gap analysis of a safety management system compares:",
+  "o": [
+   "Costs to benefits.",
+   "One site's injury rates to another site's.",
+   "Current practices to the requirements of a standard.",
+   "Training hours between departments."
+  ],
+  "a": "C",
+  "ref": "ANSI/ASSP Z10 implementation guidance"
+ },
+ {
+  "n": 140,
+  "d": 1,
+  "q": "Internal safety management system audits should be scheduled:",
+  "o": [
+   "Every 10 years.",
+   "Only when OSHA is expected.",
+   "Only after a serious incident.",
+   "At planned intervals based on risk and prior audit results."
+  ],
+  "a": "D",
+  "ref": "ISO 45001, Clause 9.2"
+ },
+ {
+  "n": 141,
+  "d": 1,
+  "q": "An effective corrective action tracking process assigns each action:",
+  "o": [
+   "An owner, a due date, and a check that the fix worked.",
+   "Only to serious incidents.",
+   "To an anonymous posting board.",
+   "A closed status as soon as it is assigned."
+  ],
+  "a": "A",
+  "ref": "ISO 45001, Clause 10.2"
+ },
+ {
+  "n": 142,
+  "d": 1,
+  "q": "A company safety policy statement should be:",
+  "o": [
+   "Kept confidential from workers.",
+   "Signed by top management and communicated to all workers.",
+   "Written by OSHA.",
+   "Issued only to supervisors."
+  ],
+  "a": "B",
+  "ref": "ISO 45001, Clause 5.2"
+ },
+ {
+  "n": 143,
+  "d": 1,
+  "q": "In ISO 45001, top management must take overall responsibility and accountability for:",
+  "o": [
+   "Conducting all workplace inspections.",
+   "Delivering all safety training.",
+   "Preventing work-related injury and ill health and providing safe workplaces.",
+   "Writing every safety procedure personally."
+  ],
+  "a": "C",
+  "ref": "ISO 45001, Clause 5.1"
+ },
+ {
+  "n": 144,
+  "d": 2,
+  "q": "Risk is generally expressed as a combination of:",
+  "o": [
+   "Hazards and number of workers.",
+   "Severity and cost.",
+   "Exposure and number of controls.",
+   "Severity and likelihood."
+  ],
+  "a": "D",
+  "ref": "ANSI/ASSP Z590.3 and ISO 31000"
+ },
+ {
+  "n": 145,
+  "d": 2,
+  "q": "Residual risk is the risk that:",
+  "o": [
+   "Remains after controls are applied.",
+   "Exists before any controls are applied.",
+   "Is transferred to an insurer.",
+   "Comes only from contractors."
+  ],
+  "a": "A",
+  "ref": "ANSI/ASSP Z590.3"
+ },
+ {
+  "n": 146,
+  "d": 2,
+  "q": "Permit-to-work systems are mainly used for:",
+  "o": [
+   "Visitor sign-in.",
+   "High-risk, non-routine work such as hot work and confined space entry.",
+   "Payroll approval.",
+   "All routine production tasks."
+  ],
+  "a": "B",
+  "ref": "UK HSE, Guidance on permit-to-work systems"
+ },
+ {
+  "n": 147,
+  "d": 2,
+  "q": "After hot work is completed, a fire watch must be kept for at least:",
+  "o": [
+   "It is not required",
+   "5 minutes",
+   "30 minutes",
+   "2 hours"
+  ],
+  "a": "C",
+  "ref": "29 CFR 1910.252(a)(2)(iii) and NFPA 51B"
+ },
+ {
+  "n": 148,
+  "d": 2,
+  "q": "In permit-required confined space entry, the attendant's primary duty is to:",
+  "o": [
+   "Enter the space to rescue entrants.",
+   "Test the atmosphere only.",
+   "Supervise other jobs at the same time.",
+   "Stay outside, monitor the entrants, and summon rescue without entering."
+  ],
+  "a": "D",
+  "ref": "29 CFR 1910.146(i)"
+ },
+ {
+  "n": 149,
+  "d": 3,
+  "q": "The DART rate is calculated as:",
+  "o": [
+   "(DART cases x 200,000) / total hours worked",
+   "DART cases / number of employees",
+   "(DART cases x 1,000,000) / total hours worked",
+   "(DART cases x 100,000) / total hours worked"
+  ],
+  "a": "A",
+  "ref": "OSHA, Injury and Illness Rate Calculation"
+ },
+ {
+  "n": 150,
+  "d": 3,
+  "q": "In OSHA incidence rate formulas, the 200,000 hours represents:",
+  "o": [
+   "1,000 employees working one month.",
+   "100 full-time employees working 40 hours a week for 50 weeks.",
+   "The OSHA reporting threshold.",
+   "A standard industry injury cost."
+  ],
+  "a": "B",
+  "ref": "BLS, How to compute incidence rates"
+ },
+ {
+  "n": 151,
+  "d": 3,
+  "q": "A site has 60 lost workdays in 400,000 hours worked. What is its severity rate (days per 200,000 hours)?",
+  "o": [
+   "120",
+   "15",
+   "30",
+   "60"
+  ],
+  "a": "C",
+  "ref": "Severity rate = (days x 200,000) / hours"
+ },
+ {
+  "n": 152,
+  "d": 3,
+  "q": "The OSHA 300A summary must be posted from:",
+  "o": [
+   "All year",
+   "December 1 through December 31",
+   "January 1 through March 31",
+   "February 1 through April 30"
+  ],
+  "a": "D",
+  "ref": "29 CFR 1904.32(b)(6)"
+ },
+ {
+  "n": 153,
+  "d": 3,
+  "q": "A work-related fatality must be reported to OSHA within:",
+  "o": [
+   "8 hours",
+   "7 days",
+   "24 hours",
+   "72 hours"
+  ],
+  "a": "A",
+  "ref": "29 CFR 1904.39(a)(1)"
+ },
+ {
+  "n": 154,
+  "d": 3,
+  "q": "A work-related amputation must be reported to OSHA within:",
+  "o": [
+   "8 hours",
+   "24 hours",
+   "48 hours",
+   "30 days"
+  ],
+  "a": "B",
+  "ref": "29 CFR 1904.39(a)(2)"
+ },
+ {
+  "n": 155,
+  "d": 3,
+  "q": "A worker gets a bandage and an ice pack for a minor bruise. Under OSHA recordkeeping, the case is:",
+  "o": [
+   "Recordable only if costs exceed $500.",
+   "Recordable depending on the body part.",
+   "Not recordable, because it is first aid only.",
+   "Recordable."
+  ],
+  "a": "C",
+  "ref": "29 CFR 1904.7(b)(5)"
+ },
+ {
+  "n": 156,
+  "d": 3,
+  "q": "Near-miss reporting is valuable because it:",
+  "o": [
+   "Is required by OSHA for every event.",
+   "Is used to discipline workers.",
+   "Lowers the EMR directly.",
+   "Reveals hazards before injuries occur and gives a larger set of data."
+  ],
+  "a": "D",
+  "ref": "National Safety Council, Near Miss Reporting Systems"
+ },
+ {
+  "n": 157,
+  "d": 3,
+  "q": "The incident pyramid concept suggests that:",
+  "o": [
+   "Many minor incidents and near misses occur for each serious injury, so precursors matter.",
+   "Every injury has the same cost.",
+   "Serious injuries have no warning signs.",
+   "Only lost-time cases should be investigated."
+  ],
+  "a": "A",
+  "ref": "Heinrich and Bird, accident ratio studies"
+ },
+ {
+  "n": 158,
+  "d": 3,
+  "q": "A Pareto analysis of incident data helps:",
+  "o": [
+   "Forecast next year's injury rate exactly.",
+   "Identify the few causes that account for most of the losses.",
+   "Rank employees by performance.",
+   "Select a random sample of incidents."
+  ],
+  "a": "B",
+  "ref": "Pareto principle in quality management"
+ },
+ {
+  "n": 159,
+  "d": 3,
+  "q": "An incident investigation should begin:",
+  "o": [
+   "After OSHA arrives.",
+   "After 30 days.",
+   "As soon as possible, after the scene is safe and the injured are cared for.",
+   "After the insurance claim is filed."
+  ],
+  "a": "C",
+  "ref": "OSHA, Incident Investigation guidance"
+ },
+ {
+  "n": 160,
+  "d": 3,
+  "q": "When interviewing witnesses to an incident, best practice is to:",
+  "o": [
+   "Interview all witnesses together.",
+   "Use leading questions to confirm a theory.",
+   "Wait a week so emotions settle.",
+   "Interview them separately and promptly with open-ended, non-blaming questions."
+  ],
+  "a": "D",
+  "ref": "OSHA, Incident Investigation guidance"
+ },
+ {
+  "n": 161,
+  "d": 4,
+  "q": "Transformational leadership is characterized by:",
+  "o": [
+   "Inspiring and motivating people through a shared vision and individual attention.",
+   "A hands-off approach.",
+   "Making all decisions alone.",
+   "Relying only on rewards and penalties."
+  ],
+  "a": "A",
+  "ref": "Bass and Avolio, transformational leadership theory"
+ },
+ {
+  "n": 162,
+  "d": 4,
+  "q": "Transactional leadership relies mainly on:",
+  "o": [
+   "Serving the team's personal growth.",
+   "Rewards and corrective actions tied to performance.",
+   "A shared long-term vision.",
+   "Leaving the team to decide everything."
+  ],
+  "a": "B",
+  "ref": "Leadership theory"
+ },
+ {
+  "n": 163,
+  "d": 4,
+  "q": "Servant leadership focuses on:",
+  "o": [
+   "Strict command and control.",
+   "Rewards tied to quotas.",
+   "Meeting the needs of the team and removing barriers so they can succeed.",
+   "Avoiding involvement in daily work."
+  ],
+  "a": "C",
+  "ref": "Greenleaf, servant leadership"
+ },
+ {
+  "n": 164,
+  "d": 4,
+  "q": "Situational leadership holds that a leader should:",
+  "o": [
+   "Always delegate.",
+   "Always direct.",
+   "Use the same style with everyone.",
+   "Adapt their style to each follower's competence and commitment."
+  ],
+  "a": "D",
+  "ref": "Hersey and Blanchard, Situational Leadership model"
+ },
+ {
+  "n": 165,
+  "d": 4,
+  "q": "A just culture responds to human error, at-risk behavior, and reckless behavior by, respectively:",
+  "o": [
+   "Consoling, coaching, and discipline.",
+   "Blaming management for all three.",
+   "Discipline for all three.",
+   "Ignoring all three."
+  ],
+  "a": "A",
+  "ref": "Marx, Just Culture model"
+ },
+ {
+  "n": 166,
+  "d": 4,
+  "q": "Psychological safety in a work group means:",
+  "o": [
+   "Workers never face physical hazards.",
+   "Workers feel safe to raise hazards and admit mistakes without fear.",
+   "Workers receive mental health benefits.",
+   "Workers are never corrected."
+  ],
+  "a": "B",
+  "ref": "Edmondson, psychological safety research"
+ },
+ {
+  "n": 167,
+  "d": 4,
+  "q": "The stages of the Bradley Curve safety culture model are:",
+  "o": [
+   "Unaware, aware, compliant, and certified.",
+   "Basic, intermediate, advanced, and expert.",
+   "Reactive, dependent, independent, and interdependent.",
+   "Planning, doing, checking, and acting."
+  ],
+  "a": "C",
+  "ref": "DuPont Bradley Curve"
+ },
+ {
+  "n": 168,
+  "d": 4,
+  "q": "Positive reinforcement is most effective when it is:",
+  "o": [
+   "Combined with public criticism.",
+   "Delayed until the annual review.",
+   "General and given to everyone.",
+   "Immediate, specific, and sincere."
+  ],
+  "a": "D",
+  "ref": "Behavior-based safety principles"
+ },
+ {
+  "n": 169,
+  "d": 4,
+  "q": "In behavior-based safety, the ABC model stands for:",
+  "o": [
+   "Antecedent, behavior, consequence.",
+   "Attitude, belief, conduct.",
+   "Analyze, build, correct.",
+   "Act, benchmark, check."
+  ],
+  "a": "A",
+  "ref": "Applied behavior analysis"
+ },
+ {
+  "n": 170,
+  "d": 4,
+  "q": "Which consequences most strongly influence behavior?",
+  "o": [
+   "Future, certain, and positive consequences",
+   "Soon, certain, and positive consequences",
+   "Soon, uncertain, and negative consequences",
+   "Future, uncertain, and negative consequences"
+  ],
+  "a": "B",
+  "ref": "Daniels, Performance Management"
+ },
+ {
+  "n": 171,
+  "d": 4,
+  "q": "An effective toolbox talk is:",
+  "o": [
+   "Held once a year.",
+   "A one-hour lecture.",
+   "Short, job-specific, interactive, and given before the work starts.",
+   "A verbatim reading of regulations."
+  ],
+  "a": "C",
+  "ref": "Construction safety training best practices"
+ },
+ {
+  "n": 172,
+  "d": 4,
+  "q": "Visible felt leadership is best shown when managers:",
+  "o": [
+   "Send monthly safety emails.",
+   "Review injury reports only.",
+   "Delegate all safety tasks to the safety department.",
+   "Regularly visit the field, talk with workers about safety, and follow the same rules."
+  ],
+  "a": "D",
+  "ref": "Leadership in safety culture guidance"
+ },
+ {
+  "n": 173,
+  "d": 4,
+  "q": "Active listening includes:",
+  "o": [
+   "Paraphrasing, asking clarifying questions, and giving full attention.",
+   "Preparing your reply while the other person talks.",
+   "Avoiding eye contact.",
+   "Interrupting with solutions."
+  ],
+  "a": "A",
+  "ref": "Communication skills principles"
+ },
+ {
+  "n": 174,
+  "d": 4,
+  "q": "When communicating a hazard to workers, the message should:",
+  "o": [
+   "Be given only in writing.",
+   "Clearly explain the hazard, the controls, and what workers must do.",
+   "Use as much technical jargon as possible.",
+   "Avoid explaining the reasons for controls."
+  ],
+  "a": "B",
+  "ref": "Risk communication principles"
+ },
+ {
+  "n": 175,
+  "d": 4,
+  "q": "Effective coaching feedback is:",
+  "o": [
+   "Focused on personality.",
+   "Saved for the annual review.",
+   "Specific, focused on behavior, and timely.",
+   "Given only in front of the group."
+  ],
+  "a": "C",
+  "ref": "Coaching and feedback principles"
+ },
+ {
+  "n": 176,
+  "d": 4,
+  "q": "Which conflict resolution style seeks a win-win outcome by addressing both parties' underlying interests?",
+  "o": [
+   "Competing",
+   "Accommodating",
+   "Avoiding",
+   "Collaborating"
+  ],
+  "a": "D",
+  "ref": "Thomas-Kilmann Conflict Mode model"
+ },
+ {
+  "n": 177,
+  "d": 4,
+  "q": "In Kotter's model for leading change, the first step is to:",
+  "o": [
+   "Create a sense of urgency.",
+   "Hire new leadership.",
+   "Celebrate short-term wins.",
+   "Anchor the change in the culture."
+  ],
+  "a": "A",
+  "ref": "Kotter, Leading Change"
+ },
+ {
+  "n": 178,
+  "d": 4,
+  "q": "Involving workers in job hazard analyses and inspections mainly:",
+  "o": [
+   "Shifts legal liability to workers.",
+   "Increases ownership and improves hazard identification.",
+   "Replaces the need for supervisors.",
+   "Eliminates the need for training."
+  ],
+  "a": "B",
+  "ref": "OSHA, Recommended Practices: Worker Participation"
+ },
+ {
+  "n": 179,
+  "d": 4,
+  "q": "Under the Hazard Communication standard, training must be provided:",
+  "o": [
+   "Every three years.",
+   "Only when an employee asks.",
+   "At initial assignment and when a new chemical hazard is introduced.",
+   "Only once a year."
+  ],
+  "a": "C",
+  "ref": "29 CFR 1910.1200(h)(1)"
+ },
+ {
+  "n": 180,
+  "d": 4,
+  "q": "In Kirkpatrick's model, Level 4 evaluation measures:",
+  "o": [
+   "Behavior change on the job.",
+   "Trainee reaction.",
+   "Learning gained.",
+   "Results, such as changes in organizational outcomes."
+  ],
+  "a": "D",
+  "ref": "Kirkpatrick, Evaluating Training Programs"
+ },
+ {
+  "n": 181,
+  "d": 4,
+  "q": "Well-written learning objectives are:",
+  "o": [
+   "Specific, measurable, and observable.",
+   "Broad and open to interpretation.",
+   "Focused on what the trainer will cover.",
+   "Written after the training."
+  ],
+  "a": "A",
+  "ref": "ANSI/ASSP Z490.1"
+ },
+ {
+  "n": 182,
+  "d": 4,
+  "q": "The lowest level of Bloom's revised taxonomy is:",
+  "o": [
+   "Evaluating",
+   "Remembering",
+   "Analyzing",
+   "Creating"
+  ],
+  "a": "B",
+  "ref": "Anderson and Krathwohl, revised Bloom's taxonomy"
+ },
+ {
+  "n": 183,
+  "d": 4,
+  "q": "Under OSHA, a competent person is someone who:",
+  "o": [
+   "Holds a supervisor title.",
+   "Holds a 10-hour OSHA card.",
+   "Can identify existing and predictable hazards and has authority to take prompt corrective action.",
+   "Is a licensed engineer."
+  ],
+  "a": "C",
+  "ref": "29 CFR 1926.32(f)"
+ },
+ {
+  "n": 184,
+  "d": 4,
+  "q": "Under OSHA, a qualified person is someone who:",
+  "o": [
+   "Has worked at the company the longest.",
+   "Has completed a one-hour orientation.",
+   "Is appointed by the union.",
+   "Has a recognized degree, certificate, or extensive knowledge and has shown the ability to solve problems related to the work."
+  ],
+  "a": "D",
+  "ref": "29 CFR 1926.32(m)"
+ },
+ {
+  "n": 185,
+  "d": 4,
+  "q": "OSHA requires safety training to be presented:",
+  "o": [
+   "In a language and vocabulary workers can understand.",
+   "In writing only.",
+   "Online only.",
+   "In English only."
+  ],
+  "a": "A",
+  "ref": "OSHA, Training Standards Policy Statement (2010)"
+ },
+ {
+  "n": 186,
+  "d": 4,
+  "q": "Compared to lecture alone, hands-on practice in safety training generally:",
+  "o": [
+   "Is not allowed for regulated topics.",
+   "Improves skill retention and transfer to the job.",
+   "Reduces retention.",
+   "Has no effect on retention."
+  ],
+  "a": "B",
+  "ref": "ANSI/ASSP Z490.1 and adult learning research"
+ },
+ {
+  "n": 187,
+  "d": 4,
+  "q": "The best way to verify that training changed job behavior is:",
+  "o": [
+   "Checking the attendance sheet.",
+   "Reviewing trainer evaluations.",
+   "Observing workers on the job after training.",
+   "Counting training hours."
+  ],
+  "a": "C",
+  "ref": "Kirkpatrick, Level 3 evaluation"
+ },
+ {
+  "n": 188,
+  "d": 4,
+  "q": "Training records should include:",
+  "o": [
+   "Only the course title.",
+   "Only the cost of the training.",
+   "Only the attendees' names.",
+   "The date, content, trainer, attendees, and evaluation results."
+  ],
+  "a": "D",
+  "ref": "ANSI/ASSP Z490.1, Documentation"
+ },
+ {
+  "n": 189,
+  "d": 4,
+  "q": "A short-service employee program typically:",
+  "o": [
+   "Pairs new workers with experienced mentors and makes them easy to identify.",
+   "Lets new workers work alone sooner.",
+   "Exempts new workers from training.",
+   "Assigns new workers the highest-risk tasks."
+  ],
+  "a": "A",
+  "ref": "Short-service employee programs, industry guidance"
+ },
+ {
+  "n": 190,
+  "d": 4,
+  "q": "Incentive programs that reward low injury counts can:",
+  "o": [
+   "Always improve safety performance.",
+   "Discourage workers from reporting injuries.",
+   "Lower the actual hazards on site.",
+   "Replace hazard controls."
+  ],
+  "a": "B",
+  "ref": "OSHA, 29 CFR 1904.35 guidance on incentive programs"
+ },
+ {
+  "n": 191,
+  "d": 4,
+  "q": "OSHA recordkeeping rules prohibit employers from:",
+  "o": [
+   "Investigating incidents.",
+   "Offering safety training.",
+   "Retaliating against employees for reporting work-related injuries or illnesses.",
+   "Asking employees to report injuries."
+  ],
+  "a": "C",
+  "ref": "29 CFR 1904.35(b)(1)(iv)"
+ },
+ {
+  "n": 192,
+  "d": 4,
+  "q": "Which is a leading indicator of safety leadership?",
+  "o": [
+   "DART rate",
+   "Number of lost-time cases",
+   "Workers' compensation costs",
+   "Percentage of planned leadership safety walks completed"
+  ],
+  "a": "D",
+  "ref": "ANSI/ASSP Z16.1 and leading indicator guidance"
+ },
+ {
+  "n": 193,
+  "d": 4,
+  "q": "When presenting safety proposals to executives, it is most effective to:",
+  "o": [
+   "Frame safety in business terms such as cost, risk, and productivity.",
+   "Cite detailed regulation text only.",
+   "Focus only on past incidents.",
+   "Avoid discussing costs."
+  ],
+  "a": "A",
+  "ref": "Business case for safety, ASSP guidance"
+ },
+ {
+  "n": 194,
+  "d": 4,
+  "q": "A leader who asks the team for input and then makes the final decision is using a:",
+  "o": [
+   "Fully delegated style.",
+   "Consultative decision style.",
+   "Unanimous consensus style.",
+   "Laissez-faire style."
+  ],
+  "a": "B",
+  "ref": "Vroom-Yetton decision model"
+ },
+ {
+  "n": 195,
+  "d": 4,
+  "q": "Return on investment for a safety project is calculated as:",
+  "o": [
+   "Cost x benefit",
+   "Cost / benefit",
+   "(Net benefit / cost) x 100",
+   "Benefit - cost only"
+  ],
+  "a": "C",
+  "ref": "Engineering economics principles"
+ },
+ {
+  "n": 196,
+  "d": 4,
+  "q": "Effective delegation means:",
+  "o": [
+   "Handing off tasks without follow-up.",
+   "Giving responsibility without authority.",
+   "Doing all work yourself.",
+   "Assigning responsibility with the needed authority and resources, while keeping accountability."
+  ],
+  "a": "D",
+  "ref": "Management principles"
+ },
+ {
+  "n": 197,
+  "d": 4,
+  "q": "An effective safety accountability system includes:",
+  "o": [
+   "Clear expectations, measurement, and consistent positive and negative consequences.",
+   "Measurement without feedback.",
+   "Rewards for managers only.",
+   "Discipline only after injuries."
+  ],
+  "a": "A",
+  "ref": "ANSI/ASSP Z10, Responsibility and accountability"
+ },
+ {
+  "n": 198,
+  "d": 4,
+  "q": "When training a multilingual workforce, best practice is to:",
+  "o": [
+   "Skip training for those who do not speak English.",
+   "Use bilingual trainers and visuals, and check understanding.",
+   "Train in one language only.",
+   "Hand out translated text without discussion."
+  ],
+  "a": "B",
+  "ref": "OSHA, Training Standards Policy Statement"
+ },
+ {
+  "n": 199,
+  "d": 4,
+  "q": "Emergency drills mainly verify that:",
+  "o": [
+   "OSHA requirements are met on paper.",
+   "The building is up to code.",
+   "Alarm and notification systems work and workers know what to do.",
+   "Production can continue during an emergency."
+  ],
+  "a": "C",
+  "ref": "29 CFR 1910.38 and emergency planning guidance"
+ },
+ {
+  "n": 200,
+  "d": 4,
+  "q": "A safety perception survey is used to:",
+  "o": [
+   "Replace injury data.",
+   "Rank supervisors for pay.",
+   "Discipline employees.",
+   "Measure how the workforce views the safety culture so improvements can be targeted."
+  ],
+  "a": "D",
+  "ref": "Safety culture assessment methods"
+ }
+]

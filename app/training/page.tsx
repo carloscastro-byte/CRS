@@ -44,6 +44,25 @@ export default async function TrainingPage() {
 
         <div className="h-px w-full bg-border" aria-hidden="true" />
 
+        <section aria-labelledby="credentials-heading" className="flex flex-col gap-4 border border-gold/60 bg-card p-6">
+          <div className="flex flex-col gap-1">
+            <span className="font-mono text-xs tracking-[0.3em] text-gold">EMPLOYEES</span>
+            <h2 id="credentials-heading" className="font-serif text-2xl font-bold text-foreground text-balance">
+              Training / Credential Certification
+            </h2>
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              Practice exams for CHST, CSP, ASP, STSC, SMS, and SMP. Requires a @controlledriskservices.com sign-in.
+            </p>
+          </div>
+          <div>
+            <Button asChild className="h-12">
+              <Link href="/training/credentials">Open practice exams</Link>
+            </Button>
+          </div>
+        </section>
+
+        <div className="h-px w-full bg-border" aria-hidden="true" />
+
         {session?.user ? <TrainingRecords /> : <SignInPrompt />}
       </main>
       <Footer />

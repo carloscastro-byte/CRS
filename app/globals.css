@@ -37,6 +37,7 @@
   
   /* Blue accent */
   --blue-accent: #3b82f6;
+  --success: #4fbf86;
   
   --destructive: #dc2626;
   --destructive-foreground: #fafafa;
@@ -95,6 +96,7 @@
   --color-gold: var(--gold);
   --color-gold-foreground: var(--gold-foreground);
   --color-blue-accent: var(--blue-accent);
+  --color-success: var(--success);
   --radius-sm: calc(var(--radius) - 2px);
   --radius-md: var(--radius);
   --radius-lg: calc(var(--radius) + 2px);
@@ -261,4 +263,16 @@ html {
     linear-gradient(#fff 0 0);
   -webkit-mask-composite: xor;
   mask-composite: exclude;
+}
+
+.exam-protected {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+@media print {
+  .exam-protected {
+    display: none !important;
+  }
 }
