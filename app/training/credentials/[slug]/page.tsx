@@ -6,14 +6,16 @@ import { Header } from '@/components/header'
 import { Footer } from '@/components/footer'
 import { ExamGate } from '@/components/exams/exam-gate'
 import { ExamRunner } from '@/components/exams/exam-runner'
+import { ExamProtection } from '@/components/exams/exam-protection'
 
-export function generateStaticParams() {
-  return EXAMS.map((e) => ({ slug: e.slug }))
-}
+export const dynamic = 'force-dynamic'
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const exam = getExam((await params).slug)
-  return { title: exam ? `${exam.code} Practice Exam` : 'Practice Exam' }
+  return {
+    title: exam ? `${exam.code} Practice Exam` : 'Practice Exam',
+    robots: { index: false, follow: false, nocache: true },
+  }
 }
 
 export default async function ExamPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -42,14 +44,16 @@ export default async function ExamPage({ params }: { params: Promise<{ slug: str
         </div>
 
         {access.status === 'ok' ? (
-          <ExamRunner
-            slug={exam.slug}
-            storageKey={`crs-exam:${access.userId}:${exam.slug}`}
-            questions={toPublicQuestions(exam)}
-            domains={exam.domains}
-            practiceGoal={PRACTICE_GOAL}
-            publishedPassMark={exam.publishedPassMark}
-          />
+          <ExamProtection email={access.email}>
+            <ExamRunner
+              slug={exam.slug}
+              storageKey={`crs-exam:${access.userId}:${exam.slug}`}
+              questions={toPublicQuestions(exam)}
+              domains={exam.domains}
+              practiceGoal={PRACTICE_GOAL}
+              publishedPassMark={exam.publishedPassMark}
+            />
+          </ExamProtection>
         ) : (
           <ExamGate access={access} next={`/training/credentials/${exam.slug}`} />
         )}

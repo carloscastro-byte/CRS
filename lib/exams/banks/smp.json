@@ -1,32 +1,2602 @@
 [
- {"n":1,"d":1,"q":"Which is a required input to an ISO 45001 management review?","o":["Status of actions from previous reviews and the OH&S performance of the organization","The company's stock price","Individual employee salaries","Only the injury count"],"a":"A","ref":"ISO 45001:2018 clause 9.3"},
- {"n":2,"d":1,"q":"To be credible, internal OH&S auditors should:","o":["Audit their own work","Be selected by the department being audited","Be objective and impartial","Report only to the site supervisor they audit"],"a":"C","ref":"ISO 45001 clause 9.2; ISO 19011"},
- {"n":3,"d":2,"q":"In a bowtie diagram, preventive barriers sit between:","o":["The consequences and recovery","The threats and the top event","The hazard and the budget","Two consequences"],"a":"B","ref":"Bowtie risk analysis"},
- {"n":4,"d":2,"q":"ALARP means reducing risk until:","o":["Risk is zero","The regulator approves","The first incident happens","Further reduction costs grossly outweigh the benefit gained"],"a":"D","ref":"ALARP principle (UK HSE)"},
- {"n":5,"d":2,"q":"Serious injury and fatality (SIF) prevention focuses mainly on:","o":["Reducing all minor injuries equally","Precursors involving high-energy hazards and failures of critical controls","Lowering the TRIR","Behavior incentives"],"a":"B","ref":"Campbell Institute / ASSP SIF research"},
- {"n":6,"d":2,"q":"A firm had 50 lost workdays in 500,000 hours worked. What is its severity rate per 200,000 hours?","o":["20","10","25","40"],"a":"A","ref":"Severity rate = lost days x 200,000 / hours"},
- {"n":7,"d":2,"q":"A control chart is mainly used to:","o":["Rank hazards by cost","Calculate EMR","Tell special-cause variation apart from common-cause variation","Replace audits"],"a":"C","ref":"Statistical process control (Shewhart)"},
- {"n":8,"d":4,"q":"A safety program costs $100,000 and produces $150,000 in benefits. What is its ROI?","o":["150%","33%","100%","50%"],"a":"D","ref":"ROI = (benefit - cost) / cost"},
- {"n":9,"d":1,"q":"A balanced scorecard for safety should include:","o":["Only lagging injury rates","A mix of leading and lagging measures across several perspectives","Only financial measures","Only audit scores"],"a":"B","ref":"Kaplan and Norton; ANSI/ASSP Z16.1"},
- {"n":10,"d":4,"q":"An owner hires a GC who hires subcontractors. Under OSHA's multi-employer policy, an owner that keeps no control over site conditions is generally:","o":["Always the controlling employer","The exposing employer","Responsible for every citation","Not cited, unless it acts as a creating, exposing, correcting, or controlling employer"],"a":"D","ref":"OSHA CPL 02-00-124"},
- {"n":11,"d":4,"q":"A due diligence defense in safety law depends on showing that the organization:","o":["Took all reasonable steps to prevent the incident","Had no injuries last year","Bought insurance","Posted the OSHA poster"],"a":"A","ref":"Due diligence principles"},
- {"n":12,"d":3,"q":"In Kotter's 8-step change model, what is the first step?","o":["Celebrate short-term wins","Write the new policy","Create a sense of urgency","Anchor changes in culture"],"a":"C","ref":"Kotter, Leading Change"},
- {"n":13,"d":3,"q":"Transformational leaders in safety mainly:","o":["Rely on discipline and rewards","Inspire, coach, and connect safety to shared values","Avoid getting involved","Focus only on compliance"],"a":"B","ref":"Bass, transformational leadership"},
- {"n":14,"d":3,"q":"Psychological safety on a team means:","o":["No one is ever wrong","Safety is managed by psychologists","Injuries are not tracked","People feel safe to speak up, report mistakes, and ask questions without fear"],"a":"D","ref":"Edmondson, psychological safety"},
- {"n":15,"d":3,"q":"Human and Organizational Performance (HOP) principles hold that:","o":["Error is normal, and blame fixes nothing","Errors come from lazy workers","Discipline is the best corrective action","Procedures prevent all errors"],"a":"A","ref":"Conklin, HOP principles"},
- {"n":16,"d":3,"q":"A learning team is used to:","o":["Discipline workers after an incident","Replace all training","Bring workers together to understand how work is really done and where it can fail","Audit contractors"],"a":"C","ref":"HOP learning teams"},
- {"n":17,"d":1,"q":"Management of change should also cover:","o":["Only permanent engineering changes","Temporary changes, organizational changes, and staffing changes","Only changes over a set cost","Nothing after startup"],"a":"B","ref":"ISO 45001 clause 8.1.3; 1910.119(l)"},
- {"n":18,"d":4,"q":"A company's EMR is generally calculated from:","o":["The last 12 months","Five years including the current one","Only the current year","Three full policy years of payroll and losses, excluding the most recent year"],"a":"D","ref":"NCCI Experience Rating Plan"},
- {"n":19,"d":4,"q":"In EMR calculations, many small claims usually hurt the rating more than one large claim of the same total because:","o":["The formula weights claim frequency more heavily than severity","Large claims are ignored","Small claims are fined","Insurers prefer large claims"],"a":"A","ref":"NCCI split-rating (primary and excess losses)"},
- {"n":20,"d":1,"q":"ISO 45001, ISO 14001, and ISO 9001 integrate easily because they share:","o":["The same certification body","The same audit dates","The harmonized structure (Annex SL)","The same risk matrix"],"a":"C","ref":"ISO Annex SL / Harmonized Structure"},
- {"n":21,"d":2,"q":"A SMART safety objective is:","o":["Strategic, Mandatory, Accurate, Reviewed, Timed","Specific, Measurable, Achievable, Relevant, Time-bound","Simple, Managed, Approved, Recorded, Tracked","Safe, Monitored, Assigned, Reported, Tested"],"a":"B","ref":"ISO 45001 clause 6.2"},
- {"n":22,"d":2,"q":"When choosing among corrective actions for a root cause, the manager should favor:","o":["Retraining as the default","A memo to all staff","Discipline","The highest-level control in the hierarchy that is feasible"],"a":"D","ref":"ANSI/ASSP Z10.0"},
- {"n":23,"d":1,"q":"Under good OH&S governance, who is ultimately accountable for safety performance?","o":["Top management and the board","The safety coordinator","Front-line workers","The insurance carrier"],"a":"A","ref":"ISO 45001 clause 5.1"},
- {"n":24,"d":2,"q":"Under the Incident Command System, who has overall responsibility for managing an incident?","o":["The safety officer","The logistics chief","The incident commander","The public information officer"],"a":"C","ref":"NIMS / ICS"},
- {"n":25,"d":1,"q":"Which standard covers business continuity management systems?","o":["ISO 45001","ISO 22301","ISO 31000","ISO 50001"],"a":"B","ref":"ISO 22301"},
- {"n":26,"d":4,"q":"Ranking contractors by risk during selection should mainly weigh:","o":["Who has the lowest bid","Who is closest to the site","Who has worked there longest","The hazards of their scope along with their safety performance and programs"],"a":"D","ref":"ANSI/ASSP A10.33; contractor risk management"},
- {"n":27,"d":2,"q":"ISO 31000 describes risk as:","o":["The effect of uncertainty on objectives","The number of injuries","Only financial loss","The hazard itself"],"a":"A","ref":"ISO 31000:2018"},
- {"n":28,"d":3,"q":"Which approach best keeps a safety culture strong after leadership changes?","o":["Relying on one champion","Building safety into systems, roles, and accountabilities","Running a single campaign","Cutting audits to save time"],"a":"B","ref":"Safety culture sustainment"},
- {"n":29,"d":4,"q":"Willful OSHA violations differ from serious violations because:","o":["They involve no hazard","They are always paperwork issues","The employer knowingly disregarded the requirement or showed plain indifference, and penalties are much higher","They can only be issued in construction"],"a":"C","ref":"OSH Act Section 17; OSHA FOM Ch. 4"},
- {"n":30,"d":1,"q":"Which management review output shows continual improvement?","o":["Decisions on opportunities for improvement and any needed changes to the OH&S system","A list of attendees only","Approving last year's minutes without discussion","Confirming no changes are needed every year"],"a":"A","ref":"ISO 45001 clause 9.3"}
+ {
+  "n": 1,
+  "d": 1,
+  "q": "Which is a required input to an ISO 45001 management review?",
+  "o": [
+   "Status of actions from previous reviews and the OH&S performance of the organization",
+   "The company's stock price",
+   "Individual employee salaries",
+   "Only the injury count"
+  ],
+  "a": "A",
+  "ref": "ISO 45001:2018 clause 9.3"
+ },
+ {
+  "n": 2,
+  "d": 1,
+  "q": "To be credible, internal OH&S auditors should:",
+  "o": [
+   "Audit their own work",
+   "Be selected by the department being audited",
+   "Be objective and impartial",
+   "Report only to the site supervisor they audit"
+  ],
+  "a": "C",
+  "ref": "ISO 45001 clause 9.2; ISO 19011"
+ },
+ {
+  "n": 3,
+  "d": 2,
+  "q": "In a bowtie diagram, preventive barriers sit between:",
+  "o": [
+   "The consequences and recovery",
+   "The threats and the top event",
+   "The hazard and the budget",
+   "Two consequences"
+  ],
+  "a": "B",
+  "ref": "Bowtie risk analysis"
+ },
+ {
+  "n": 4,
+  "d": 2,
+  "q": "ALARP means reducing risk until:",
+  "o": [
+   "Risk is zero",
+   "The regulator approves",
+   "The first incident happens",
+   "Further reduction costs grossly outweigh the benefit gained"
+  ],
+  "a": "D",
+  "ref": "ALARP principle (UK HSE)"
+ },
+ {
+  "n": 5,
+  "d": 2,
+  "q": "Serious injury and fatality (SIF) prevention focuses mainly on:",
+  "o": [
+   "Reducing all minor injuries equally",
+   "Precursors involving high-energy hazards and failures of critical controls",
+   "Lowering the TRIR",
+   "Behavior incentives"
+  ],
+  "a": "B",
+  "ref": "Campbell Institute / ASSP SIF research"
+ },
+ {
+  "n": 6,
+  "d": 2,
+  "q": "A firm had 50 lost workdays in 500,000 hours worked. What is its severity rate per 200,000 hours?",
+  "o": [
+   "20",
+   "10",
+   "25",
+   "40"
+  ],
+  "a": "A",
+  "ref": "Severity rate = lost days x 200,000 / hours"
+ },
+ {
+  "n": 7,
+  "d": 2,
+  "q": "A control chart is mainly used to:",
+  "o": [
+   "Rank hazards by cost",
+   "Calculate EMR",
+   "Tell special-cause variation apart from common-cause variation",
+   "Replace audits"
+  ],
+  "a": "C",
+  "ref": "Statistical process control (Shewhart)"
+ },
+ {
+  "n": 8,
+  "d": 4,
+  "q": "A safety program costs $100,000 and produces $150,000 in benefits. What is its ROI?",
+  "o": [
+   "150%",
+   "33%",
+   "100%",
+   "50%"
+  ],
+  "a": "D",
+  "ref": "ROI = (benefit - cost) / cost"
+ },
+ {
+  "n": 9,
+  "d": 1,
+  "q": "A balanced scorecard for safety should include:",
+  "o": [
+   "Only lagging injury rates",
+   "A mix of leading and lagging measures across several perspectives",
+   "Only financial measures",
+   "Only audit scores"
+  ],
+  "a": "B",
+  "ref": "Kaplan and Norton; ANSI/ASSP Z16.1"
+ },
+ {
+  "n": 10,
+  "d": 4,
+  "q": "An owner hires a GC who hires subcontractors. Under OSHA's multi-employer policy, an owner that keeps no control over site conditions is generally:",
+  "o": [
+   "Always the controlling employer",
+   "The exposing employer",
+   "Responsible for every citation",
+   "Not cited, unless it acts as a creating, exposing, correcting, or controlling employer"
+  ],
+  "a": "D",
+  "ref": "OSHA CPL 02-00-124"
+ },
+ {
+  "n": 11,
+  "d": 4,
+  "q": "A due diligence defense in safety law depends on showing that the organization:",
+  "o": [
+   "Took all reasonable steps to prevent the incident",
+   "Had no injuries last year",
+   "Bought insurance",
+   "Posted the OSHA poster"
+  ],
+  "a": "A",
+  "ref": "Due diligence principles"
+ },
+ {
+  "n": 12,
+  "d": 3,
+  "q": "In Kotter's 8-step change model, what is the first step?",
+  "o": [
+   "Celebrate short-term wins",
+   "Write the new policy",
+   "Create a sense of urgency",
+   "Anchor changes in culture"
+  ],
+  "a": "C",
+  "ref": "Kotter, Leading Change"
+ },
+ {
+  "n": 13,
+  "d": 3,
+  "q": "Transformational leaders in safety mainly:",
+  "o": [
+   "Rely on discipline and rewards",
+   "Inspire, coach, and connect safety to shared values",
+   "Avoid getting involved",
+   "Focus only on compliance"
+  ],
+  "a": "B",
+  "ref": "Bass, transformational leadership"
+ },
+ {
+  "n": 14,
+  "d": 3,
+  "q": "Psychological safety on a team means:",
+  "o": [
+   "No one is ever wrong",
+   "Safety is managed by psychologists",
+   "Injuries are not tracked",
+   "People feel safe to speak up, report mistakes, and ask questions without fear"
+  ],
+  "a": "D",
+  "ref": "Edmondson, psychological safety"
+ },
+ {
+  "n": 15,
+  "d": 3,
+  "q": "Human and Organizational Performance (HOP) principles hold that:",
+  "o": [
+   "Error is normal, and blame fixes nothing",
+   "Errors come from lazy workers",
+   "Discipline is the best corrective action",
+   "Procedures prevent all errors"
+  ],
+  "a": "A",
+  "ref": "Conklin, HOP principles"
+ },
+ {
+  "n": 16,
+  "d": 3,
+  "q": "A learning team is used to:",
+  "o": [
+   "Discipline workers after an incident",
+   "Replace all training",
+   "Bring workers together to understand how work is really done and where it can fail",
+   "Audit contractors"
+  ],
+  "a": "C",
+  "ref": "HOP learning teams"
+ },
+ {
+  "n": 17,
+  "d": 1,
+  "q": "Management of change should also cover:",
+  "o": [
+   "Only permanent engineering changes",
+   "Temporary changes, organizational changes, and staffing changes",
+   "Only changes over a set cost",
+   "Nothing after startup"
+  ],
+  "a": "B",
+  "ref": "ISO 45001 clause 8.1.3; 1910.119(l)"
+ },
+ {
+  "n": 18,
+  "d": 4,
+  "q": "A company's EMR is generally calculated from:",
+  "o": [
+   "The last 12 months",
+   "Five years including the current one",
+   "Only the current year",
+   "Three full policy years of payroll and losses, excluding the most recent year"
+  ],
+  "a": "D",
+  "ref": "NCCI Experience Rating Plan"
+ },
+ {
+  "n": 19,
+  "d": 4,
+  "q": "In EMR calculations, many small claims usually hurt the rating more than one large claim of the same total because:",
+  "o": [
+   "The formula weights claim frequency more heavily than severity",
+   "Large claims are ignored",
+   "Small claims are fined",
+   "Insurers prefer large claims"
+  ],
+  "a": "A",
+  "ref": "NCCI split-rating (primary and excess losses)"
+ },
+ {
+  "n": 20,
+  "d": 1,
+  "q": "ISO 45001, ISO 14001, and ISO 9001 integrate easily because they share:",
+  "o": [
+   "The same certification body",
+   "The same audit dates",
+   "The harmonized structure (Annex SL)",
+   "The same risk matrix"
+  ],
+  "a": "C",
+  "ref": "ISO Annex SL / Harmonized Structure"
+ },
+ {
+  "n": 21,
+  "d": 2,
+  "q": "A SMART safety objective is:",
+  "o": [
+   "Strategic, Mandatory, Accurate, Reviewed, Timed",
+   "Specific, Measurable, Achievable, Relevant, Time-bound",
+   "Simple, Managed, Approved, Recorded, Tracked",
+   "Safe, Monitored, Assigned, Reported, Tested"
+  ],
+  "a": "B",
+  "ref": "ISO 45001 clause 6.2"
+ },
+ {
+  "n": 22,
+  "d": 2,
+  "q": "When choosing among corrective actions for a root cause, the manager should favor:",
+  "o": [
+   "Retraining as the default",
+   "A memo to all staff",
+   "Discipline",
+   "The highest-level control in the hierarchy that is feasible"
+  ],
+  "a": "D",
+  "ref": "ANSI/ASSP Z10.0"
+ },
+ {
+  "n": 23,
+  "d": 1,
+  "q": "Under good OH&S governance, who is ultimately accountable for safety performance?",
+  "o": [
+   "Top management and the board",
+   "The safety coordinator",
+   "Front-line workers",
+   "The insurance carrier"
+  ],
+  "a": "A",
+  "ref": "ISO 45001 clause 5.1"
+ },
+ {
+  "n": 24,
+  "d": 2,
+  "q": "Under the Incident Command System, who has overall responsibility for managing an incident?",
+  "o": [
+   "The safety officer",
+   "The logistics chief",
+   "The incident commander",
+   "The public information officer"
+  ],
+  "a": "C",
+  "ref": "NIMS / ICS"
+ },
+ {
+  "n": 25,
+  "d": 1,
+  "q": "Which standard covers business continuity management systems?",
+  "o": [
+   "ISO 45001",
+   "ISO 22301",
+   "ISO 31000",
+   "ISO 50001"
+  ],
+  "a": "B",
+  "ref": "ISO 22301"
+ },
+ {
+  "n": 26,
+  "d": 4,
+  "q": "Ranking contractors by risk during selection should mainly weigh:",
+  "o": [
+   "Who has the lowest bid",
+   "Who is closest to the site",
+   "Who has worked there longest",
+   "The hazards of their scope along with their safety performance and programs"
+  ],
+  "a": "D",
+  "ref": "ANSI/ASSP A10.33; contractor risk management"
+ },
+ {
+  "n": 27,
+  "d": 2,
+  "q": "ISO 31000 describes risk as:",
+  "o": [
+   "The effect of uncertainty on objectives",
+   "The number of injuries",
+   "Only financial loss",
+   "The hazard itself"
+  ],
+  "a": "A",
+  "ref": "ISO 31000:2018"
+ },
+ {
+  "n": 28,
+  "d": 3,
+  "q": "Which approach best keeps a safety culture strong after leadership changes?",
+  "o": [
+   "Relying on one champion",
+   "Building safety into systems, roles, and accountabilities",
+   "Running a single campaign",
+   "Cutting audits to save time"
+  ],
+  "a": "B",
+  "ref": "Safety culture sustainment"
+ },
+ {
+  "n": 29,
+  "d": 4,
+  "q": "Willful OSHA violations differ from serious violations because:",
+  "o": [
+   "They involve no hazard",
+   "They are always paperwork issues",
+   "The employer knowingly disregarded the requirement or showed plain indifference, and penalties are much higher",
+   "They can only be issued in construction"
+  ],
+  "a": "C",
+  "ref": "OSH Act Section 17; OSHA FOM Ch. 4"
+ },
+ {
+  "n": 30,
+  "d": 1,
+  "q": "Which management review output shows continual improvement?",
+  "o": [
+   "Decisions on opportunities for improvement and any needed changes to the OH&S system",
+   "A list of attendees only",
+   "Approving last year's minutes without discussion",
+   "Confirming no changes are needed every year"
+  ],
+  "a": "A",
+  "ref": "ISO 45001 clause 9.3"
+ },
+ {
+  "n": 31,
+  "d": 1,
+  "q": "ISO 45001 is structured on which improvement cycle?",
+  "o": [
+   "Define-Measure-Analyze-Improve-Control",
+   "Observe-Orient-Decide-Act",
+   "Plan-Do-Check-Act",
+   "Plan-Build-Test"
+  ],
+  "a": "C",
+  "ref": "ISO 45001:2018 Introduction"
+ },
+ {
+  "n": 32,
+  "d": 1,
+  "q": "ANSI/ASSP Z10 is a U.S. consensus standard for:",
+  "o": [
+   "Respirator fit testing",
+   "Ladder design",
+   "Fall protection equipment",
+   "Occupational health and safety management systems"
+  ],
+  "a": "D",
+  "ref": "ANSI/ASSP Z10.0-2019"
+ },
+ {
+  "n": 33,
+  "d": 1,
+  "q": "In ISO 45001, top management must demonstrate leadership by:",
+  "o": [
+   "Taking overall accountability for preventing work-related injury and ill health",
+   "Signing the policy without involvement",
+   "Delegating all safety duties to the safety manager",
+   "Attending one audit a year only"
+  ],
+  "a": "A",
+  "ref": "ISO 45001 Clause 5.1"
+ },
+ {
+  "n": 34,
+  "d": 1,
+  "q": "ISO 45001 requires consultation and participation of:",
+  "o": [
+   "Only managers",
+   "Workers, including non-managerial workers",
+   "Only the safety committee chair",
+   "Only contractors"
+  ],
+  "a": "B",
+  "ref": "ISO 45001 Clause 5.4"
+ },
+ {
+  "n": 35,
+  "d": 1,
+  "q": "An OH&S policy under ISO 45001 must include a commitment to:",
+  "o": [
+   "Lowest-cost compliance",
+   "Annual bonuses",
+   "Eliminate hazards and reduce OH&S risks",
+   "Zero injuries guaranteed"
+  ],
+  "a": "C",
+  "ref": "ISO 45001 Clause 5.2"
+ },
+ {
+  "n": 36,
+  "d": 1,
+  "q": "\"Context of the organization\" in ISO 45001 requires the organization to determine:",
+  "o": [
+   "Its competitors' injury rates",
+   "Only its financial results",
+   "Only its org chart",
+   "Internal and external issues and the needs of interested parties"
+  ],
+  "a": "D",
+  "ref": "ISO 45001 Clause 4"
+ },
+ {
+  "n": 37,
+  "d": 1,
+  "q": "OH&S objectives should be:",
+  "o": [
+   "Measurable where practicable, monitored, communicated, and updated",
+   "Kept confidential",
+   "Set only once",
+   "Unrelated to the policy"
+  ],
+  "a": "A",
+  "ref": "ISO 45001 Clause 6.2"
+ },
+ {
+  "n": 38,
+  "d": 1,
+  "q": "Documented information in a management system serves mainly to:",
+  "o": [
+   "Satisfy marketing",
+   "Support operations and provide evidence of conformity",
+   "Eliminate audits",
+   "Replace training"
+  ],
+  "a": "B",
+  "ref": "ISO 45001 Clause 7.5"
+ },
+ {
+  "n": 39,
+  "d": 1,
+  "q": "A nonconformity in a management system is:",
+  "o": [
+   "A missing signature only",
+   "Any injury",
+   "Non-fulfillment of a requirement",
+   "A customer complaint only"
+  ],
+  "a": "C",
+  "ref": "ISO 45001 Clause 3.34"
+ },
+ {
+  "n": 40,
+  "d": 1,
+  "q": "Corrective action differs from correction because corrective action:",
+  "o": [
+   "Only fixes the immediate problem",
+   "Is done only by auditors",
+   "Is optional",
+   "Eliminates the cause to prevent recurrence"
+  ],
+  "a": "D",
+  "ref": "ISO 45001 Clause 10.2"
+ },
+ {
+  "n": 41,
+  "d": 1,
+  "q": "Internal audits of an OH&S management system should be performed:",
+  "o": [
+   "At planned intervals",
+   "Only by OSHA",
+   "Once at certification",
+   "Only after a fatality"
+  ],
+  "a": "A",
+  "ref": "ISO 45001 Clause 9.2"
+ },
+ {
+  "n": 42,
+  "d": 1,
+  "q": "Management review outputs should include decisions on:",
+  "o": [
+   "Payroll",
+   "Continual improvement opportunities and changes needed to the system",
+   "Employee birthdays",
+   "Marketing plans only"
+  ],
+  "a": "B",
+  "ref": "ISO 45001 Clause 9.3"
+ },
+ {
+  "n": 43,
+  "d": 1,
+  "q": "A safety governance structure is strongest when the board:",
+  "o": [
+   "Hears about safety only after incidents",
+   "Leaves safety to site staff",
+   "Receives regular risk-based safety reporting and sets expectations",
+   "Reviews only injury rates once a year"
+  ],
+  "a": "C",
+  "ref": "Corporate governance practice; ISO 45001 Clause 5"
+ },
+ {
+  "n": 44,
+  "d": 1,
+  "q": "OSHA's Recommended Practices for Safety and Health Programs list how many core elements?",
+  "o": [
+   "Ten",
+   "Twelve",
+   "Three",
+   "Seven"
+  ],
+  "a": "D",
+  "ref": "OSHA Recommended Practices (2016)"
+ },
+ {
+  "n": 45,
+  "d": 1,
+  "q": "The OSHA Voluntary Protection Programs (VPP) recognize sites that:",
+  "o": [
+   "Have exemplary safety and health management systems with injury rates below industry averages",
+   "Are new businesses",
+   "Have no OSHA inspections",
+   "Pay the most in fines"
+  ],
+  "a": "A",
+  "ref": "OSHA VPP"
+ },
+ {
+  "n": 46,
+  "d": 1,
+  "q": "Integrating safety into a quality or environmental system is easier when systems share:",
+  "o": [
+   "Separate auditors only",
+   "The common ISO high-level structure",
+   "Different terminology",
+   "No shared processes"
+  ],
+  "a": "B",
+  "ref": "ISO Annex SL"
+ },
+ {
+  "n": 47,
+  "d": 1,
+  "q": "Procurement controls in an OH&S system ensure that:",
+  "o": [
+   "Only price is evaluated",
+   "Vendors self-certify without review",
+   "Purchased goods, services, and contractors meet OH&S requirements",
+   "The cheapest bid always wins"
+  ],
+  "a": "C",
+  "ref": "ISO 45001 Clause 8.1.4"
+ },
+ {
+  "n": 48,
+  "d": 1,
+  "q": "Management of change should be triggered by:",
+  "o": [
+   "Only after incidents",
+   "Only new hires",
+   "Only equipment purchases above $1 million",
+   "New processes, equipment, organizational changes, or regulation changes"
+  ],
+  "a": "D",
+  "ref": "ISO 45001 Clause 8.1.3"
+ },
+ {
+  "n": 49,
+  "d": 1,
+  "q": "An organization's safety policy should be signed by:",
+  "o": [
+   "Top management",
+   "The newest hire",
+   "An outside consultant",
+   "The insurance carrier"
+  ],
+  "a": "A",
+  "ref": "ISO 45001 Clause 5.2"
+ },
+ {
+  "n": 50,
+  "d": 1,
+  "q": "The main purpose of a safety committee is to:",
+  "o": [
+   "Approve budgets only",
+   "Bring management and workers together to identify and solve safety problems",
+   "Replace supervisors",
+   "Discipline workers"
+  ],
+  "a": "B",
+  "ref": "OSHA Recommended Practices"
+ },
+ {
+  "n": 51,
+  "d": 1,
+  "q": "A key benefit of a third-party ISO 45001 certification audit is:",
+  "o": [
+   "Lower wages",
+   "Guaranteed zero injuries",
+   "Independent verification that the system conforms to the standard",
+   "Exemption from OSHA inspections"
+  ],
+  "a": "C",
+  "ref": "ISO/IEC 17021"
+ },
+ {
+  "n": 52,
+  "d": 1,
+  "q": "Performance evaluation in ISO 45001 includes monitoring of:",
+  "o": [
+   "Only sales targets",
+   "Only injury counts",
+   "Stock price",
+   "Legal compliance, objectives, and the effectiveness of controls"
+  ],
+  "a": "D",
+  "ref": "ISO 45001 Clause 9.1"
+ },
+ {
+  "n": 53,
+  "d": 1,
+  "q": "An emergency preparedness requirement in a management system includes:",
+  "o": [
+   "Planning, training, periodic testing, and evaluation of response plans",
+   "Only fire extinguishers",
+   "Response by outside agencies only",
+   "A single poster"
+  ],
+  "a": "A",
+  "ref": "ISO 45001 Clause 8.2"
+ },
+ {
+  "n": 54,
+  "d": 1,
+  "q": "Competence requirements mean workers must be competent on the basis of:",
+  "o": [
+   "Job title only",
+   "Education, training, or experience",
+   "Seniority only",
+   "Age"
+  ],
+  "a": "B",
+  "ref": "ISO 45001 Clause 7.2"
+ },
+ {
+  "n": 55,
+  "d": 1,
+  "q": "A compliance obligations register is used to:",
+  "o": [
+   "List employee phone numbers",
+   "Track equipment purchases",
+   "Track legal and other requirements that apply to the organization",
+   "Record attendance"
+  ],
+  "a": "C",
+  "ref": "ISO 45001 Clause 6.1.3"
+ },
+ {
+  "n": 56,
+  "d": 1,
+  "q": "A management system \"gap analysis\" compares:",
+  "o": [
+   "Two competitors",
+   "Budget against actual spending only",
+   "Wages against industry averages",
+   "Current practices against the requirements of a chosen standard"
+  ],
+  "a": "D",
+  "ref": "Management system implementation practice"
+ },
+ {
+  "n": 57,
+  "d": 1,
+  "q": "Contractor management in a safety system typically includes prequalification, orientation, monitoring, and:",
+  "o": [
+   "Post-job evaluation",
+   "No follow-up",
+   "Only contract signing",
+   "Only insurance review"
+  ],
+  "a": "A",
+  "ref": "ANSI/ASSP A10.33; ISO 45001 Clause 8.1.4.2"
+ },
+ {
+  "n": 58,
+  "d": 1,
+  "q": "A safety manual should be reviewed:",
+  "o": [
+   "Never once printed",
+   "Periodically and when operations or regulations change",
+   "Only every 10 years",
+   "Only after a lawsuit"
+  ],
+  "a": "B",
+  "ref": "Document control practice"
+ },
+ {
+  "n": 59,
+  "d": 1,
+  "q": "Communication requirements in a management system address:",
+  "o": [
+   "Only emails to managers",
+   "Only board reports",
+   "What, when, with whom, and how to communicate",
+   "Only press releases"
+  ],
+  "a": "C",
+  "ref": "ISO 45001 Clause 7.4"
+ },
+ {
+  "n": 60,
+  "d": 1,
+  "q": "The \"Check\" phase of PDCA includes:",
+  "o": [
+   "Assigning budgets",
+   "Writing the policy",
+   "Implementing controls",
+   "Monitoring, measuring, auditing, and evaluating"
+  ],
+  "a": "D",
+  "ref": "ISO 45001 Clause 9"
+ },
+ {
+  "n": 61,
+  "d": 1,
+  "q": "The \"Act\" phase of PDCA includes:",
+  "o": [
+   "Taking actions to continually improve performance",
+   "Hazard identification only",
+   "Initial training only",
+   "Purchasing PPE"
+  ],
+  "a": "A",
+  "ref": "ISO 45001 Clause 10"
+ },
+ {
+  "n": 62,
+  "d": 1,
+  "q": "A safety and health program audit finding with high risk should be prioritized by:",
+  "o": [
+   "Alphabetical order",
+   "Risk to people, then cost and feasibility",
+   "Who reported it",
+   "Ease of fixing only"
+  ],
+  "a": "B",
+  "ref": "Risk-based prioritization practice"
+ },
+ {
+  "n": 63,
+  "d": 1,
+  "q": "Worker participation is most meaningful when workers help:",
+  "o": [
+   "Only during audits",
+   "Only sign attendance sheets",
+   "Identify hazards, investigate incidents, and select controls",
+   "Only receive policies"
+  ],
+  "a": "C",
+  "ref": "ISO 45001 Clause 5.4"
+ },
+ {
+  "n": 64,
+  "d": 1,
+  "q": "An organization that sets a corporate standard stricter than OSHA does so to:",
+  "o": [
+   "Avoid all inspections",
+   "Reduce training",
+   "Replace the law",
+   "Manage its own risk beyond minimum compliance"
+  ],
+  "a": "D",
+  "ref": "Corporate risk management practice"
+ },
+ {
+  "n": 65,
+  "d": 1,
+  "q": "Safety leadership walkarounds by executives are most valuable when they:",
+  "o": [
+   "Include listening to workers and following up on issues raised",
+   "Happen once a decade",
+   "Focus on finding violators",
+   "Are scripted photo opportunities"
+  ],
+  "a": "A",
+  "ref": "Visible felt leadership practice"
+ },
+ {
+  "n": 66,
+  "d": 1,
+  "q": "An enterprise risk management approach treats safety risk as:",
+  "o": [
+   "An insurance issue only",
+   "One part of overall business risk managed at the leadership level",
+   "Unrelated to business",
+   "Only a compliance cost"
+  ],
+  "a": "B",
+  "ref": "ISO 31000"
+ },
+ {
+  "n": 67,
+  "d": 1,
+  "q": "ISO 31000 provides guidance on:",
+  "o": [
+   "Fall arrest testing",
+   "Noise measurement",
+   "Risk management principles and processes",
+   "Respirator design"
+  ],
+  "a": "C",
+  "ref": "ISO 31000:2018"
+ },
+ {
+  "n": 68,
+  "d": 1,
+  "q": "A risk register typically records:",
+  "o": [
+   "Employee birthdays",
+   "Vendor prices",
+   "Only near misses",
+   "Risks, owners, ratings, controls, and actions"
+  ],
+  "a": "D",
+  "ref": "ISO 31000 practice"
+ },
+ {
+  "n": 69,
+  "d": 1,
+  "q": "Leading a safety program across multiple sites is helped most by:",
+  "o": [
+   "Common standards with local flexibility and shared metrics",
+   "Central control with no local input",
+   "Each site creating its own system from scratch",
+   "No reporting"
+  ],
+  "a": "A",
+  "ref": "Multi-site management practice"
+ },
+ {
+  "n": 70,
+  "d": 1,
+  "q": "Safety program budgets are most defensible when tied to:",
+  "o": [
+   "Last year's spending only",
+   "Risk reduction and business outcomes",
+   "Competitors' budgets",
+   "Arbitrary percentages"
+  ],
+  "a": "B",
+  "ref": "Safety business case practice"
+ },
+ {
+  "n": 71,
+  "d": 1,
+  "q": "An OH&S management system should be \"integrated into business processes\" meaning:",
+  "o": [
+   "Safety is reviewed after projects close",
+   "Safety is handled by insurance",
+   "Safety is built into planning, purchasing, design, and operations",
+   "Safety is a separate department only"
+  ],
+  "a": "C",
+  "ref": "ISO 45001 Clause 5.1(c)"
+ },
+ {
+  "n": 72,
+  "d": 1,
+  "q": "Annual safety plans should align with:",
+  "o": [
+   "Vendor promotions",
+   "Only last year's injuries",
+   "The safety manager's preferences",
+   "The organization's OH&S policy and strategic objectives"
+  ],
+  "a": "D",
+  "ref": "ISO 45001 Clause 6.2"
+ },
+ {
+  "n": 73,
+  "d": 2,
+  "q": "The OSHA total recordable incident rate (TRIR) is calculated as:",
+  "o": [
+   "Recordable cases x 200,000 / hours worked",
+   "Recordable cases / employees",
+   "Lost days x 1,000,000 / hours",
+   "Fatalities x 100"
+  ],
+  "a": "A",
+  "ref": "BLS rate formula"
+ },
+ {
+  "n": 74,
+  "d": 2,
+  "q": "A company had 6 recordable cases in 400,000 hours. Its TRIR is:",
+  "o": [
+   "6.0",
+   "3.0",
+   "0.3",
+   "1.5"
+  ],
+  "a": "B",
+  "ref": "BLS rate formula"
+ },
+ {
+  "n": 75,
+  "d": 2,
+  "q": "The DART rate counts cases involving:",
+  "o": [
+   "Only near misses",
+   "Only fatalities",
+   "Days away, restricted work, or job transfer",
+   "Only first aid cases"
+  ],
+  "a": "C",
+  "ref": "BLS DART definition"
+ },
+ {
+  "n": 76,
+  "d": 2,
+  "q": "A company had 4 DART cases in 250,000 hours. Its DART rate is:",
+  "o": [
+   "1.6",
+   "4.0",
+   "0.8",
+   "3.2"
+  ],
+  "a": "D",
+  "ref": "BLS rate formula"
+ },
+ {
+  "n": 77,
+  "d": 2,
+  "q": "The 200,000-hour base in OSHA rates represents:",
+  "o": [
+   "100 full-time workers working 40 hours a week, 50 weeks a year",
+   "1,000 workers for one month",
+   "Annual payroll",
+   "One worker's career"
+  ],
+  "a": "A",
+  "ref": "BLS rate formula"
+ },
+ {
+  "n": 78,
+  "d": 2,
+  "q": "The experience modification rate (EMR) compares an employer's:",
+  "o": [
+   "Wages with union scale",
+   "Actual workers' compensation losses with expected losses for its industry and size",
+   "Injury rate with OSHA's",
+   "Payroll with revenue"
+  ],
+  "a": "B",
+  "ref": "NCCI experience rating"
+ },
+ {
+  "n": 79,
+  "d": 2,
+  "q": "An EMR of 1.25 means the employer's premium is about:",
+  "o": [
+   "25 percent lower",
+   "The same as the base",
+   "25 percent higher than the base",
+   "125 percent lower"
+  ],
+  "a": "C",
+  "ref": "NCCI experience rating"
+ },
+ {
+  "n": 80,
+  "d": 2,
+  "q": "In experience rating, claim frequency usually affects the EMR more than severity because:",
+  "o": [
+   "Frequency is easier to fake",
+   "Severity is never counted",
+   "Large claims are ignored entirely",
+   "Primary losses are weighted more heavily than excess losses"
+  ],
+  "a": "D",
+  "ref": "NCCI split-point rating"
+ },
+ {
+  "n": 81,
+  "d": 2,
+  "q": "A risk matrix combines:",
+  "o": [
+   "Likelihood and severity",
+   "Speed and distance",
+   "Cost and schedule",
+   "Age and experience"
+  ],
+  "a": "A",
+  "ref": "ANSI/ASSP Z590.3"
+ },
+ {
+  "n": 82,
+  "d": 2,
+  "q": "The prevention through design standard is:",
+  "o": [
+   "ANSI Z359.1",
+   "ANSI/ASSP Z590.3",
+   "ANSI A10.32",
+   "NFPA 70E"
+  ],
+  "a": "B",
+  "ref": "ANSI/ASSP Z590.3"
+ },
+ {
+  "n": 83,
+  "d": 2,
+  "q": "Prevention through design aims to eliminate hazards:",
+  "o": [
+   "Through PPE only",
+   "Through discipline",
+   "At the design stage, before work begins",
+   "After injuries occur"
+  ],
+  "a": "C",
+  "ref": "ANSI/ASSP Z590.3"
+ },
+ {
+  "n": 84,
+  "d": 2,
+  "q": "A failure mode and effects analysis (FMEA) examines:",
+  "o": [
+   "Only chemical exposure",
+   "Only human error",
+   "Only financial losses",
+   "How components can fail and the effects of each failure"
+  ],
+  "a": "D",
+  "ref": "IEC 60812"
+ },
+ {
+  "n": 85,
+  "d": 2,
+  "q": "A fault tree analysis starts with:",
+  "o": [
+   "A top undesired event and works down to causes",
+   "A list of workers",
+   "A floor plan",
+   "A training schedule"
+  ],
+  "a": "A",
+  "ref": "Fault tree analysis practice"
+ },
+ {
+  "n": 86,
+  "d": 2,
+  "q": "A HAZOP study uses guide words such as \"more,\" \"less,\" and \"no\" to examine:",
+  "o": [
+   "Spending",
+   "Deviations from design intent in a process",
+   "Building codes",
+   "Worker attendance"
+  ],
+  "a": "B",
+  "ref": "IEC 61882"
+ },
+ {
+  "n": 87,
+  "d": 2,
+  "q": "Risk is reduced \"as low as reasonably practicable\" when:",
+  "o": [
+   "The insurer approves",
+   "Risk reaches zero",
+   "The cost of further reduction is grossly disproportionate to the benefit",
+   "The budget runs out"
+  ],
+  "a": "C",
+  "ref": "UK HSE ALARP guidance"
+ },
+ {
+  "n": 88,
+  "d": 2,
+  "q": "A key difference between leading and lagging indicators is that leading indicators:",
+  "o": [
+   "Measure only past losses",
+   "Are always injury counts",
+   "Cannot be measured",
+   "Measure activities that predict and prevent harm"
+  ],
+  "a": "D",
+  "ref": "OSHA leading indicators guidance"
+ },
+ {
+  "n": 89,
+  "d": 2,
+  "q": "Using only the TRIR to judge a large company's safety can be misleading because it:",
+  "o": [
+   "Does not reflect SIF exposure or potential severity",
+   "Counts only fatalities",
+   "Ignores recordable cases",
+   "Is always zero"
+  ],
+  "a": "A",
+  "ref": "SIF prevention research (ASSP/ CSP Center)"
+ },
+ {
+  "n": 90,
+  "d": 2,
+  "q": "Heinrich's triangle has been criticized because:",
+  "o": [
+   "It ignores near misses entirely",
+   "Reducing minor injuries does not necessarily reduce serious injuries and fatalities",
+   "It counts too many fatalities",
+   "It was never published"
+  ],
+  "a": "B",
+  "ref": "SIF research; Manuele"
+ },
+ {
+  "n": 91,
+  "d": 2,
+  "q": "A SIF precursor is:",
+  "o": [
+   "A minor paper cut",
+   "A completed training session",
+   "A high-risk situation where critical controls are absent or failing",
+   "A low-risk task"
+  ],
+  "a": "C",
+  "ref": "Campbell Institute SIF guidance"
+ },
+ {
+  "n": 92,
+  "d": 2,
+  "q": "Critical control management focuses on:",
+  "o": [
+   "PPE inventory only",
+   "Training attendance only",
+   "Tracking all minor injuries equally",
+   "Verifying the controls that prevent fatal events are in place and working"
+  ],
+  "a": "D",
+  "ref": "ICMM Critical Control Management"
+ },
+ {
+  "n": 93,
+  "d": 2,
+  "q": "Statistical process control limits on a control chart are usually set at:",
+  "o": [
+   "Plus or minus 3 standard deviations from the mean",
+   "Zero",
+   "Plus or minus 1 percent",
+   "The OSHA average"
+  ],
+  "a": "A",
+  "ref": "Shewhart control charts"
+ },
+ {
+  "n": 94,
+  "d": 2,
+  "q": "A point outside the control limits on an incident rate control chart suggests:",
+  "o": [
+   "Normal random variation",
+   "A special cause worth investigating",
+   "A data entry requirement",
+   "Nothing"
+  ],
+  "a": "B",
+  "ref": "Shewhart control charts"
+ },
+ {
+  "n": 95,
+  "d": 2,
+  "q": "Benchmarking safety performance is most useful when comparing with:",
+  "o": [
+   "Only competitors' press releases",
+   "Unrelated sectors",
+   "Peers in similar industries using the same metric definitions",
+   "Any company regardless of industry"
+  ],
+  "a": "C",
+  "ref": "Benchmarking practice"
+ },
+ {
+  "n": 96,
+  "d": 2,
+  "q": "The severity rate measures:",
+  "o": [
+   "Cost per claim",
+   "Number of injuries per worker",
+   "Fatalities per year",
+   "Lost workdays per 200,000 hours worked"
+  ],
+  "a": "D",
+  "ref": "BLS severity rate"
+ },
+ {
+  "n": 97,
+  "d": 2,
+  "q": "A company has 800 employees working 2,000 hours each and 12 recordable cases. Its TRIR is:",
+  "o": [
+   "1.5",
+   "3.0",
+   "0.75",
+   "12.0"
+  ],
+  "a": "A",
+  "ref": "BLS rate formula"
+ },
+ {
+  "n": 98,
+  "d": 2,
+  "q": "Direct costs of an injury include:",
+  "o": [
+   "Training a replacement",
+   "Medical costs and indemnity payments",
+   "Damage to reputation",
+   "Lost productivity"
+  ],
+  "a": "B",
+  "ref": "OSHA Safety Pays"
+ },
+ {
+  "n": 99,
+  "d": 2,
+  "q": "Indirect costs of injuries are often estimated to be:",
+  "o": [
+   "Paid by insurance",
+   "Always less than direct costs",
+   "A multiple of direct costs",
+   "Zero"
+  ],
+  "a": "C",
+  "ref": "OSHA Safety Pays"
+ },
+ {
+  "n": 100,
+  "d": 2,
+  "q": "A company with a 5 percent profit margin has a $50,000 uninsured injury cost. How much additional revenue is needed to cover it?",
+  "o": [
+   "$250,000",
+   "$2,500,000",
+   "$50,000",
+   "$1,000,000"
+  ],
+  "a": "D",
+  "ref": "Revenue replacement formula (cost / margin)"
+ },
+ {
+  "n": 101,
+  "d": 2,
+  "q": "Net present value analysis of a safety investment accounts for:",
+  "o": [
+   "The time value of money over the project's life",
+   "Only labor cost",
+   "Only inflation in PPE",
+   "Only first-year savings"
+  ],
+  "a": "A",
+  "ref": "Engineering economics"
+ },
+ {
+  "n": 102,
+  "d": 2,
+  "q": "Payback period for a safety project is:",
+  "o": [
+   "The insurance term",
+   "The time to recover the initial investment from savings",
+   "The life of the equipment",
+   "The warranty period"
+  ],
+  "a": "B",
+  "ref": "Engineering economics"
+ },
+ {
+  "n": 103,
+  "d": 2,
+  "q": "A safety project costs $40,000 and saves $10,000 per year. Its simple payback period is:",
+  "o": [
+   "2 years",
+   "10 years",
+   "4 years",
+   "0.25 years"
+  ],
+  "a": "C",
+  "ref": "Engineering economics"
+ },
+ {
+  "n": 104,
+  "d": 2,
+  "q": "A key performance indicator is most useful when it is:",
+  "o": [
+   "Changed every month",
+   "Based on opinion",
+   "Reported but never reviewed",
+   "Specific, measurable, owned, and acted upon"
+  ],
+  "a": "D",
+  "ref": "KPI practice"
+ },
+ {
+  "n": 105,
+  "d": 2,
+  "q": "Human reliability analysis estimates:",
+  "o": [
+   "The probability of human error in a task",
+   "Wages",
+   "Worker satisfaction",
+   "Employee turnover"
+  ],
+  "a": "A",
+  "ref": "THERP; human reliability analysis"
+ },
+ {
+  "n": 106,
+  "d": 2,
+  "q": "Layers of protection analysis (LOPA) is used to:",
+  "o": [
+   "Plan training schedules",
+   "Evaluate whether independent protection layers reduce risk to a tolerable level",
+   "Rate contractors",
+   "Price insurance"
+  ],
+  "a": "B",
+  "ref": "CCPS LOPA"
+ },
+ {
+  "n": 107,
+  "d": 2,
+  "q": "The \"swiss cheese\" model of accident causation describes:",
+  "o": [
+   "Bad luck",
+   "Only worker error",
+   "Multiple defenses with weaknesses that line up to allow an accident",
+   "A single root cause"
+  ],
+  "a": "C",
+  "ref": "James Reason, Human Error"
+ },
+ {
+  "n": 108,
+  "d": 2,
+  "q": "Exposure assessment data showing a 95th percentile above the OEL indicates:",
+  "o": [
+   "Data are invalid",
+   "Exposures are acceptable",
+   "No action needed",
+   "The exposure profile is unacceptable and needs control"
+  ],
+  "a": "D",
+  "ref": "AIHA exposure assessment strategy"
+ },
+ {
+  "n": 109,
+  "d": 2,
+  "q": "A safety perception survey measures:",
+  "o": [
+   "Workers' and managers' views of the safety culture",
+   "Injury rates",
+   "Noise levels",
+   "Equipment condition"
+  ],
+  "a": "A",
+  "ref": "Safety culture assessment practice"
+ },
+ {
+  "n": 110,
+  "d": 2,
+  "q": "An audit scoring method should be:",
+  "o": [
+   "Changed every audit",
+   "Consistent, objective, and tied to defined criteria",
+   "Secret from auditees",
+   "Based on auditor mood"
+  ],
+  "a": "B",
+  "ref": "ISO 19011"
+ },
+ {
+  "n": 111,
+  "d": 2,
+  "q": "ISO 19011 provides guidance on:",
+  "o": [
+   "Lockout devices",
+   "Fire extinguisher ratings",
+   "Auditing management systems",
+   "Ladder design"
+  ],
+  "a": "C",
+  "ref": "ISO 19011:2018"
+ },
+ {
+  "n": 112,
+  "d": 2,
+  "q": "A probability of 1 in 10,000 per year for a fatal event is often discussed as:",
+  "o": [
+   "A guaranteed outcome",
+   "An OSHA PEL",
+   "An insurance premium",
+   "A tolerability criterion in quantitative risk assessment"
+  ],
+  "a": "D",
+  "ref": "UK HSE R2P2"
+ },
+ {
+  "n": 113,
+  "d": 2,
+  "q": "When several hazards compete for limited funds, the best basis for ranking is:",
+  "o": [
+   "Risk reduction per dollar spent",
+   "The oldest hazard",
+   "The easiest fix only",
+   "Whoever asks first"
+  ],
+  "a": "A",
+  "ref": "Cost-effectiveness analysis"
+ },
+ {
+  "n": 114,
+  "d": 3,
+  "q": "Just culture distinguishes between:",
+  "o": [
+   "Injuries and illnesses",
+   "Human error, at-risk behavior, and reckless behavior",
+   "Good and bad workers",
+   "Managers and workers"
+  ],
+  "a": "B",
+  "ref": "David Marx, Just Culture"
+ },
+ {
+  "n": 115,
+  "d": 3,
+  "q": "Under a just culture, the right response to human error is to:",
+  "o": [
+   "Discipline the worker",
+   "Ignore it",
+   "Console the worker and fix the system",
+   "Fire the supervisor"
+  ],
+  "a": "C",
+  "ref": "David Marx, Just Culture"
+ },
+ {
+  "n": 116,
+  "d": 3,
+  "q": "Under a just culture, at-risk behavior should be addressed by:",
+  "o": [
+   "Ignoring it",
+   "Public punishment",
+   "Termination",
+   "Coaching and removing incentives for the shortcut"
+  ],
+  "a": "D",
+  "ref": "David Marx, Just Culture"
+ },
+ {
+  "n": 117,
+  "d": 3,
+  "q": "Safety culture is best described as:",
+  "o": [
+   "The shared values, beliefs, and behaviors about safety in an organization",
+   "The PPE budget",
+   "The safety manual",
+   "The number of safety posters"
+  ],
+  "a": "A",
+  "ref": "Safety culture literature (Cooper; INSAG-4)"
+ },
+ {
+  "n": 118,
+  "d": 3,
+  "q": "Safety climate differs from safety culture in that climate is:",
+  "o": [
+   "A permanent trait",
+   "A measurable snapshot of current perceptions",
+   "Unrelated to culture",
+   "Only management's view"
+  ],
+  "a": "B",
+  "ref": "Zohar; safety climate research"
+ },
+ {
+  "n": 119,
+  "d": 3,
+  "q": "Lewin's change model has three stages:",
+  "o": [
+   "Forming, storming, norming",
+   "Awareness, desire, knowledge",
+   "Unfreeze, change, refreeze",
+   "Plan, do, check"
+  ],
+  "a": "C",
+  "ref": "Kurt Lewin"
+ },
+ {
+  "n": 120,
+  "d": 3,
+  "q": "The ADKAR change model stands for:",
+  "o": [
+   "Analyze, Decide, Know, Apply, Repeat",
+   "Assess, Design, Keep, Act, Review",
+   "Action, Data, Knowledge, Audit, Report",
+   "Awareness, Desire, Knowledge, Ability, Reinforcement"
+  ],
+  "a": "D",
+  "ref": "Prosci ADKAR"
+ },
+ {
+  "n": 121,
+  "d": 3,
+  "q": "Resistance to a new safety initiative is best reduced by:",
+  "o": [
+   "Involving affected workers early and explaining why",
+   "Mandating it without explanation",
+   "Ignoring objections",
+   "Punishing early critics"
+  ],
+  "a": "A",
+  "ref": "Change management practice"
+ },
+ {
+  "n": 122,
+  "d": 3,
+  "q": "Situational leadership holds that leaders should:",
+  "o": [
+   "Always delegate",
+   "Adapt their style to the follower's competence and commitment",
+   "Always direct",
+   "Use one style for everyone"
+  ],
+  "a": "B",
+  "ref": "Hersey and Blanchard"
+ },
+ {
+  "n": 123,
+  "d": 3,
+  "q": "Transactional leadership relies mainly on:",
+  "o": [
+   "Avoiding decisions",
+   "Inspiring a shared vision",
+   "Rewards and corrective actions tied to performance",
+   "Personal charisma only"
+  ],
+  "a": "C",
+  "ref": "Bass, leadership theory"
+ },
+ {
+  "n": 124,
+  "d": 3,
+  "q": "Servant leadership in safety emphasizes:",
+  "o": [
+   "Leaders being served first",
+   "Strict hierarchy",
+   "Avoiding the field",
+   "Removing obstacles so workers can work safely"
+  ],
+  "a": "D",
+  "ref": "Greenleaf, servant leadership"
+ },
+ {
+  "n": 125,
+  "d": 3,
+  "q": "Maslow's hierarchy places safety needs:",
+  "o": [
+   "Just above physiological needs",
+   "Below physiological needs",
+   "Outside the hierarchy",
+   "At the top"
+  ],
+  "a": "A",
+  "ref": "Maslow"
+ },
+ {
+  "n": 126,
+  "d": 3,
+  "q": "Herzberg's two-factor theory separates:",
+  "o": [
+   "Safety and quality",
+   "Hygiene factors from motivators",
+   "Pay and benefits",
+   "Leaders and followers"
+  ],
+  "a": "B",
+  "ref": "Herzberg"
+ },
+ {
+  "n": 127,
+  "d": 3,
+  "q": "Under HOP, an error is best viewed as:",
+  "o": [
+   "Proof of carelessness",
+   "A reason to retrain only",
+   "A symptom of conditions in the system, not the cause",
+   "Rare and random"
+  ],
+  "a": "C",
+  "ref": "Conklin, Five Principles of HOP"
+ },
+ {
+  "n": 128,
+  "d": 3,
+  "q": "\"Work as imagined\" versus \"work as done\" refers to:",
+  "o": [
+   "Wages and hours",
+   "Training and testing",
+   "Plans and budgets",
+   "The gap between procedures and how work is actually performed"
+  ],
+  "a": "D",
+  "ref": "Safety-II; Hollnagel"
+ },
+ {
+  "n": 129,
+  "d": 3,
+  "q": "Safety-II focuses on:",
+  "o": [
+   "Understanding why things usually go right",
+   "Discipline",
+   "Counting failures only",
+   "Eliminating workers"
+  ],
+  "a": "A",
+  "ref": "Hollnagel, Safety-II"
+ },
+ {
+  "n": 130,
+  "d": 3,
+  "q": "Psychological safety is most influenced by:",
+  "o": [
+   "Pay rates",
+   "How leaders respond when people speak up or admit mistakes",
+   "Office layout",
+   "Weather"
+  ],
+  "a": "B",
+  "ref": "Edmondson"
+ },
+ {
+  "n": 131,
+  "d": 3,
+  "q": "A pre-mortem exercise asks a team to:",
+  "o": [
+   "Review medical files",
+   "Cut costs",
+   "Imagine the project failed and identify why, before starting",
+   "Investigate a past fatality"
+  ],
+  "a": "C",
+  "ref": "Klein, pre-mortem"
+ },
+ {
+  "n": 132,
+  "d": 3,
+  "q": "Normalization of deviance describes:",
+  "o": [
+   "A statistical test",
+   "Strict adherence to rules",
+   "A training method",
+   "Gradual acceptance of unsafe practices because nothing bad happened yet"
+  ],
+  "a": "D",
+  "ref": "Vaughan, Challenger launch decision"
+ },
+ {
+  "n": 133,
+  "d": 3,
+  "q": "Groupthink can harm safety decisions because it:",
+  "o": [
+   "Suppresses dissent and critical evaluation",
+   "Speeds consensus safely",
+   "Ensures all views are heard",
+   "Improves risk awareness"
+  ],
+  "a": "A",
+  "ref": "Janis, Groupthink"
+ },
+ {
+  "n": 134,
+  "d": 3,
+  "q": "Coaching conversations are most effective when leaders:",
+  "o": [
+   "Focus only on errors",
+   "Ask open questions and listen",
+   "Avoid follow-up",
+   "Lecture without stopping"
+  ],
+  "a": "B",
+  "ref": "Coaching practice"
+ },
+ {
+  "n": 135,
+  "d": 3,
+  "q": "A safety leader who builds trust will most likely see:",
+  "o": [
+   "More hidden incidents",
+   "Fewer reports",
+   "More hazard and near miss reporting",
+   "No change"
+  ],
+  "a": "C",
+  "ref": "Safety culture research"
+ },
+ {
+  "n": 136,
+  "d": 3,
+  "q": "Bradley Curve stages of safety culture are:",
+  "o": [
+   "Basic, advanced, expert",
+   "Low, medium, high",
+   "Plan, do, check, act",
+   "Reactive, dependent, independent, interdependent"
+  ],
+  "a": "D",
+  "ref": "DuPont Bradley Curve"
+ },
+ {
+  "n": 137,
+  "d": 3,
+  "q": "In the interdependent stage of the Bradley Curve, workers:",
+  "o": [
+   "Look out for each other and take collective responsibility",
+   "Follow rules only from fear",
+   "Ignore safety",
+   "Rely only on supervisors"
+  ],
+  "a": "A",
+  "ref": "DuPont Bradley Curve"
+ },
+ {
+  "n": 138,
+  "d": 3,
+  "q": "The best measure of whether a leadership development program improved safety is:",
+  "o": [
+   "Number of slides",
+   "Changes in leader behaviors and leading indicators over time",
+   "Attendance numbers",
+   "Course ratings only"
+  ],
+  "a": "B",
+  "ref": "Kirkpatrick evaluation levels"
+ },
+ {
+  "n": 139,
+  "d": 3,
+  "q": "Kirkpatrick's four levels of training evaluation are:",
+  "o": [
+   "Plan, deliver, test, file",
+   "Attend, pass, certify, renew",
+   "Reaction, learning, behavior, results",
+   "Input, process, output, outcome"
+  ],
+  "a": "C",
+  "ref": "Kirkpatrick"
+ },
+ {
+  "n": 140,
+  "d": 3,
+  "q": "A learning organization in safety:",
+  "o": [
+   "Learns only from fatalities",
+   "Relies only on outside consultants",
+   "Keeps incidents secret",
+   "Shares lessons from incidents and successes across the company"
+  ],
+  "a": "D",
+  "ref": "Senge, The Fifth Discipline"
+ },
+ {
+  "n": 141,
+  "d": 3,
+  "q": "When a frontline leader is promoted from the crew, a key development need is:",
+  "o": [
+   "Coaching and communication skills",
+   "Only a new title",
+   "More technical training only",
+   "No training"
+  ],
+  "a": "A",
+  "ref": "Supervisor development practice"
+ },
+ {
+  "n": 142,
+  "d": 3,
+  "q": "Emotional intelligence helps safety leaders mainly by improving:",
+  "o": [
+   "Math skills",
+   "Self-awareness, empathy, and relationship management",
+   "Technical knowledge",
+   "Physical fitness"
+  ],
+  "a": "B",
+  "ref": "Goleman"
+ },
+ {
+  "n": 143,
+  "d": 3,
+  "q": "A leader's response to the first bad news after an initiative launch:",
+  "o": [
+   "Matters only to managers",
+   "Is irrelevant",
+   "Strongly shapes whether people report problems in the future",
+   "Has no effect"
+  ],
+  "a": "C",
+  "ref": "Psychological safety research"
+ },
+ {
+  "n": 144,
+  "d": 3,
+  "q": "Conflict between production and safety is best handled by:",
+  "o": [
+   "Offering speed bonuses",
+   "Telling workers to choose",
+   "Ignoring it",
+   "Leaders making safety expectations explicit in scheduling and resourcing"
+  ],
+  "a": "D",
+  "ref": "Safety leadership practice"
+ },
+ {
+  "n": 145,
+  "d": 3,
+  "q": "Active listening includes:",
+  "o": [
+   "Paraphrasing and asking clarifying questions",
+   "Interrupting with solutions",
+   "Checking your phone",
+   "Planning your reply while they talk"
+  ],
+  "a": "A",
+  "ref": "Communication practice"
+ },
+ {
+  "n": 146,
+  "d": 3,
+  "q": "The main purpose of a safety vision statement is to:",
+  "o": [
+   "Replace policies",
+   "Give a clear, shared direction people can act on",
+   "Appear on posters only",
+   "Satisfy auditors only"
+  ],
+  "a": "B",
+  "ref": "Strategic planning practice"
+ },
+ {
+  "n": 147,
+  "d": 3,
+  "q": "Engagement programs work best when:",
+  "o": [
+   "Only volunteers from management take part",
+   "Participation is forced",
+   "Workers have real influence on decisions and see results",
+   "Results are never shared"
+  ],
+  "a": "C",
+  "ref": "OSHA Recommended Practices"
+ },
+ {
+  "n": 148,
+  "d": 3,
+  "q": "A cross-functional safety team is useful because it:",
+  "o": [
+   "Avoids accountability",
+   "Removes managers",
+   "Replaces training",
+   "Brings different expertise and perspectives to problems"
+  ],
+  "a": "D",
+  "ref": "Team problem-solving practice"
+ },
+ {
+  "n": 149,
+  "d": 3,
+  "q": "Leaders influence culture most through:",
+  "o": [
+   "What they pay attention to, measure, and reward",
+   "Slogans",
+   "Annual memos only",
+   "Posters"
+  ],
+  "a": "A",
+  "ref": "Schein, Organizational Culture and Leadership"
+ },
+ {
+  "n": 150,
+  "d": 3,
+  "q": "Schein's three levels of culture are:",
+  "o": [
+   "Past, present, future",
+   "Artifacts, espoused values, and basic assumptions",
+   "Rules, tools, and people",
+   "Policy, training, PPE"
+  ],
+  "a": "B",
+  "ref": "Schein"
+ },
+ {
+  "n": 151,
+  "d": 3,
+  "q": "When rolling out a change across a company, a pilot site helps by:",
+  "o": [
+   "Delaying all action",
+   "Avoiding measurement",
+   "Testing and refining the change before wider rollout",
+   "Removing employee input"
+  ],
+  "a": "C",
+  "ref": "Change management practice"
+ },
+ {
+  "n": 152,
+  "d": 3,
+  "q": "Recognition that supports a strong safety culture focuses on:",
+  "o": [
+   "Hiding injuries",
+   "Speed alone",
+   "Only low injury counts",
+   "Proactive behaviors such as reporting hazards and stopping unsafe work"
+  ],
+  "a": "D",
+  "ref": "OSHA incentive program guidance"
+ },
+ {
+  "n": 153,
+  "d": 3,
+  "q": "A safety leader facing low reporting of near misses should first:",
+  "o": [
+   "Find and remove barriers such as fear of blame or complex forms",
+   "Celebrate zero reports",
+   "Make reporting mandatory with penalties",
+   "Stop tracking near misses"
+  ],
+  "a": "A",
+  "ref": "Reporting culture practice"
+ },
+ {
+  "n": 154,
+  "d": 3,
+  "q": "Mentoring differs from coaching in that mentoring:",
+  "o": [
+   "Is only for tasks",
+   "Focuses on long-term career and personal growth",
+   "Is always formal",
+   "Happens once"
+  ],
+  "a": "B",
+  "ref": "Leadership development practice"
+ },
+ {
+  "n": 155,
+  "d": 3,
+  "q": "An effective safety message to executives is framed in terms of:",
+  "o": [
+   "Technical jargon",
+   "Injury counts only",
+   "Risk, cost, and business impact",
+   "Regulation citations only"
+  ],
+  "a": "C",
+  "ref": "Communicating with leadership practice"
+ },
+ {
+  "n": 156,
+  "d": 3,
+  "q": "Team decision-making improves safety outcomes when:",
+  "o": [
+   "Quiet members are ignored",
+   "One senior person decides",
+   "Speed is the only goal",
+   "Diverse views are encouraged and dissent is welcomed"
+  ],
+  "a": "D",
+  "ref": "Decision-making research"
+ },
+ {
+  "n": 157,
+  "d": 3,
+  "q": "A culture assessment should combine surveys with:",
+  "o": [
+   "Interviews, focus groups, and observation",
+   "Injury rates only",
+   "Only management opinions",
+   "Nothing else"
+  ],
+  "a": "A",
+  "ref": "Safety culture assessment practice"
+ },
+ {
+  "n": 158,
+  "d": 4,
+  "q": "Under the OSH Act, OSHA civil penalties for a willful or repeat violation are:",
+  "o": [
+   "Not allowed",
+   "Adjusted annually for inflation, with a maximum many times higher than for a serious violation",
+   "Paid by workers",
+   "Fixed at $1,000"
+  ],
+  "a": "B",
+  "ref": "29 CFR 1903.15(d)"
+ },
+ {
+  "n": 159,
+  "d": 4,
+  "q": "A willful violation that causes a worker's death can lead to:",
+  "o": [
+   "No consequence",
+   "Only a warning letter",
+   "Criminal prosecution of the employer",
+   "Loss of a business license automatically"
+  ],
+  "a": "C",
+  "ref": "OSH Act Section 17(e)"
+ },
+ {
+  "n": 160,
+  "d": 4,
+  "q": "An employer contesting an OSHA citation must file a notice of contest within:",
+  "o": [
+   "30 calendar days",
+   "6 months",
+   "1 year",
+   "15 working days of receiving the citation"
+  ],
+  "a": "D",
+  "ref": "OSH Act Section 10(a)"
+ },
+ {
+  "n": 161,
+  "d": 4,
+  "q": "Contested OSHA citations are decided by the:",
+  "o": [
+   "Occupational Safety and Health Review Commission",
+   "NIOSH",
+   "Department of Labor's payroll office",
+   "U.S. Supreme Court first"
+  ],
+  "a": "A",
+  "ref": "OSH Act Section 12"
+ },
+ {
+  "n": 162,
+  "d": 4,
+  "q": "The employer defense of \"unpreventable employee misconduct\" requires showing:",
+  "o": [
+   "That the rule was posted only",
+   "Established rules, effective communication, enforcement, and that the violation was an isolated departure",
+   "That the worker was new",
+   "That the worker signed a waiver"
+  ],
+  "a": "B",
+  "ref": "OSHRC case law"
+ },
+ {
+  "n": 163,
+  "d": 4,
+  "q": "Workers' compensation is generally:",
+  "o": [
+   "A fault-based lawsuit system",
+   "Optional for all employers",
+   "A no-fault system that limits employer liability for workplace injuries",
+   "Paid by the employee"
+  ],
+  "a": "C",
+  "ref": "State workers' compensation laws"
+ },
+ {
+  "n": 164,
+  "d": 4,
+  "q": "The exclusive remedy doctrine means that injured workers generally:",
+  "o": [
+   "Must sue their coworkers",
+   "Must pay their own medical costs",
+   "Can sue for any amount",
+   "Cannot sue their employer in tort for covered work injuries"
+  ],
+  "a": "D",
+  "ref": "Workers' compensation law"
+ },
+ {
+  "n": 165,
+  "d": 4,
+  "q": "A third-party claim in a workplace injury case may be brought against:",
+  "o": [
+   "A party other than the employer, such as an equipment manufacturer",
+   "The state",
+   "The injured worker's own employer only",
+   "OSHA"
+  ],
+  "a": "A",
+  "ref": "Tort law"
+ },
+ {
+  "n": 166,
+  "d": 4,
+  "q": "An indemnification clause in a subcontract mainly:",
+  "o": [
+   "Sets the project schedule",
+   "Shifts financial responsibility for certain losses between parties",
+   "Defines PPE",
+   "Sets wage rates"
+  ],
+  "a": "B",
+  "ref": "Construction contract law"
+ },
+ {
+  "n": 167,
+  "d": 4,
+  "q": "Additional insured status on a subcontractor's policy:",
+  "o": [
+   "Removes all liability",
+   "Applies only to vehicles",
+   "Extends coverage under that policy to the named party",
+   "Replaces workers' compensation"
+  ],
+  "a": "C",
+  "ref": "Commercial general liability insurance"
+ },
+ {
+  "n": 168,
+  "d": 4,
+  "q": "Contractor prequalification often reviews EMR, injury rates, written programs, and:",
+  "o": [
+   "Office location only",
+   "Owners' hobbies",
+   "Social media following",
+   "OSHA citation history"
+  ],
+  "a": "D",
+  "ref": "Contractor management practice"
+ },
+ {
+  "n": 169,
+  "d": 4,
+  "q": "Under OSHA's multi-employer policy, a controlling employer must exercise:",
+  "o": [
+   "Reasonable care to prevent and detect violations on the site",
+   "Daily control of every worker's task",
+   "No oversight",
+   "Only contract review"
+  ],
+  "a": "A",
+  "ref": "OSHA CPL 02-00-124"
+ },
+ {
+  "n": 170,
+  "d": 4,
+  "q": "A general contractor's duty of reasonable care is usually less than an exposing employer's in terms of:",
+  "o": [
+   "Need to hire subcontractors",
+   "Frequency and detail of inspections",
+   "Contract signing",
+   "Legal responsibility for its own workers"
+  ],
+  "a": "B",
+  "ref": "OSHA CPL 02-00-124"
+ },
+ {
+  "n": 171,
+  "d": 4,
+  "q": "Negligence requires showing duty, breach, causation, and:",
+  "o": [
+   "An OSHA citation",
+   "Intent",
+   "Damages",
+   "A signed contract"
+  ],
+  "a": "C",
+  "ref": "Tort law"
+ },
+ {
+  "n": 172,
+  "d": 4,
+  "q": "Vicarious liability means an employer can be liable for:",
+  "o": [
+   "Only its own written policies",
+   "Nothing workers do",
+   "Acts of competitors",
+   "The acts of its employees within the scope of employment"
+  ],
+  "a": "D",
+  "ref": "Respondeat superior"
+ },
+ {
+  "n": 173,
+  "d": 4,
+  "q": "Product liability claims against a manufacturer may be based on:",
+  "o": [
+   "Design defects, manufacturing defects, or failure to warn",
+   "Only color",
+   "Only delivery time",
+   "Only price"
+  ],
+  "a": "A",
+  "ref": "Product liability law"
+ },
+ {
+  "n": 174,
+  "d": 4,
+  "q": "Insurance deductibles and self-insured retentions mean that:",
+  "o": [
+   "Losses are never paid",
+   "The employer pays losses up to a set amount before insurance responds",
+   "Insurance pays everything",
+   "Workers pay first"
+  ],
+  "a": "B",
+  "ref": "Risk financing practice"
+ },
+ {
+  "n": 175,
+  "d": 4,
+  "q": "Risk transfer through contracts and insurance is used to:",
+  "o": [
+   "Eliminate the hazard",
+   "Reduce injury likelihood",
+   "Shift the financial consequences of risk to another party",
+   "Replace controls"
+  ],
+  "a": "C",
+  "ref": "Risk management practice"
+ },
+ {
+  "n": 176,
+  "d": 4,
+  "q": "The four basic risk treatment options are:",
+  "o": [
+   "Hire, train, monitor, fire",
+   "Buy, sell, hold, ignore",
+   "Plan, do, check, act",
+   "Avoid, reduce, transfer, and accept"
+  ],
+  "a": "D",
+  "ref": "ISO 31000; risk management practice"
+ },
+ {
+  "n": 177,
+  "d": 4,
+  "q": "A company that stops performing a high-risk activity entirely is using:",
+  "o": [
+   "Risk avoidance",
+   "Risk sharing",
+   "Risk transfer",
+   "Risk retention"
+  ],
+  "a": "A",
+  "ref": "Risk management practice"
+ },
+ {
+  "n": 178,
+  "d": 4,
+  "q": "Due diligence by an owner selecting contractors should include:",
+  "o": [
+   "Choosing the lowest bid only",
+   "Reviewing safety performance, programs, and capabilities before award",
+   "Relying on references from friends",
+   "Skipping contract review"
+  ],
+  "a": "B",
+  "ref": "Contractor management practice"
+ },
+ {
+  "n": 179,
+  "d": 4,
+  "q": "A Davis-Bacon or prevailing wage requirement relates to:",
+  "o": [
+   "Hazard communication",
+   "OSHA recordkeeping",
+   "Wages on federally funded construction",
+   "Fall protection"
+  ],
+  "a": "C",
+  "ref": "Davis-Bacon Act"
+ },
+ {
+  "n": 180,
+  "d": 4,
+  "q": "The Americans with Disabilities Act affects return-to-work programs by requiring:",
+  "o": [
+   "Separate facilities",
+   "No accommodation",
+   "Mandatory termination after injury",
+   "Reasonable accommodation for qualified individuals with disabilities"
+  ],
+  "a": "D",
+  "ref": "ADA Title I"
+ },
+ {
+  "n": 181,
+  "d": 4,
+  "q": "A return-to-work program reduces workers' compensation costs mainly by:",
+  "o": [
+   "Bringing injured workers back on transitional duty sooner",
+   "Denying claims",
+   "Hiring replacement workers",
+   "Ignoring restrictions"
+  ],
+  "a": "A",
+  "ref": "Workers' compensation cost control practice"
+ },
+ {
+  "n": 182,
+  "d": 4,
+  "q": "The Family and Medical Leave Act generally provides eligible employees up to:",
+  "o": [
+   "2 weeks of leave",
+   "12 weeks of unpaid, job-protected leave per year",
+   "Unlimited leave",
+   "6 months of paid leave"
+  ],
+  "a": "B",
+  "ref": "FMLA"
+ },
+ {
+  "n": 183,
+  "d": 4,
+  "q": "A safety professional who learns of a serious hazard the employer refuses to fix should, under the BCSP Code of Ethics:",
+  "o": [
+   "Fix it secretly and bill extra",
+   "Keep quiet to protect the client",
+   "Inform the appropriate authority if the hazard is not corrected",
+   "Resign without telling anyone"
+  ],
+  "a": "C",
+  "ref": "BCSP Code of Ethics"
+ },
+ {
+  "n": 184,
+  "d": 4,
+  "q": "The BCSP Code of Ethics requires certificants to:",
+  "o": [
+   "Maximize client profit above all",
+   "Avoid all public statements",
+   "Work only for one employer",
+   "Hold paramount the safety and health of people, property, and the environment"
+  ],
+  "a": "D",
+  "ref": "BCSP Code of Ethics"
+ },
+ {
+  "n": 185,
+  "d": 4,
+  "q": "A conflict of interest for a safety consultant should be:",
+  "o": [
+   "Disclosed to all affected parties",
+   "Ignored",
+   "Resolved after the project",
+   "Hidden if it is small"
+  ],
+  "a": "A",
+  "ref": "BCSP Code of Ethics"
+ },
+ {
+  "n": 186,
+  "d": 4,
+  "q": "Life-cycle cost analysis of a safety control includes:",
+  "o": [
+   "Only training",
+   "Purchase, installation, operation, maintenance, and disposal costs",
+   "Only purchase price",
+   "Only installation"
+  ],
+  "a": "B",
+  "ref": "Engineering economics"
+ },
+ {
+  "n": 187,
+  "d": 4,
+  "q": "A benefit-cost ratio greater than 1.0 means:",
+  "o": [
+   "Costs exceed benefits",
+   "The project breaks even",
+   "Benefits exceed costs",
+   "The project is illegal"
+  ],
+  "a": "C",
+  "ref": "Engineering economics"
+ },
+ {
+  "n": 188,
+  "d": 4,
+  "q": "The time value of money means that:",
+  "o": [
+   "Future dollars are worth more",
+   "Interest is irrelevant",
+   "Money loses no value",
+   "A dollar today is worth more than a dollar in the future"
+  ],
+  "a": "D",
+  "ref": "Engineering economics"
+ },
+ {
+  "n": 189,
+  "d": 4,
+  "q": "A company invests $200,000 in a control expected to save $60,000 a year for 5 years. Ignoring discounting, its net benefit is:",
+  "o": [
+   "$100,000",
+   "$40,000",
+   "$300,000",
+   "$60,000"
+  ],
+  "a": "A",
+  "ref": "Engineering economics"
+ },
+ {
+  "n": 190,
+  "d": 4,
+  "q": "Owner-controlled insurance programs (OCIPs) mean:",
+  "o": [
+   "Each contractor buys separate policies",
+   "The owner buys insurance covering contractors on the project",
+   "No insurance is needed",
+   "Workers buy their own coverage"
+  ],
+  "a": "B",
+  "ref": "Construction risk financing"
+ },
+ {
+  "n": 191,
+  "d": 4,
+  "q": "A key safety benefit of an OCIP or CCIP is:",
+  "o": [
+   "Fewer inspections",
+   "No need for site safety staff",
+   "Central control of safety requirements and claims across contractors",
+   "Lower wages"
+  ],
+  "a": "C",
+  "ref": "Construction risk financing"
+ },
+ {
+  "n": 192,
+  "d": 4,
+  "q": "An executive asks why safety spending should increase. The strongest answer links spending to:",
+  "o": [
+   "Last year's budget only",
+   "Industry slogans",
+   "The safety manager's wishes",
+   "Specific risks reduced and expected cost and business benefits"
+  ],
+  "a": "D",
+  "ref": "Safety business case practice"
+ },
+ {
+  "n": 193,
+  "d": 4,
+  "q": "A written subcontractor safety requirement is enforceable mainly because it is:",
+  "o": [
+   "Included in the contract terms",
+   "Posted on the site board",
+   "Mentioned in a meeting",
+   "Common practice"
+  ],
+  "a": "A",
+  "ref": "Construction contract law"
+ },
+ {
+  "n": 194,
+  "d": 4,
+  "q": "Record retention for exposure records under OSHA's access standard is generally:",
+  "o": [
+   "1 year",
+   "30 years",
+   "10 years",
+   "5 years"
+  ],
+  "a": "B",
+  "ref": "1910.1020(d)(1)(ii)"
+ },
+ {
+  "n": 195,
+  "d": 4,
+  "q": "Employee medical records under OSHA's access standard must generally be kept for:",
+  "o": [
+   "3 years",
+   "5 years",
+   "The duration of employment plus 30 years",
+   "1 year after leaving"
+  ],
+  "a": "C",
+  "ref": "1910.1020(d)(1)(i)"
+ },
+ {
+  "n": 196,
+  "d": 4,
+  "q": "The National Labor Relations Act affects safety programs because:",
+  "o": [
+   "It sets PELs",
+   "It sets fall protection heights",
+   "It replaces OSHA",
+   "Safety rules and incentive programs can be mandatory subjects of bargaining in union settings"
+  ],
+  "a": "D",
+  "ref": "NLRA Section 8(d)"
+ },
+ {
+  "n": 197,
+  "d": 4,
+  "q": "An OSHA informal conference lets the employer:",
+  "o": [
+   "Discuss citations and possibly settle before contesting",
+   "Appeal to the Supreme Court",
+   "Change the standard",
+   "Avoid all penalties automatically"
+  ],
+  "a": "A",
+  "ref": "29 CFR 1903.20"
+ },
+ {
+  "n": 198,
+  "d": 4,
+  "q": "An employer who abates a hazard during an inspection:",
+  "o": [
+   "Loses the right to contest",
+   "Still may be cited, but prompt abatement can affect penalties",
+   "Is never cited",
+   "Must pay double"
+  ],
+  "a": "B",
+  "ref": "OSHA Field Operations Manual"
+ },
+ {
+  "n": 199,
+  "d": 4,
+  "q": "Under the OSH Act, states may run their own occupational safety programs if they are:",
+  "o": [
+   "Less strict than federal OSHA",
+   "Funded entirely by employers",
+   "At least as effective as federal OSHA and approved under a State Plan",
+   "Limited to public employers only by law in all cases"
+  ],
+  "a": "C",
+  "ref": "OSH Act Section 18"
+ },
+ {
+  "n": 200,
+  "d": 4,
+  "q": "A hold-harmless agreement that is too broad may be unenforceable because:",
+  "o": [
+   "OSHA bans all indemnity",
+   "Insurance requires it",
+   "Contracts never allow indemnity",
+   "Many states have anti-indemnity statutes limiting such clauses in construction"
+  ],
+  "a": "D",
+  "ref": "State anti-indemnity statutes"
+ }
 ]

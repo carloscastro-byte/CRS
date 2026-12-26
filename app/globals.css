@@ -264,3 +264,15 @@ html {
   -webkit-mask-composite: xor;
   mask-composite: exclude;
 }
+
+.exam-protected {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+@media print {
+  .exam-protected {
+    display: none !important;
+  }
+}
