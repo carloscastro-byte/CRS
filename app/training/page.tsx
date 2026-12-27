@@ -62,9 +62,12 @@ export default async function TrainingPage() {
             </Button>
             {isAdmin && (
               <Button asChild variant="outline" className="h-12 bg-transparent">
-                <Link href="/admin">Admin</Link>
-              </Button>
-            )}
+  <Link href="/admin">Admin</Link>
+  </Button>
+  )}
+  <Button asChild variant="outline" className="h-12 bg-transparent">
+  <Link href="/account">Change password</Link>
+  </Button>
           </div>
         </section>
 
