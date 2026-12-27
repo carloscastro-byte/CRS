@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Lock } from 'lucide-react'
 import { getSession } from '@/lib/auth'
+import { getUserRole } from '@/lib/admin'
 import { getTrainingData } from '@/app/actions/training'
 import { getCertStatus } from '@/lib/cert-status'
 import { Header } from '@/components/header'
@@ -22,6 +23,7 @@ export const metadata = {
 
 export default async function TrainingPage() {
   const session = await getSession()
+  const isAdmin = session?.user ? (await getUserRole(session.user.id)) === 'admin' : false
 
   return (
     <>
@@ -54,10 +56,15 @@ export default async function TrainingPage() {
               Practice exams for CHST, CSP, ASP, STSC, SMS, and SMP. Requires a @controlledriskservices.com sign-in.
             </p>
           </div>
-          <div>
+          <div className="flex flex-wrap gap-3">
             <Button asChild className="h-12">
               <Link href="/training/credentials">Open practice exams</Link>
             </Button>
+            {isAdmin && (
+              <Button asChild variant="outline" className="h-12 bg-transparent">
+                <Link href="/admin">Admin</Link>
+              </Button>
+            )}
           </div>
         </section>
 

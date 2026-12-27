@@ -1,5 +1,6 @@
 import { betterAuth } from 'better-auth'
 import { pool } from '@/lib/db'
+import { isOwnerEmail } from '@/lib/owners'
 
 export const auth = betterAuth({
   database: pool,
@@ -13,6 +14,20 @@ export const auth = betterAuth({
   emailAndPassword: {
     enabled: true,
     autoSignIn: true,
+  },
+  user: {
+    additionalFields: {
+      role: { type: 'string', required: false, defaultValue: 'user', input: false },
+    },
+  },
+  databaseHooks: {
+    user: {
+      create: {
+        before: async (newUser) => ({
+          data: { ...newUser, role: isOwnerEmail(newUser.email) ? 'admin' : 'user' },
+        }),
+      },
+    },
   },
   trustedOrigins: [
     ...(process.env.NODE_ENV === 'development'
