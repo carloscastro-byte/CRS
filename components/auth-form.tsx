@@ -9,6 +9,26 @@ import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
 
+function authErrorMessage(code: string | undefined, isSignUp: boolean) {
+  switch (code) {
+    case 'USER_ALREADY_EXISTS':
+    case 'USER_ALREADY_EXISTS_USE_ANOTHER_EMAIL':
+      return 'An account with that email already exists. Sign in instead.'
+    case 'INVALID_EMAIL_OR_PASSWORD':
+      return 'Email or password is incorrect.'
+    case 'INVALID_EMAIL':
+      return 'Enter a valid email address.'
+    case 'PASSWORD_TOO_SHORT':
+      return 'Password must be at least 8 characters.'
+    case 'PASSWORD_TOO_LONG':
+      return 'Password is too long.'
+    default:
+      return isSignUp
+        ? 'We could not create your account right now. Please try again later.'
+        : 'We could not sign you in right now. Please try again later.'
+  }
+}
+
 export function AuthForm({ mode, redirectTo = '/training' }: { mode: 'sign-in' | 'sign-up'; redirectTo?: string }) {
   const router = useRouter()
   const [error, setError] = useState<string | null>(null)
@@ -29,7 +49,7 @@ export function AuthForm({ mode, redirectTo = '/training' }: { mode: 'sign-in' |
 
     setLoading(false)
     if (error) {
-      setError(isSignUp ? 'We could not create that account. Try a different email.' : 'Email or password is incorrect.')
+      setError(authErrorMessage(error.code, isSignUp))
       return
     }
     router.push(redirectTo)
