@@ -11,6 +11,7 @@ import { onboardingProfiles, onboardingSignatures, user } from '@/lib/db/schema'
 import { getReviewerAccess } from '@/lib/onboarding/access'
 import { signableFor } from '@/lib/onboarding/config'
 import { computeProgress, hashDoc, isLocked, loadOnboarding } from '@/lib/onboarding/data'
+import { notifyPacketSubmitted } from '@/lib/onboarding/notify'
 
 export type OnboardingState = { ok: boolean; message: string } | null
 
@@ -154,10 +155,26 @@ export async function submitOnboarding(): Promise<OnboardingState> {
   const progress = computeProgress(data)
   if (!progress.complete) return { ok: false, message: 'Finish every required step before submitting.' }
 
-  await db
+  const updated = await db
     .update(onboardingProfiles)
     .set({ status: 'submitted', submittedAt: new Date(), updatedAt: new Date() })
-    .where(eq(onboardingProfiles.userId, userId))
+    .where(
+      and(
+        eq(onboardingProfiles.userId, userId),
+        sql`${onboardingProfiles.status} not in ('submitted', 'approved')`,
+      ),
+    )
+    .returning({ userId: onboardingProfiles.userId })
+  if (updated.length === 0) return { ok: false, message: 'Already submitted.' }
+
+  const [account] = await db.select({ email: user.email }).from(user).where(eq(user.id, userId))
+  await notifyPacketSubmitted({
+    legalName: data.profile.legalName,
+    email: account?.email ?? 'unknown',
+    position: data.profile.position,
+    startDate: data.profile.startDate,
+    reviewUrl: 'https://www.controlledriskservices.com/admin/onboarding',
+  })
 
   revalidatePath('/onboarding')
   revalidatePath('/admin/onboarding')
