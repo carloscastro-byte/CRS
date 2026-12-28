@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { Lock } from 'lucide-react'
 import { getSession } from '@/lib/auth'
+import { getUserRole } from '@/lib/admin'
 import { getTrainingData } from '@/app/actions/training'
 import { getCertStatus } from '@/lib/cert-status'
 import { Header } from '@/components/header'
@@ -22,6 +23,7 @@ export const metadata = {
 
 export default async function TrainingPage() {
   const session = await getSession()
+  const isAdmin = session?.user ? (await getUserRole(session.user.id)) === 'admin' : false
 
   return (
     <>
@@ -39,6 +41,33 @@ export default async function TrainingPage() {
           </div>
           <div className="w-full max-w-md">
             <QrScanner />
+          </div>
+        </section>
+
+        <div className="h-px w-full bg-border" aria-hidden="true" />
+
+        <section aria-labelledby="credentials-heading" className="flex flex-col gap-4 border border-gold/60 bg-card p-6">
+          <div className="flex flex-col gap-1">
+            <span className="font-mono text-xs tracking-[0.3em] text-gold">EMPLOYEES</span>
+            <h2 id="credentials-heading" className="font-serif text-2xl font-bold text-foreground text-balance">
+              Training / Credential Certification
+            </h2>
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              Practice exams for CHST, CSP, ASP, STSC, SMS, and SMP. Requires a @controlledriskservices.com sign-in.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Button asChild className="h-12">
+              <Link href="/training/credentials">Open practice exams</Link>
+            </Button>
+            {isAdmin && (
+              <Button asChild variant="outline" className="h-12 bg-transparent">
+  <Link href="/admin">Admin</Link>
+  </Button>
+  )}
+  <Button asChild variant="outline" className="h-12 bg-transparent">
+  <Link href="/account">Change password</Link>
+  </Button>
           </div>
         </section>
 

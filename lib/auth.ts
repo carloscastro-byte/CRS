@@ -1,5 +1,6 @@
 import { betterAuth } from 'better-auth'
 import { pool } from '@/lib/db'
+import { isOwnerEmail } from '@/lib/owners'
 
 export const auth = betterAuth({
   database: pool,
@@ -14,6 +15,20 @@ export const auth = betterAuth({
     enabled: true,
     autoSignIn: true,
   },
+  user: {
+    additionalFields: {
+      role: { type: 'string', required: false, defaultValue: 'user', input: false },
+    },
+  },
+  databaseHooks: {
+    user: {
+      create: {
+        before: async (newUser) => ({
+          data: { ...newUser, role: isOwnerEmail(newUser.email) ? 'admin' : 'user' },
+        }),
+      },
+    },
+  },
   trustedOrigins: [
     ...(process.env.NODE_ENV === 'development'
       ? [
@@ -27,6 +42,8 @@ export const auth = betterAuth({
     ...(process.env.NODE_ENV === 'production'
       ? [
           ...(process.env.VERCEL_URL ? [`https://${process.env.VERCEL_URL}`] : []),
+          // Stable per-branch preview address (project-git-branch-team.vercel.app).
+          ...(process.env.VERCEL_BRANCH_URL ? [`https://${process.env.VERCEL_BRANCH_URL}`] : []),
           ...(process.env.VERCEL_PROJECT_PRODUCTION_URL
             ? [`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`]
             : []),
