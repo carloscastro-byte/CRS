@@ -1,10 +1,10 @@
 import { randomBytes } from 'node:crypto'
 import { del, put } from '@vercel/blob'
-import { and, eq } from 'drizzle-orm'
+import { and, count, eq } from 'drizzle-orm'
 import { type NextRequest, NextResponse } from 'next/server'
 import { auth } from '@/lib/auth'
 import { db } from '@/lib/db'
-import { onboardingDocuments } from '@/lib/db/schema'
+import { onboardingDocuments, onboardingProfiles } from '@/lib/db/schema'
 import { ALLOWED_UPLOAD_TYPES, MAX_UPLOAD_BYTES, slotFor } from '@/lib/onboarding/config'
 import { encryptFile } from '@/lib/onboarding/crypto'
 import { computeProgress, isLocked, loadOnboarding } from '@/lib/onboarding/data'
@@ -103,20 +103,54 @@ export async function POST(request: NextRequest) {
       allowOverwrite: false,
     })
 
-    const [row] = await db
-      .insert(onboardingDocuments)
-      .values({
-        userId,
-        kind: slot.kind,
-        pathname: blob.pathname,
-        filename: displayName,
-        contentType: file.type,
-        size: file.size,
-        iv: sealed.iv,
+    let result: { id: number } | { error: string; status: number }
+    try {
+      result = await db.transaction(async (tx) => {
+        // Locking the profile row serializes concurrent uploads and packet submission for this user.
+        const [profile] = await tx
+          .select({ status: onboardingProfiles.status })
+          .from(onboardingProfiles)
+          .where(eq(onboardingProfiles.userId, userId))
+          .for('update')
+        if (!profile) return { error: 'Save your profile first.', status: 400 }
+        if (isLocked(profile.status)) {
+          return { error: 'Your packet is locked while under review.', status: 409 }
+        }
+        const [{ value: existing }] = await tx
+          .select({ value: count() })
+          .from(onboardingDocuments)
+          .where(and(eq(onboardingDocuments.userId, userId), eq(onboardingDocuments.kind, slot.kind)))
+        if (existing >= MAX_FILES_PER_SLOT) {
+          return {
+            error: `You can upload up to ${MAX_FILES_PER_SLOT} files for this item. Remove one first.`,
+            status: 400,
+          }
+        }
+        const [row] = await tx
+          .insert(onboardingDocuments)
+          .values({
+            userId,
+            kind: slot.kind,
+            pathname: blob.pathname,
+            filename: displayName,
+            contentType: file.type,
+            size: file.size,
+            iv: sealed.iv,
+          })
+          .returning({ id: onboardingDocuments.id })
+        return { id: row.id }
       })
-      .returning({ id: onboardingDocuments.id })
+    } catch (error) {
+      await del(blob.pathname).catch(() => {})
+      throw error
+    }
 
-    return NextResponse.json({ id: row.id, folder: slot.folder })
+    if ('error' in result) {
+      await del(blob.pathname).catch(() => {})
+      return NextResponse.json({ error: result.error }, { status: result.status })
+    }
+
+    return NextResponse.json({ id: result.id, folder: slot.folder })
   } catch (error) {
     console.error('Onboarding upload error:', error)
     return NextResponse.json({ error: 'Upload failed. Try again.' }, { status: 500 })
