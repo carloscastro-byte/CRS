@@ -9,10 +9,11 @@ This repository is public. Never commit CRS documents, the library pack, or any 
 
 | Name | Needed | Purpose |
 | --- | --- | --- |
-| `ONBOARDING_ENCRYPTION_KEY` | Yes | 32 random bytes, base64. `/onboarding/admin` can create one. Losing or changing it makes stored files unreadable. |
-| `OWNER_SETUP_CODE` | Yes, once | At least 12 characters. The owner enters it at `/onboarding/admin` to get the admin role. |
+| `BETTER_AUTH_SECRET` | Yes, already set | File encryption keys are derived from it. Changing it makes stored files unreadable. |
+| `ONBOARDING_ENCRYPTION_KEY` | Optional | A separate key, 32 random bytes in base64. New files use it; older files still open. Never remove it once used. |
+| `OWNER_SETUP_CODE` | Optional | At least 12 characters. Backup way for the owner to get admin access if email is not working. |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | For Drive | OAuth web client in the CRS Google Workspace, internal app, Drive API on, scope `drive.file`. |
-| `RESEND_API_KEY`, `RESEND_EMAIL_DOMAIN` | For email | Alerts when onboarding is complete or an item is sent back. |
+| `RESEND_API_KEY`, `RESEND_EMAIL_DOMAIN` | For email | Owner sign-in code, and alerts when onboarding is complete or an item is sent back. |
 
 Google redirect address: `https://<site>/api/onboarding/drive/callback`
 

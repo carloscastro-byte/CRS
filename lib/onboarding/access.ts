@@ -1,7 +1,7 @@
 import { getSession } from '@/lib/auth'
 import { getUserRole } from '@/lib/admin'
 import { encryptionReady } from './crypto'
-import { getHire, type Hire } from './store'
+import { getHire, q, type Hire } from './store'
 
 // Staff see IDs and bank details, so a week-old session is not enough.
 const STAFF_SESSION_MS = 12 * 60 * 60 * 1000
@@ -18,6 +18,13 @@ export async function getStaffAccess(): Promise<StaffAccess> {
   if (!s?.user) return { status: 'signed-out' }
   const role = await getUserRole(s.user.id)
   if (role !== 'admin' && role !== 'hr') return { status: 'denied', email: s.user.email }
+  // Accounts were once made admin from an unverified email address, so the role alone is not proof.
+  // Admins confirm a code sent to their inbox; HR staff accept an invitation.
+  const proof = await q('SELECT 1 FROM onboarding_audit WHERE subject = $1 AND action = $2 LIMIT 1', [
+    s.user.id,
+    role === 'admin' ? 'owner.claim' : 'invite.accept.hr',
+  ])
+  if (!proof.length) return { status: 'denied', email: s.user.email }
   if (Date.now() - new Date(s.session.createdAt).getTime() > STAFF_SESSION_MS) return { status: 'stale', email: s.user.email }
   return { status: 'ok', userId: s.user.id, email: s.user.email, role }
 }

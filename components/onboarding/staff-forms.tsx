@@ -49,17 +49,26 @@ function Field({ name, label, ...rest }: { name: string; label: string } & React
   )
 }
 
-export function ClaimOwner() {
+export function ClaimOwner({ email }: { email: string }) {
   const { busy, run, message } = useAction()
+  const [sent, setSent] = useState(false)
   return (
-    <form className="flex max-w-sm flex-col gap-4 border border-border bg-card p-6" action={(d) => void run(() => post('staff', { action: 'claimOwner', code: d.get('code') }))}>
-      <p className="text-sm text-muted-foreground">Enter the owner setup code saved in your Vercel project settings.</p>
-      <Field name="code" label="Owner setup code" type="password" required autoComplete="off" />
-      {message}
-      <Button type="submit" className="h-11" disabled={busy}>
-        Turn on admin access
+    <div className="flex max-w-md flex-col items-start gap-4 border border-border bg-card p-6">
+      <h2 className="font-serif text-2xl font-bold text-foreground">Confirm it is you</h2>
+      <p className="text-sm leading-relaxed text-muted-foreground">
+        Before employee files open, we email a one-time code to <span className="break-all text-foreground">{email}</span>.
+      </p>
+      <Button type="button" variant={sent ? 'outline' : 'default'} className="h-11" disabled={busy} onClick={() => void run(() => post('staff', { action: 'ownerCode' })).then((r) => r.ok && setSent(true))}>
+        {sent ? 'Send a new code' : 'Email me a code'}
       </Button>
-    </form>
+      <form className="flex w-full flex-col gap-4" action={(d) => void run(() => post('staff', { action: 'claimOwner', code: String(d.get('code') ?? '') }))}>
+        <Field name="code" label="Code" required autoComplete="one-time-code" />
+        {message}
+        <Button type="submit" className="h-11 self-start" disabled={busy}>
+          Turn on admin access
+        </Button>
+      </form>
+    </div>
   )
 }
 
@@ -247,28 +256,6 @@ export function PurgeForm({ userId, name, transferred }: { userId: string; name:
         </form>
       )}
       {message}
-    </div>
-  )
-}
-
-/** Makes the encryption key on this device, so it never passes through chat, email, or the server. */
-export function KeyMaker() {
-  const [key, setKey] = useState('')
-  const [copied, setCopied] = useState(false)
-  return (
-    <div className="mt-4 flex flex-col items-start gap-3">
-      <Button type="button" className="h-11" onClick={() => { setKey(btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(32))))); setCopied(false) }}>
-        Create encryption key
-      </Button>
-      {key && (
-        <>
-          <code className="break-all bg-[#081020] p-3 text-xs text-foreground">{key}</code>
-          <Button type="button" variant="outline" className="h-11" onClick={() => navigator.clipboard.writeText(key).then(() => setCopied(true), () => {})}>
-            {copied ? 'Copied' : 'Copy key'}
-          </Button>
-          <p>Save it in your password manager too. If this key is lost or changed, files already in the portal cannot be opened.</p>
-        </>
-      )}
     </div>
   )
 }

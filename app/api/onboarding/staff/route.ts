@@ -1,4 +1,4 @@
-import { randomUUID } from 'node:crypto'
+import { randomInt, randomUUID } from 'node:crypto'
 import { z } from 'zod'
 import { getSession } from '@/lib/auth'
 import { isOwnerEmail } from '@/lib/owners'
@@ -6,13 +6,14 @@ import { clientIp, fail, getStaffAccess, sameOrigin } from '@/lib/onboarding/acc
 import { getItem } from '@/lib/onboarding/catalog'
 import { newToken, safeEqual, sha256 } from '@/lib/onboarding/crypto'
 import { transferHire } from '@/lib/onboarding/drive'
-import { notifyReturned } from '@/lib/onboarding/notify'
-import { audit, getHire, q, setSetting } from '@/lib/onboarding/store'
+import { notifyReturned, sendOwnerCode } from '@/lib/onboarding/notify'
+import { audit, getHire, getSetting, q, setSetting } from '@/lib/onboarding/store'
 
 export const maxDuration = 120
 
 const text = (max: number) => z.string().trim().max(max)
 const schema = z.discriminatedUnion('action', [
+  z.object({ action: z.literal('ownerCode') }),
   z.object({ action: z.literal('claimOwner'), code: text(200) }),
   z.object({
     action: z.literal('invite'),
@@ -39,20 +40,36 @@ export async function POST(req: Request) {
   const b = parsed.data
   const ip = clientIp(req.headers)
 
-  if (b.action === 'claimOwner') {
+  if (b.action === 'ownerCode' || b.action === 'claimOwner') {
     const s = await getSession()
-    const code = process.env.OWNER_SETUP_CODE ?? ''
     if (!s?.user || !isOwnerEmail(s.user.email)) return fail('Not allowed.', 403)
-    const [{ n }] = await q<{ n: number }>(
-      `SELECT count(*)::int AS n FROM onboarding_audit WHERE action = 'owner.claim.failed' AND created_at > now() - interval '1 hour'`,
-    )
-    if (n >= 5) return fail('Too many attempts. Try again in an hour.', 429)
-    if (code.length < 12 || !safeEqual(code, b.code)) {
-      await audit(s.user.email, 'owner.claim.failed', s.user.id, null, ip)
-      return fail('That code is not correct.', 403)
+    const { id, email } = s.user
+    const setting = `owner_code:${id}`
+    const recent = async (action: string) =>
+      (await q<{ n: number }>(`SELECT count(*)::int AS n FROM onboarding_audit WHERE action = $1 AND created_at > now() - interval '1 hour'`, [action]))[0].n
+
+    if (b.action === 'ownerCode') {
+      if ((await recent('owner.code.sent')) >= 5) return fail('Too many codes sent. Try again in an hour.', 429)
+      const code = String(randomInt(10_000_000, 100_000_000))
+      await setSetting(setting, JSON.stringify({ hash: sha256(code), expires: Date.now() + 10 * 60_000 }))
+      await audit(email, 'owner.code.sent', id, null, ip)
+      if (!(await sendOwnerCode(email, code))) return fail('The website could not send the email. Email is not set up yet, or it was refused.', 502)
+      return Response.json({ ok: true, message: `Code sent to ${email}. Check your inbox and spam folder.` })
     }
-    await q(`UPDATE "user" SET role = 'admin' WHERE id = $1`, [s.user.id])
-    await audit(s.user.email, 'owner.claim', s.user.id, null, ip)
+
+    if ((await recent('owner.claim.failed')) >= 5) return fail('Too many attempts. Try again in an hour.', 429)
+    const saved = JSON.parse((await getSetting(setting)) ?? 'null') as { hash: string; expires: number } | null
+    const mailed = !!saved && saved.expires > Date.now() && safeEqual(saved.hash, sha256(b.code))
+    const setup = process.env.OWNER_SETUP_CODE ?? ''
+    if (!mailed && !(setup.length >= 12 && safeEqual(setup, b.code))) {
+      await audit(email, 'owner.claim.failed', id, null, ip)
+      return fail('That code is not correct or has expired.', 403)
+    }
+    await setSetting(setting, null)
+    await q(`UPDATE "user" SET role = 'admin' WHERE id = $1`, [id])
+    // Anyone else signed in to this account loses access now.
+    await q(`DELETE FROM "session" WHERE "userId" = $1 AND id <> $2`, [id, s.session.id])
+    await audit(email, 'owner.claim', id, null, ip)
     return Response.json({ ok: true })
   }
 
