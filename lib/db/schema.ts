@@ -103,3 +103,55 @@ export const checkIns = pgTable('check_ins', {
   status: text('status').notNull(),
   createdAt: timestamp('createdAt').notNull().defaultNow(),
 })
+
+// --- Employee onboarding
+
+export const onboardingProfiles = pgTable('onboarding_profiles', {
+  userId: text('userId')
+    .primaryKey()
+    .references(() => user.id, { onDelete: 'cascade' }),
+  legalName: text('legalName').notNull(),
+  phone: text('phone'),
+  position: text('position'),
+  startDate: date('startDate'),
+  perDiem: boolean('perDiem').notNull().default(false),
+  status: text('status').notNull().default('in_progress'),
+  submittedAt: timestamp('submittedAt'),
+  reviewedBy: text('reviewedBy'),
+  reviewedAt: timestamp('reviewedAt'),
+  reviewNote: text('reviewNote'),
+  createdAt: timestamp('createdAt').notNull().defaultNow(),
+  updatedAt: timestamp('updatedAt').notNull().defaultNow(),
+})
+
+export const onboardingDocuments = pgTable('onboarding_documents', {
+  id: serial('id').primaryKey(),
+  userId: text('userId')
+    .notNull()
+    .references(() => user.id, { onDelete: 'cascade' }),
+  kind: text('kind').notNull(),
+  pathname: text('pathname').notNull(),
+  filename: text('filename').notNull(),
+  contentType: text('contentType').notNull(),
+  size: integer('size').notNull(),
+  iv: text('iv'),
+  createdAt: timestamp('createdAt').notNull().defaultNow(),
+})
+
+export const onboardingSignatures = pgTable('onboarding_signatures', {
+  id: serial('id').primaryKey(),
+  userId: text('userId')
+    .notNull()
+    .references(() => user.id, { onDelete: 'cascade' }),
+  docKey: text('docKey').notNull(),
+  docVersion: text('docVersion').notNull(),
+  docTitle: text('docTitle').notNull(),
+  contentHash: text('contentHash').notNull(),
+  typedName: text('typedName').notNull(),
+  signatureImage: text('signatureImage').notNull(),
+  quizCorrect: integer('quizCorrect'),
+  quizTotal: integer('quizTotal'),
+  ipAddress: text('ipAddress'),
+  userAgent: text('userAgent'),
+  signedAt: timestamp('signedAt').notNull().defaultNow(),
+})
