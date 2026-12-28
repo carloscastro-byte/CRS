@@ -1,4 +1,5 @@
-// Accounts created with these emails are given the admin role at sign-up.
+// These accounts may claim the admin role with OWNER_SETUP_CODE at /onboarding/admin.
+// Sign-up does not verify email addresses, so the address alone must never grant admin.
 export const OWNER_EMAILS = ['carlos.castro@controlledriskservices.com']
 
 export function isOwnerEmail(email: string | null | undefined) {

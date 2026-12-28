@@ -10,6 +10,7 @@ const footerLinks = {
     { name: "Team", href: "/team" },
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },
+    { name: "Employee Portal", href: "/onboarding" },
   ],
   services: [
     { name: "Safety Consultant SME", href: "/services" },

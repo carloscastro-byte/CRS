@@ -1,0 +1,326 @@
+// What a new hire completes. The documents themselves are NOT in this repo:
+// they are loaded by an admin and stored encrypted in the database.
+
+export type SignField = { label?: string; hidden?: boolean; preset?: boolean; required?: boolean; sensitive?: boolean; type?: 'date' | 'text' }
+
+export type LibraryDoc = { key: string; title: string }
+
+type Base = { key: string; title: string; section: SectionKey; summary: string; optional?: boolean }
+
+export type SignItem = Base & {
+  type: 'sign'
+  /** Library document signed by the hire. */
+  doc: string
+  /** Training deck that has to be viewed in full before signing. */
+  deck?: string
+  links?: { label: string; href: string }[]
+  /** Set by HR for each hire instead of coming from the shared library. */
+  personal?: boolean
+  statement: string
+  /** PDF form fields the portal fills in itself. */
+  auto?: { name?: string[]; signature?: string[]; date?: string[]; project?: string[]; position?: string[] }
+  /** Exactly one box in each group has to be checked. */
+  chooseOne?: { label: string; fields: string[]; optional?: boolean }[]
+  fields?: Record<string, SignField>
+}
+
+export type UploadItem = Base & {
+  type: 'upload'
+  maxFiles: number
+  steps: string[]
+  links?: { label: string; href: string }[]
+}
+
+export type Item = SignItem | UploadItem
+
+export const SECTIONS = {
+  policies: 'Policies and agreements',
+  forms: 'Employment forms',
+  uploads: 'Tax forms and ID',
+  training: 'Required training',
+} as const
+export type SectionKey = keyof typeof SECTIONS
+
+const ACK = { name: ['full_name'], signature: ['signature'], date: ['date'], project: ['project'] }
+
+export const ITEMS: Item[] = [
+  {
+    key: 'code-of-conduct',
+    type: 'sign',
+    section: 'policies',
+    doc: 'code-of-conduct',
+    title: 'Code of Ethics and Conduct',
+    summary: 'CRS-ETH-001. Read every section, then sign the acknowledgment.',
+    statement: 'I have read and understand the CRS Code of Conduct and agree to follow it.',
+    auto: { name: ['coc_name'], signature: ['coc_signature'], date: ['coc_date'] },
+  },
+  {
+    key: 'drug-free-policy',
+    type: 'sign',
+    section: 'policies',
+    doc: 'drug-free-policy',
+    title: 'Drug-Free Workplace Policy',
+    summary: 'CRS-HR-001. Read and sign.',
+    statement: 'I have received and read the CRS Drug-Free Workplace Policy and agree to follow it.',
+    auto: { name: ['dfwp_name'], signature: ['dfwp_signature'], date: ['dfwp_date'] },
+  },
+  {
+    key: 'safety-manual',
+    type: 'sign',
+    section: 'policies',
+    doc: 'safety-manual',
+    title: 'CRS Safety Manual',
+    summary: 'CRS-HSE-001. Read the manual, then sign the agreement to follow it.',
+    statement:
+      'I acknowledge that I have received and read the CRS Safety Manual, document CRS-HSE-001. I agree to follow it and to ask my CRS lead when I am unsure what a requirement means. I have the authority and the duty to stop work that presents imminent danger.',
+  },
+  {
+    key: 'offer-letter',
+    type: 'sign',
+    section: 'policies',
+    doc: 'offer-letter',
+    personal: true,
+    title: 'Offer letter',
+    summary: 'Prepared for you by CRS.',
+    statement: 'I have read this offer letter and accept its terms.',
+  },
+  {
+    key: 'employment-agreement',
+    type: 'sign',
+    section: 'policies',
+    doc: 'employment-agreement',
+    personal: true,
+    title: 'Employment agreement',
+    summary: 'Prepared for you by CRS.',
+    statement: 'I have read this employment agreement and agree to its terms.',
+  },
+  {
+    key: 'background-check',
+    type: 'sign',
+    section: 'forms',
+    doc: 'background-check',
+    title: 'Background check authorization',
+    summary: 'Read the disclosure, fill in your information, and sign.',
+    statement: 'I have read the disclosure and authorize the background check described in this form.',
+    links: [
+      {
+        label: 'Read first: A Summary of Your Rights Under the Fair Credit Reporting Act (CFPB)',
+        href: 'https://www.consumerfinance.gov/rules-policy/regulations/1022/2024-01-01/k/',
+      },
+    ],
+    auto: { name: ['printed_name'], signature: ['applicant_signature'], date: ['signature_date'] },
+    chooseOne: [{ label: 'Request a copy of any consumer report obtained about me (where required by state law)', fields: ['copy_yes', 'copy_no'] }],
+    fields: {
+      full_legal_name: { required: true },
+      dob: { label: 'Date of birth', type: 'date', required: true, sensitive: true },
+      ssn: { label: 'Social Security number', required: true, sensitive: true },
+      dl_number: { sensitive: true },
+      address: { required: true },
+      city_state_zip: { required: true },
+      phone: { required: true },
+      email: { required: true },
+      prior_addresses_2: { label: 'Prior addresses (continued)' },
+    },
+  },
+  {
+    key: 'drug-test-consent',
+    type: 'sign',
+    section: 'forms',
+    doc: 'drug-test-consent',
+    title: 'Drug and alcohol testing consent',
+    summary: 'CRS-HR-002. Pre-placement testing consent.',
+    statement: 'I have read the drug and alcohol testing consent and agree to its terms.',
+    auto: {
+      name: ['donor_name'],
+      signature: ['donor_signature'],
+      date: ['donor_sign_date'],
+      project: ['donor_project'],
+      position: ['donor_position'],
+    },
+    fields: {
+      donor_dob: { label: 'Date of birth', type: 'date', required: true, sensitive: true },
+      donor_phone: { required: true },
+      reason_preplacement: { preset: true },
+      reason_suspicion: { hidden: true },
+      reason_postincident: { hidden: true },
+      reason_random: { hidden: true },
+      reason_rtd: { hidden: true },
+      reason_client: { hidden: true },
+      reason_incident: { hidden: true },
+      crs_rep: { hidden: true },
+      crs_date: { hidden: true },
+      collection_site: { hidden: true },
+      ccf_number: { hidden: true },
+      test_type: { hidden: true },
+    },
+  },
+  {
+    key: 'direct-deposit',
+    type: 'sign',
+    section: 'forms',
+    doc: 'direct-deposit',
+    title: 'Direct deposit authorization',
+    summary: 'Where your pay goes. Then upload a voided check or bank letter.',
+    statement: 'I authorize CRS and its payroll provider to deposit my pay as described in this form.',
+    auto: { name: ['dd_name'], signature: ['dd_signature'], date: ['dd_date'] },
+    chooseOne: [
+      { label: 'Primary account type', fields: ['dd1_checking', 'dd1_savings'] },
+      { label: 'Second account type (only if you add one)', fields: ['dd2_checking', 'dd2_savings'], optional: true },
+    ],
+    fields: {
+      dd_empid: { label: 'Employee ID (if you have one)' },
+      dd_email: { required: true },
+      dd_phone: { required: true },
+      dd1_bank: { label: 'Primary account: bank name', required: true },
+      dd1_routing: { label: 'Primary account: routing number (9 digits)', required: true, sensitive: true },
+      dd1_account: { label: 'Primary account: account number', required: true, sensitive: true },
+      dd1_all: { label: 'Deposit my entire net pay to the primary account' },
+      dd1_amount: { label: 'Or an amount or percent' },
+      dd2_bank: { label: 'Second account: bank name' },
+      dd2_routing: { label: 'Second account: routing number', sensitive: true },
+      dd2_account: { label: 'Second account: account number', sensitive: true },
+    },
+  },
+  {
+    key: 'w4',
+    type: 'upload',
+    section: 'uploads',
+    title: 'Form W-4',
+    summary: 'Your federal tax withholding form.',
+    maxFiles: 2,
+    steps: [
+      'Open the current Form W-4 from the IRS.',
+      'Complete Step 1 and sign and date Step 5. Steps 2 to 4 apply only if they fit your situation.',
+      'Leave the "Employers Only" section blank.',
+      'Upload the signed form as a PDF or a clear photo. CRS cannot give tax advice.',
+    ],
+    links: [
+      { label: 'Form W-4 (IRS)', href: 'https://www.irs.gov/pub/irs-pdf/fw4.pdf' },
+      { label: 'IRS withholding estimator', href: 'https://www.irs.gov/w4app' },
+    ],
+  },
+  {
+    key: 'identity-documents',
+    type: 'upload',
+    section: 'uploads',
+    title: 'Identity and work authorization (Form I-9)',
+    summary: 'You choose which acceptable documents to provide.',
+    maxFiles: 6,
+    steps: [
+      'Provide either one document from List A, or one from List B plus one from List C. The choice is yours.',
+      'List A examples: U.S. passport, Permanent Resident Card, Employment Authorization Document.',
+      'List B example: state driver\'s license or ID card. List C examples: unrestricted Social Security card, certified U.S. birth certificate.',
+      'Photograph the front and back of each document you choose.',
+      'Bring the originals on your first day. CRS must examine them; photos alone do not complete Form I-9.',
+    ],
+    links: [{ label: 'Full list of acceptable documents (USCIS)', href: 'https://www.uscis.gov/i-9-central/form-i-9-acceptable-documents' }],
+  },
+  {
+    key: 'bank-proof',
+    type: 'upload',
+    section: 'uploads',
+    title: 'Voided check or bank letter',
+    summary: 'Shows the account on your direct deposit form.',
+    maxFiles: 2,
+    steps: ['Upload a voided check or a direct deposit letter from your bank showing the routing and account numbers.'],
+  },
+  {
+    key: 'w2',
+    type: 'upload',
+    section: 'uploads',
+    optional: true,
+    title: 'Prior Form W-2',
+    summary: 'Only if CRS asks you for it.',
+    maxFiles: 4,
+    steps: ['Upload a W-2 from a previous employer only if CRS asked for it. It is not needed to start work.'],
+  },
+  {
+    key: 'profile-photo',
+    type: 'upload',
+    section: 'uploads',
+    optional: true,
+    title: 'Profile photo',
+    summary: 'Head and shoulders, plain background.',
+    maxFiles: 1,
+    steps: ['CRS uses this photo publicly only if you give consent in the Consultant Acknowledgment.'],
+  },
+  {
+    key: 'training-misconduct',
+    type: 'sign',
+    section: 'training',
+    deck: 'deck-misconduct',
+    doc: 'ack-misconduct',
+    title: 'Sexual Misconduct Prevention and Professional Conduct',
+    summary: 'Go through every slide, then sign the Consultant Acknowledgment.',
+    statement: 'I have completed this training, and I have read and agree to the statements I checked.',
+    auto: {
+      name: ['full_name', 'photo_full_name'],
+      signature: ['signature', 'photo_signature'],
+      date: ['date', 'photo_date'],
+      project: ['project'],
+    },
+    chooseOne: [{ label: 'May CRS use your profile photo and name on its website and in marketing?', fields: ['photo_consent_yes', 'photo_consent_no'] }],
+    fields: {
+      photo_consent_yes: { label: 'I consent. CRS may use my photo and name.' },
+      photo_consent_no: { label: 'I do not consent. Please do not use my photo.' },
+    },
+  },
+  {
+    key: 'training-temperament',
+    type: 'sign',
+    section: 'training',
+    deck: 'deck-temperament',
+    doc: 'ack-temperament',
+    title: 'Temperament Control and De-escalation',
+    summary: 'Go through every slide, then sign.',
+    statement: 'I have completed this training, and I have read and agree to the statements I checked.',
+    auto: ACK,
+  },
+  {
+    key: 'training-mep',
+    type: 'sign',
+    section: 'training',
+    deck: 'deck-mep',
+    doc: 'ack-mep',
+    title: 'Data Center Electrical and MEP Safety',
+    summary: 'Electrical, mechanical, plumbing, and commissioning (L1 to L5) in data centers.',
+    statement: 'I have completed this training, and I have read and agree to the statements I checked.',
+    auto: ACK,
+  },
+  {
+    key: 'training-excavation',
+    type: 'sign',
+    section: 'training',
+    deck: 'deck-excavation',
+    doc: 'ack-excavation',
+    title: 'Excavation and Trenching',
+    summary: 'Go through every slide, then sign.',
+    statement: 'I have completed this training, and I have read and agree to the statements I checked.',
+    auto: ACK,
+  },
+  {
+    key: 'training-dump-truck',
+    type: 'sign',
+    section: 'training',
+    deck: 'deck-dump-truck',
+    doc: 'ack-dump-truck',
+    title: 'Dump Truck and Articulated Hauler Safety',
+    summary: 'Go through every slide, then sign.',
+    statement: 'I have completed this training, and I have read and agree to the statements I checked.',
+    auto: ACK,
+  },
+]
+
+export const getItem = (key: string) => ITEMS.find((i) => i.key === key)
+
+export const LIBRARY: LibraryDoc[] = ITEMS.flatMap((i) => {
+  if (i.type !== 'sign' || i.personal) return []
+  return i.deck
+    ? [
+        { key: i.deck, title: `${i.title} (slides)` },
+        { key: i.doc, title: `${i.title} (acknowledgment)` },
+      ]
+    : [{ key: i.doc, title: i.title }]
+})
+
+export const PERSONAL_KEYS = ITEMS.filter((i) => i.type === 'sign' && i.personal).map((i) => i.key)
