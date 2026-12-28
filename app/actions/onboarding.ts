@@ -11,7 +11,7 @@ import { onboardingProfiles, onboardingSignatures, user } from '@/lib/db/schema'
 import { getReviewerAccess } from '@/lib/onboarding/access'
 import { signableFor } from '@/lib/onboarding/config'
 import { computeProgress, hashDoc, isLocked, loadOnboarding } from '@/lib/onboarding/data'
-import { notifyPacketSubmitted } from '@/lib/onboarding/notify'
+import { notifyNewHireSubmitted, notifyPacketSubmitted } from '@/lib/onboarding/notify'
 
 export type OnboardingState = { ok: boolean; message: string } | null
 
@@ -168,13 +168,22 @@ export async function submitOnboarding(): Promise<OnboardingState> {
   if (updated.length === 0) return { ok: false, message: 'Already submitted.' }
 
   const [account] = await db.select({ email: user.email }).from(user).where(eq(user.id, userId))
-  await notifyPacketSubmitted({
-    legalName: data.profile.legalName,
-    email: account?.email ?? 'unknown',
-    position: data.profile.position,
-    startDate: data.profile.startDate,
-    reviewUrl: 'https://www.controlledriskservices.com/admin/onboarding',
-  })
+  await Promise.all([
+    notifyPacketSubmitted({
+      legalName: data.profile.legalName,
+      email: account?.email ?? 'unknown',
+      position: data.profile.position,
+      startDate: data.profile.startDate,
+      reviewUrl: 'https://www.controlledriskservices.com/admin/onboarding',
+    }),
+    account?.email
+      ? notifyNewHireSubmitted({
+          legalName: data.profile.legalName,
+          email: account.email,
+          statusUrl: 'https://www.controlledriskservices.com/onboarding',
+        })
+      : undefined,
+  ])
 
   revalidatePath('/onboarding')
   revalidatePath('/admin/onboarding')

@@ -68,3 +68,39 @@ export async function notifyPacketSubmitted(input: {
     console.error('Onboarding alert failed:', err instanceof Error ? err.message : err)
   }
 }
+
+export async function notifyNewHireSubmitted(input: { legalName: string; email: string; statusUrl: string }) {
+  const apiKey = process.env.RESEND_API_KEY
+  const domain = process.env.RESEND_EMAIL_DOMAIN
+  if (!apiKey || !domain) {
+    console.error('Onboarding confirmation skipped: Resend is not configured')
+    return
+  }
+  const to = input.email.trim().toLowerCase()
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(to)) return
+
+  const name = escapeHtml(input.legalName)
+  const html = `<div style="font-family:Arial,sans-serif;max-width:560px;color:#0f172a">
+  <h2 style="margin:0 0 8px">Your onboarding packet was received</h2>
+  <p style="margin:0 0 12px;color:#334155">Hi ${name},</p>
+  <p style="margin:0 0 12px;color:#334155">Thank you for completing your onboarding with Controlled Risk Services. Your documents, signatures, and training have been submitted and our team will review them shortly.</p>
+  <p style="margin:0 0 20px;color:#334155">If anything needs to be corrected, we will let you know and you can update it from your onboarding page.</p>
+  <a href="${escapeHtml(input.statusUrl)}" style="display:inline-block;background:#c8102e;color:#ffffff;padding:10px 18px;text-decoration:none;font-weight:bold">View my onboarding status</a>
+  <p style="margin:20px 0 0;font-size:12px;color:#64748b">For your security, your documents are never included in email. If you did not submit this packet, contact CRS right away.</p>
+</div>`
+  const text = `Your onboarding packet was received\n\nHi ${input.legalName},\n\nThank you for completing your onboarding with Controlled Risk Services. Your documents, signatures, and training have been submitted and our team will review them shortly. If anything needs to be corrected, we will let you know.\n\nView your status: ${input.statusUrl}\n\nYour documents are never included in email. If you did not submit this packet, contact CRS right away.`
+
+  try {
+    const resend = new Resend(apiKey)
+    const { error } = await resend.emails.send({
+      from: `CRS Onboarding <onboarding@${domain}>`,
+      to: [to],
+      subject: 'Your CRS onboarding packet was received',
+      html,
+      text,
+    })
+    if (error) console.error('Onboarding confirmation failed:', error.message)
+  } catch (err) {
+    console.error('Onboarding confirmation failed:', err instanceof Error ? err.message : err)
+  }
+}
