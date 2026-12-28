@@ -1,5 +1,5 @@
 import { clientIp, fail, getHireAccess, sameOrigin } from '@/lib/onboarding/access'
-import { getItem } from '@/lib/onboarding/catalog'
+import { AUTHORIZATION_KEY, getItem } from '@/lib/onboarding/catalog'
 import { MAX_UPLOAD, slug, sniff } from '@/lib/onboarding/files'
 import { audit, hireFiles, listItems, q, saveFile } from '@/lib/onboarding/store'
 
@@ -17,7 +17,10 @@ export async function POST(req: Request) {
   const kind = sniff(data)
   if (!kind) return fail('Upload a PDF, JPG, or PNG file.')
 
-  const row = (await listItems(access.userId)).find((r) => r.item_key === item.key)
+  const rows = await listItems(access.userId)
+  if (!rows.some((r) => r.item_key === AUTHORIZATION_KEY && ['submitted', 'approved'].includes(r.status)))
+    return fail('Sign the document authorization before you upload anything.', 403)
+  const row = rows.find((r) => r.item_key === item.key)
   if (row?.status === 'approved') return fail('CRS has already approved this item.')
   const existing = (await hireFiles(access.userId)).filter((f) => f.item_key === item.key)
   if (existing.length >= item.maxFiles) return fail(`You can upload up to ${item.maxFiles} files here. Remove one first.`)

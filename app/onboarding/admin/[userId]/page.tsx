@@ -30,7 +30,7 @@ export default async function EmployeeFile({ params }: { params: Promise<{ userI
       <Link href="/onboarding/admin" className="inline-flex items-center gap-2 self-start text-sm text-muted-foreground hover:text-foreground">
         <ArrowLeft className="h-4 w-4" aria-hidden="true" /> All employees
       </Link>
-      <p className="break-words text-sm text-muted-foreground">{[hire.email, hire.position, hire.project].filter(Boolean).join(', ')}</p>
+      <p className="break-words text-sm text-muted-foreground">{[hire.email, hire.position, hire.project, hire.start_date && `starts ${hire.start_date}`, hire.per_diem && 'per diem'].filter(Boolean).join(', ')}</p>
 
       {files.length > 0 && (
         <div className="flex flex-wrap items-start gap-3">
@@ -54,7 +54,7 @@ export default async function EmployeeFile({ params }: { params: Promise<{ userI
         <section key={s} className="flex flex-col gap-3">
           <h2 className="font-serif text-xl font-bold">{SECTIONS[s]}</h2>
           <ul className="flex flex-col divide-y divide-border border border-border bg-card">
-            {ITEMS.filter((i) => i.section === s).map((i) => {
+            {ITEMS.filter((i) => i.section === s && (hire.per_diem || !i.perDiemOnly)).map((i) => {
               const row = by.get(i.key)
               const own = i.type === 'sign' && i.personal
               const doc = personal.find((p) => p.item_key === i.key)

@@ -41,7 +41,7 @@ export default async function OnboardingPage() {
     )
 
   const [rows, personal] = await Promise.all([listItems(userId), personalFiles(userId)])
-  const items = itemsFor(new Set(personal.map((p) => p.item_key)))
+  const items = itemsFor(new Set(personal.map((p) => p.item_key)), hire.per_diem)
   const by = new Map(rows.map((r) => [r.item_key, r]))
   const { done, total } = progress(items, rows)
 

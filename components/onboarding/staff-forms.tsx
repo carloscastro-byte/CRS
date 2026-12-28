@@ -77,7 +77,7 @@ export function InviteForm({ canAddHr }: { canAddHr: boolean }) {
           const d = Object.fromEntries(new FormData(form))
           setLink(null)
           setCopied(false)
-          const r = await run(() => post('staff', { action: 'invite', kind: 'hire', ...d }))
+          const r = await run(() => post('staff', { action: 'invite', kind: 'hire', ...d, perDiem: d.perDiem === 'on' }))
           if (r.ok && r.path) {
             setLink({ url: window.location.origin + r.path, email: String(d.email) })
             form.reset()
@@ -89,7 +89,12 @@ export function InviteForm({ canAddHr }: { canAddHr: boolean }) {
           <Field name="email" label="Email" type="email" required autoComplete="off" />
           <Field name="position" label="Position (optional)" autoComplete="off" />
           <Field name="project" label="Project (optional)" autoComplete="off" />
+          <Field name="startDate" label="Start date (optional)" type="date" />
         </div>
+        <label className="flex items-start gap-3 text-sm text-foreground">
+          <input type="checkbox" name="perDiem" className="mt-0.5 h-5 w-5 shrink-0 accent-[#d4a955]" />
+          Gets per diem (asks for a lease or utility bill)
+        </label>
         {canAddHr && (
           <div className="flex flex-col gap-1.5">
             <Label htmlFor="kind">Invite as</Label>

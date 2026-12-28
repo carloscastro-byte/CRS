@@ -18,6 +18,9 @@ export default async function AccountPage() {
           <p className="text-sm text-muted-foreground break-all">{session.user.email}</p>
         </div>
         <ChangePasswordForm />
+        <Link href="/onboarding" className="text-sm text-center text-foreground underline underline-offset-4">
+          New hire onboarding
+        </Link>
         <Link href="/training" className="text-sm text-center text-muted-foreground underline underline-offset-4">
           Back to Training
         </Link>

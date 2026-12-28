@@ -8,7 +8,7 @@ const nextConfig = {
   },
   async headers() {
     return [
-      ...['/onboarding/:path*', '/api/onboarding/:path*'].map((source) => ({
+      ...['/onboarding/:path*', '/api/onboarding/:path*', '/api/onboarding-v1/:path*', '/admin/onboarding'].map((source) => ({
         source,
         headers: [
           { key: 'Cache-Control', value: 'private, no-store, max-age=0' },

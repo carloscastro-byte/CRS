@@ -2,13 +2,15 @@
 
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { Camera, FileUp, Trash2 } from 'lucide-react'
+import { FileUp, ScanLine, Trash2 } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Label } from '@/components/ui/label'
-import type { SignItem, UploadItem } from '@/lib/onboarding/catalog'
+import type { SignItem, TextItem, UploadItem } from '@/lib/onboarding/catalog'
 import type { FormField, SignValues } from '@/lib/onboarding/pdf'
 import { post, send } from './api'
+import { DocumentScanner } from './document-scanner'
+import { SignaturePad } from './signature-pad'
 import { Viewer } from './viewer'
 
 const Problem = ({ text }: { text: string | null }) =>
@@ -83,12 +85,138 @@ export function ConsentForm() {
 
 type Doc = { id: string; pages: number; viewed: number[] }
 
+function SignatureBlock(p: {
+  statement: string
+  name: string
+  signature: string
+  onName: (v: string) => void
+  onDraw: (v: string | null) => void
+  agree: boolean
+  onAgree: (v: boolean) => void
+}) {
+  return (
+    <div className="flex flex-col gap-5 border-t border-border pt-6">
+      <p className="text-sm leading-relaxed text-foreground">{p.statement}</p>
+      <div className="flex flex-col gap-1.5">
+        <Label htmlFor="signature">Type your full name to sign: {p.name}</Label>
+        <Input
+          id="signature"
+          required
+          autoComplete="off"
+          value={p.signature}
+          onChange={(e) => p.onName(e.target.value)}
+          className="h-12 border-[#4a6a96] bg-background text-base"
+        />
+      </div>
+      <div className="flex flex-col gap-1.5">
+        <span id="draw-label" className="text-sm font-medium text-foreground">
+          Draw your signature <span className="font-normal text-muted-foreground">(if you leave this blank, your typed name is used)</span>
+        </span>
+        <SignaturePad onChange={p.onDraw} labelId="draw-label" />
+      </div>
+      <label className="flex items-start gap-3 text-sm text-foreground">
+        <input type="checkbox" className={CHECK} required checked={p.agree} onChange={(e) => p.onAgree(e.target.checked)} />
+        This is my electronic signature, and the information above is true and complete.
+      </label>
+    </div>
+  )
+}
+
+export type Lesson = Pick<TextItem, 'key' | 'title' | 'body' | 'modules' | 'statement'> & { quiz: { q: string; options: string[] }[]; passMin: number; hash: string }
+
+/** Agreements and courses. Quiz answers stay on the server. */
+export function TextStep({ item, name }: { item: Lesson; name: string }) {
+  const router = useRouter()
+  const [answers, setAnswers] = useState<number[]>(() => item.quiz.map(() => -1))
+  const [signature, setSignature] = useState('')
+  const [drawn, setDrawn] = useState<string | null>(null)
+  const [agree, setAgree] = useState(false)
+  const [busy, setBusy] = useState(false)
+  const [error, setError] = useState<string | null>(null)
+  return (
+    <div className="flex flex-col gap-10">
+      <div className="flex flex-col gap-8">
+        {item.body.map((p) => (
+          <p key={p} className="max-w-prose leading-relaxed text-foreground">
+            {p}
+          </p>
+        ))}
+        {item.modules?.map((m) => (
+          <section key={m.title} className="flex max-w-prose flex-col gap-3">
+            <h2 className="font-serif text-xl font-bold text-foreground">{m.title}</h2>
+            <ul className="flex list-disc flex-col gap-2 pl-5 leading-relaxed text-foreground marker:text-gold">
+              {m.points.map((p) => (
+                <li key={p}>{p}</li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+      <form
+        className="flex flex-col gap-8 border border-border bg-card p-5 md:p-6"
+        onSubmit={async (e) => {
+          e.preventDefault()
+          setBusy(true)
+          setError(null)
+          const r = await post('hire', { action: 'signText', key: item.key, hash: item.hash, signature, drawn, agree, answers })
+          if (r.ok) {
+            router.push('/onboarding')
+            router.refresh()
+            return
+          }
+          setError(r.message ?? null)
+          setBusy(false)
+        }}
+      >
+        {item.quiz.length > 0 && (
+          <div className="flex flex-col gap-7">
+            <div className="flex flex-col gap-1">
+              <h2 className="font-serif text-xl font-bold text-foreground">Knowledge check</h2>
+              <p className="text-sm text-muted-foreground">
+                Get {item.passMin} of {item.quiz.length} right to pass. You can try again.
+              </p>
+            </div>
+            {item.quiz.map((x, i) => (
+              <fieldset key={x.q}>
+                <legend className="mb-3 font-medium text-foreground">
+                  {i + 1}. {x.q}
+                </legend>
+                <div className="flex flex-col gap-1">
+                  {x.options.map((o, n) => (
+                    <label key={o} className="flex min-h-11 items-center gap-3 text-sm text-foreground">
+                      <input
+                        type="radio"
+                        name={`q${i}`}
+                        required
+                        className={CHECK}
+                        checked={answers[i] === n}
+                        onChange={() => setAnswers((a) => a.map((v, k) => (k === i ? n : v)))}
+                      />
+                      {o}
+                    </label>
+                  ))}
+                </div>
+              </fieldset>
+            ))}
+          </div>
+        )}
+        <SignatureBlock statement={item.statement} name={name} signature={signature} onName={setSignature} onDraw={setDrawn} agree={agree} onAgree={setAgree} />
+        <Problem text={error} />
+        <Button type="submit" className="h-12 self-start" disabled={busy}>
+          {busy ? 'Signing...' : item.quiz.length ? 'Check answers and sign' : 'Sign'}
+        </Button>
+      </form>
+    </div>
+  )
+}
+
 export function SignStep({ item, name, fields, doc, deck }: { item: SignItem; name: string; fields: FormField[]; doc: Doc; deck: Doc | null }) {
   const router = useRouter()
   const [deckRead, setDeckRead] = useState(deck?.viewed.length ?? 0)
   const [docRead, setDocRead] = useState(doc.viewed.length)
   const [values, setValues] = useState<SignValues>({})
   const [signature, setSignature] = useState('')
+  const [drawn, setDrawn] = useState<string | null>(null)
   const [agree, setAgree] = useState(false)
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState<string | null>(null)
@@ -125,7 +253,7 @@ export function SignStep({ item, name, fields, doc, deck }: { item: SignItem; na
               e.preventDefault()
               setBusy(true)
               setError(null)
-              const r = await post('hire', { action: 'sign', key: item.key, docId: doc.id, signature, agree, values })
+              const r = await post('hire', { action: 'sign', key: item.key, docId: doc.id, signature, drawn, agree, values })
               if (r.ok) {
                 router.push('/onboarding')
                 router.refresh()
@@ -196,24 +324,7 @@ export function SignStep({ item, name, fields, doc, deck }: { item: SignItem; na
               </fieldset>
             ))}
 
-            <div className="flex flex-col gap-4 border-t border-border pt-6">
-              <p className="text-sm leading-relaxed text-foreground">{item.statement}</p>
-              <div className="flex flex-col gap-1.5">
-                <Label htmlFor="signature">Type your full name to sign: {name}</Label>
-                <Input
-                  id="signature"
-                  required
-                  autoComplete="off"
-                  value={signature}
-                  onChange={(e) => setSignature(e.target.value)}
-                  className="h-14 bg-white font-serif text-xl italic text-[#0b1f4b] md:text-xl"
-                />
-              </div>
-              <label className="flex items-start gap-3 text-sm text-foreground">
-                <input type="checkbox" className={CHECK} required checked={agree} onChange={(e) => setAgree(e.target.checked)} />
-                This is my electronic signature, and the information above is true and complete.
-              </label>
-            </div>
+            <SignatureBlock statement={item.statement} name={name} signature={signature} onName={setSignature} onDraw={setDrawn} agree={agree} onAgree={setAgree} />
 
             <Problem text={error} />
             {!docDone && <p className="text-sm text-muted-foreground">Scroll through every page of the document to turn on the Sign button.</p>}
@@ -246,9 +357,10 @@ async function shrink(file: File): Promise<Blob> {
 export function UploadStep({ item, files, submitted }: { item: UploadItem; files: { id: string; filename: string; mime: string }[]; submitted: boolean }) {
   const router = useRouter()
   const [busy, setBusy] = useState<string | null>(null)
+  const [scan, setScan] = useState(false)
   const [error, setError] = useState<string | null>(null)
 
-  async function add(list: FileList | null) {
+  async function add(list: Iterable<File> | null) {
     setError(null)
     for (const f of Array.from(list ?? [])) {
       setBusy('Encrypting and uploading...')
@@ -300,15 +412,11 @@ export function UploadStep({ item, files, submitted }: { item: UploadItem; files
       )}
       {!full && (
         <div className="flex flex-col gap-3 sm:flex-row">
+          <button type="button" className={pick} disabled={!!busy} onClick={() => setScan(true)}>
+            <ScanLine className="h-4 w-4" aria-hidden="true" /> Scan with camera
+          </button>
           <label className={pick}>
-            <Camera className="h-4 w-4" aria-hidden="true" /> Take a photo
-            <input type="file" accept="image/*" capture="environment" className="sr-only" disabled={!!busy} onChange={(e) => {
-                const el = e.target
-                void add(el.files).then(() => (el.value = ''))
-              }} />
-          </label>
-          <label className={pick}>
-            <FileUp className="h-4 w-4" aria-hidden="true" /> Choose a file
+            <FileUp className="h-4 w-4" aria-hidden="true" /> Choose a file or photo
             <input
               type="file"
               accept="application/pdf,image/jpeg,image/png"
@@ -323,6 +431,13 @@ export function UploadStep({ item, files, submitted }: { item: UploadItem; files
           </label>
         </div>
       )}
+      <DocumentScanner
+        open={scan}
+        onOpenChange={setScan}
+        title={item.title}
+        shape={item.key === 'identity-documents' ? 'card' : 'page'}
+        onCapture={(f) => void add([f])}
+      />
       <p aria-live="polite" className="text-sm text-muted-foreground">
         {busy ?? 'PDF, JPG, or PNG, up to 4 MB each. Files are encrypted and only you and CRS HR can open them.'}
       </p>

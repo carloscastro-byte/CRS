@@ -1,11 +1,11 @@
 import Link from 'next/link'
 import { notFound, redirect } from 'next/navigation'
 import { ArrowLeft, ExternalLink } from 'lucide-react'
-import { SignStep, UploadStep } from '@/components/onboarding/hire-forms'
+import { SignStep, TextStep, UploadStep } from '@/components/onboarding/hire-forms'
 import { Notice, Shell } from '@/components/onboarding/shell'
 import { getHireAccess } from '@/lib/onboarding/access'
-import { getItem, SECTIONS } from '@/lib/onboarding/catalog'
-import { formFields } from '@/lib/onboarding/pdf'
+import { AUTHORIZATION_KEY, getItem, SECTIONS } from '@/lib/onboarding/catalog'
+import { formFields, textHash } from '@/lib/onboarding/pdf'
 import { currentDoc, hireFiles, listItems, readFile, type FileMeta } from '@/lib/onboarding/store'
 
 export const metadata = { title: 'Onboarding step', robots: { index: false, follow: false } }
@@ -19,7 +19,9 @@ export default async function StepPage({ params }: { params: Promise<{ key: stri
   const [rows, files] = await Promise.all([listItems(access.userId), hireFiles(access.userId)])
   const row = rows.find((r) => r.item_key === item.key)
   const mine = files.filter((f) => f.item_key === item.key)
-  const closed = row?.status === 'approved' || (item.type === 'sign' && row?.status === 'submitted')
+  if (item.perDiemOnly && !access.hire.per_diem) notFound()
+  const authorized = rows.some((r) => r.item_key === AUTHORIZATION_KEY && ['submitted', 'approved'].includes(r.status))
+  const closed = row?.status === 'approved' || (item.type !== 'upload' && row?.status === 'submitted')
 
   let content
   if (closed) {
@@ -35,6 +37,23 @@ export default async function StepPage({ params }: { params: Promise<{ key: stri
             </li>
           ))}
         </ul>
+      </Notice>
+    )
+  } else if (item.type === 'text') {
+    const { key, title, body, modules, statement, quiz, passMin } = item
+    content = (
+      <TextStep
+        name={access.hire.name}
+        item={{ key, title, body, modules, statement, passMin: passMin ?? quiz?.length ?? 0, hash: textHash(item), quiz: (quiz ?? []).map(({ q, options }) => ({ q, options })) }}
+      />
+    )
+  } else if (item.type === 'upload' && !authorized) {
+    content = (
+      <Notice title="Sign the authorization first">
+        CRS needs your permission before it can receive your documents.{' '}
+        <Link href={`/onboarding/step/${AUTHORIZATION_KEY}`} className="text-foreground underline underline-offset-4">
+          Open the document authorization
+        </Link>
       </Notice>
     )
   } else if (item.type === 'upload') {
@@ -73,7 +92,7 @@ export default async function StepPage({ params }: { params: Promise<{ key: stri
           CRS sent this back: {row.note}
         </p>
       )}
-      {!closed && item.links && (
+      {!closed && item.type !== 'text' && item.links && (
         <ul className="flex flex-col gap-2 text-sm">
           {item.links.map((l) => (
             <li key={l.href}>

@@ -24,6 +24,9 @@ CREATE TABLE IF NOT EXISTS onboarding_audit (
   id bigserial PRIMARY KEY, actor text NOT NULL, action text NOT NULL, subject text, detail text, ip text,
   created_at timestamptz NOT NULL DEFAULT now());
 CREATE TABLE IF NOT EXISTS onboarding_settings (key text PRIMARY KEY, value bytea NOT NULL);
+ALTER TABLE onboarding_invites ADD COLUMN IF NOT EXISTS per_diem boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS start_date date;
+ALTER TABLE onboarding_hires ADD COLUMN IF NOT EXISTS per_diem boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS start_date date,
+  ADD COLUMN IF NOT EXISTS notified_at timestamptz;
 `
 
 let ready: Promise<unknown> | null = null
@@ -60,6 +63,8 @@ export type Hire = {
   email: string
   position: string | null
   project: string | null
+  per_diem: boolean
+  start_date: string | null
   consent_at: Date | null
   drive_folder: string | null
   transferred_at: Date | null
@@ -89,8 +94,8 @@ export type FileMeta = {
 const META = 'id, scope, user_id, item_key, filename, mime, size, sha256, pages, created_at'
 
 export const getHire = async (userId: string) =>
-  (await q<Hire>('SELECT * FROM onboarding_hires WHERE user_id = $1', [userId]))[0]
-export const listHires = () => q<Hire>('SELECT * FROM onboarding_hires ORDER BY created_at DESC LIMIT 500')
+  (await q<Hire>('SELECT *, start_date::text AS start_date FROM onboarding_hires WHERE user_id = $1', [userId]))[0]
+export const listHires = () => q<Hire>('SELECT *, start_date::text AS start_date FROM onboarding_hires ORDER BY created_at DESC LIMIT 500')
 export const listItems = (userId?: string) =>
   userId ? q<ItemRow>('SELECT * FROM onboarding_items WHERE user_id = $1', [userId]) : q<ItemRow>('SELECT * FROM onboarding_items')
 
@@ -154,8 +159,8 @@ export async function setSetting(key: string, value: string | null) {
 }
 
 /** Items that apply to a hire: personal documents appear only once HR has added them. */
-export function itemsFor(personalKeys: Set<string>) {
-  return ITEMS.filter((i) => i.type !== 'sign' || !i.personal || personalKeys.has(i.key))
+export function itemsFor(personalKeys: Set<string>, perDiem: boolean) {
+  return ITEMS.filter((i) => (perDiem || !i.perDiemOnly) && (i.type !== 'sign' || !i.personal || personalKeys.has(i.key)))
 }
 
 export function progress(items: ReturnType<typeof itemsFor>, rows: ItemRow[]) {

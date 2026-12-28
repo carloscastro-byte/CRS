@@ -1,11 +1,13 @@
 // What a new hire completes. The documents themselves are NOT in this repo:
 // they are loaded by an admin and stored encrypted in the database.
 
+import { TRAINING_COURSES, type QuizQuestion, type TrainingModule } from './training'
+
 export type SignField = { label?: string; hidden?: boolean; preset?: boolean; required?: boolean; sensitive?: boolean; type?: 'date' | 'text' }
 
 export type LibraryDoc = { key: string; title: string }
 
-type Base = { key: string; title: string; section: SectionKey; summary: string; optional?: boolean }
+type Base = { key: string; title: string; section: SectionKey; summary: string; optional?: boolean; perDiemOnly?: boolean }
 
 export type SignItem = Base & {
   type: 'sign'
@@ -31,17 +33,41 @@ export type UploadItem = Base & {
   links?: { label: string; href: string }[]
 }
 
-export type Item = SignItem | UploadItem
+/** An agreement or course written in code rather than uploaded as a PDF. */
+export type TextItem = Base & {
+  type: 'text'
+  version: string
+  body: string[]
+  statement: string
+  modules?: TrainingModule[]
+  quiz?: QuizQuestion[]
+  passMin?: number
+}
+
+export type Item = SignItem | UploadItem | TextItem
+
+/** Has to be signed before any ID or tax form is accepted. */
+export const AUTHORIZATION_KEY = 'document-authorization'
 
 export const SECTIONS = {
   policies: 'Policies and agreements',
   forms: 'Employment forms',
   uploads: 'Tax forms and ID',
   training: 'Required training',
+  courses: 'Courses and knowledge checks',
 } as const
 export type SectionKey = keyof typeof SECTIONS
 
 const ACK = { name: ['full_name'], signature: ['signature'], date: ['date'], project: ['project'] }
+
+const DOCUMENT_AUTHORIZATION = [
+  'I, the undersigned employee or applicant, voluntarily provide personal documents to Controlled Risk Services ("CRS") through this onboarding portal. These may include tax forms (W-4, W-2), my Social Security card, government-issued identification, and proof of residence.',
+  'I grant CRS the right and permission to receive, possess, store, copy, and use these documents and the information in them for employment purposes. This includes payroll, tax withholding and reporting, employment eligibility verification, background and licensing requirements, per diem eligibility, and compliance with federal, state, and client requirements.',
+  'I understand CRS will keep these documents in access-restricted storage. Only authorized CRS personnel and service providers with a business need, or anyone required by law, will be able to see them. CRS will keep them for as long as employment, tax, and legal record-keeping rules require.',
+  'I certify that every document I upload is genuine, belongs to me, and is accurate to the best of my knowledge. I understand that providing false or altered documents may lead to my application being withdrawn or my employment ending.',
+  'I release CRS, its officers, and employees from claims arising from the authorized use of these documents as described above, except for claims arising from gross negligence or willful misconduct.',
+  'I understand that my typed name and drawn signature below are my legal electronic signature and have the same effect as a handwritten signature.',
+]
 
 export const ITEMS: Item[] = [
   {
@@ -73,6 +99,20 @@ export const ITEMS: Item[] = [
     summary: 'CRS-HSE-001. Read the manual, then sign the agreement to follow it.',
     statement:
       'I acknowledge that I have received and read the CRS Safety Manual, document CRS-HSE-001. I agree to follow it and to ask my CRS lead when I am unsure what a requirement means. I have the authority and the duty to stop work that presents imminent danger.',
+  },
+  {
+    key: 'confidentiality',
+    type: 'text',
+    section: 'policies',
+    version: '2026-12-28',
+    title: 'Confidentiality agreement',
+    summary: 'You agree to protect client, site, and security information.',
+    body: [
+      'During and after my employment, I will not disclose confidential information belonging to CRS or its clients. This includes site layouts, security procedures, schedules, access codes, client personnel information, and incident details.',
+      'I will not photograph, record, or post client sites, incidents, or personnel to social media or any outside party without written authorization.',
+      'I will return all CRS and client property, credentials, and materials when my employment ends or when asked.',
+    ],
+    statement: 'I have read this agreement and agree to its terms.',
   },
   {
     key: 'offer-letter',
@@ -182,6 +222,16 @@ export const ITEMS: Item[] = [
     },
   },
   {
+    key: AUTHORIZATION_KEY,
+    type: 'text',
+    section: 'uploads',
+    version: '2026-12-28',
+    title: 'Document authorization and waiver',
+    summary: 'Sign this first. It gives CRS permission to receive and keep your documents.',
+    body: DOCUMENT_AUTHORIZATION,
+    statement: 'I have read this authorization and agree to its terms.',
+  },
+  {
     key: 'w4',
     type: 'upload',
     section: 'uploads',
@@ -233,6 +283,16 @@ export const ITEMS: Item[] = [
     summary: 'Only if CRS asks you for it.',
     maxFiles: 4,
     steps: ['Upload a W-2 from a previous employer only if CRS asked for it. It is not needed to start work.'],
+  },
+  {
+    key: 'per-diem-residence',
+    type: 'upload',
+    section: 'uploads',
+    perDiemOnly: true,
+    title: 'Per diem: lease or utility bill',
+    summary: 'Shows your permanent residence for per diem.',
+    maxFiles: 4,
+    steps: ['Upload one lease or utility bill. The address must match the one CRS has on file for you.'],
   },
   {
     key: 'profile-photo',
@@ -309,6 +369,21 @@ export const ITEMS: Item[] = [
     statement: 'I have completed this training, and I have read and agree to the statements I checked.',
     auto: ACK,
   },
+  ...TRAINING_COURSES.map(
+    (c): TextItem => ({
+      key: `course-${c.slug}`,
+      type: 'text',
+      section: 'courses',
+      version: '2026-12-28',
+      title: c.title,
+      summary: c.summary,
+      body: [],
+      modules: c.modules,
+      quiz: c.quiz,
+      passMin: c.passMin,
+      statement: `I completed the CRS ${c.title} course. I will follow these practices on every CRS assignment, and I will ask my supervisor before performing any task I do not fully understand.`,
+    }),
+  ),
 ]
 
 export const getItem = (key: string) => ITEMS.find((i) => i.key === key)

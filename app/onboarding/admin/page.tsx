@@ -17,7 +17,7 @@ export default async function OnboardingAdmin({ searchParams }: { searchParams: 
   const access = await getStaffAccess()
   if (access.status !== 'ok') return <StaffGate access={access} />
   const admin = access.role === 'admin'
-  const [hires, rows, personal, library, invites, hr, log, drive, { drive: driveResult }] = await Promise.all([
+  const [hires, rows, personal, library, invites, hr, log, drive, { drive: driveResult }, [{ n: earlier }]] = await Promise.all([
     listHires(),
     listItems(),
     q<{ user_id: string; item_key: string }>(`SELECT DISTINCT user_id, item_key FROM onboarding_files WHERE scope = 'personal'`),
@@ -29,6 +29,7 @@ export default async function OnboardingAdmin({ searchParams }: { searchParams: 
     admin ? q<{ id: string; actor: string; action: string; detail: string | null; created_at: Date }>('SELECT * FROM onboarding_audit ORDER BY id DESC LIMIT 40') : [],
     getSetting('google_refresh_token').catch(() => null),
     searchParams,
+    q<{ n: number }>('SELECT count(*)::int AS n FROM onboarding_profiles').catch(() => [{ n: 0 }]),
   ])
   const loaded = new Map(library.map((f) => [f.item_key, f]))
   const missing = LIBRARY.filter((d) => !loaded.has(d.key)).length
@@ -49,7 +50,7 @@ export default async function OnboardingAdmin({ searchParams }: { searchParams: 
           <ul className="flex flex-col divide-y divide-border border border-border bg-card">
             {hires.map((h) => {
               const mine = rows.filter((r) => r.user_id === h.user_id)
-              const { done, total } = progress(itemsFor(new Set(personal.filter((p) => p.user_id === h.user_id).map((p) => p.item_key))), mine)
+              const { done, total } = progress(itemsFor(new Set(personal.filter((p) => p.user_id === h.user_id).map((p) => p.item_key)), h.per_diem), mine)
               const waiting = mine.filter((r) => r.status === 'submitted').length
               return (
                 <li key={h.user_id}>
@@ -69,6 +70,12 @@ export default async function OnboardingAdmin({ searchParams }: { searchParams: 
           </ul>
         )}
       </section>
+
+      {earlier > 0 && (
+        <Link href="/admin/onboarding" className="self-start text-sm text-foreground underline underline-offset-4">
+          Earlier packets from the first version ({earlier})
+        </Link>
+      )}
 
       <section className="flex flex-col gap-4">
         <h2 className="font-serif text-2xl font-bold">Invite someone</h2>

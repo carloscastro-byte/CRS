@@ -6,6 +6,7 @@ import { clientIp, fail, getStaffAccess, sameOrigin } from '@/lib/onboarding/acc
 import { getItem } from '@/lib/onboarding/catalog'
 import { newToken, safeEqual, sha256 } from '@/lib/onboarding/crypto'
 import { transferHire } from '@/lib/onboarding/drive'
+import { notifyReturned } from '@/lib/onboarding/notify'
 import { audit, getHire, q, setSetting } from '@/lib/onboarding/store'
 
 export const maxDuration = 120
@@ -20,6 +21,8 @@ const schema = z.discriminatedUnion('action', [
     email: text(200).email(),
     position: text(120).optional(),
     project: text(160).optional(),
+    startDate: z.union([z.literal(''), z.string().date()]).optional(),
+    perDiem: z.boolean().optional(),
   }),
   z.object({ action: z.literal('cancelInvite'), id: text(60) }),
   z.object({ action: z.literal('review'), userId: text(100), key: text(60), decision: z.enum(['approved', 'returned']), note: text(500).optional() }),
@@ -62,9 +65,9 @@ export async function POST(req: Request) {
       if (b.kind === 'hr' && staff.role !== 'admin') return fail('Only an admin can add HR staff.', 403)
       const token = newToken()
       await q(
-        `INSERT INTO onboarding_invites (id, kind, email, name, position, project, token_hash, created_by, expires_at)
-         VALUES ($1,$2,$3,$4,$5,$6,$7,$8, now() + interval '14 days')`,
-        [randomUUID(), b.kind, b.email.toLowerCase(), b.name.replace(/\s+/g, ' '), b.position || null, b.project || null, sha256(token), staff.userId],
+        `INSERT INTO onboarding_invites (id, kind, email, name, position, project, token_hash, created_by, per_diem, start_date, expires_at)
+         VALUES ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10, now() + interval '14 days')`,
+        [randomUUID(), b.kind, b.email.toLowerCase(), b.name.replace(/\s+/g, ' '), b.position || null, b.project || null, sha256(token), staff.userId, b.perDiem ?? false, b.startDate || null],
       )
       await audit(staff.email, `invite.create.${b.kind}`, null, b.email.toLowerCase(), ip)
       return Response.json({ ok: true, path: `/onboarding/invite/${token}` })
@@ -89,6 +92,7 @@ export async function POST(req: Request) {
       )
       if (!rows.length) return fail('This item has not been submitted yet.', 409)
       await audit(staff.email, `item.${b.decision}`, b.userId, item.title, ip)
+      if (b.decision === 'returned') await notifyReturned(b.userId, item.title)
       return Response.json({ ok: true })
     }
     case 'removeHr': {

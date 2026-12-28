@@ -1,13 +1,22 @@
 import { z } from 'zod'
 import { getSession } from '@/lib/auth'
 import { clientIp, fail, getHireAccess, sameOrigin } from '@/lib/onboarding/access'
-import { getItem, type SignItem } from '@/lib/onboarding/catalog'
+import { getItem, type SignItem, type TextItem } from '@/lib/onboarding/catalog'
 import { encryptionReady, sha256 } from '@/lib/onboarding/crypto'
 import { slug } from '@/lib/onboarding/files'
-import { formFields, signPdf, validate } from '@/lib/onboarding/pdf'
+import { notifyIfComplete } from '@/lib/onboarding/notify'
+import { formFields, signPdf, signText, textHash, validate } from '@/lib/onboarding/pdf'
 import { audit, currentDoc, hireFiles, listItems, q, readFile, saveFile, type Hire } from '@/lib/onboarding/store'
 
 export const maxDuration = 60
+
+// About 300 KB of base64: far more than a signature needs.
+const drawn = z
+  .string()
+  .max(300_000)
+  .regex(/^data:image\/png;base64,[A-Za-z0-9+/=]+$/)
+  .nullable()
+const png = (d: string | null) => (d ? new Uint8Array(Buffer.from(d.slice(d.indexOf(',') + 1), 'base64')) : null)
 
 const schema = z.discriminatedUnion('action', [
   z.object({ action: z.literal('accept'), token: z.string().min(20).max(100) }),
@@ -18,8 +27,18 @@ const schema = z.discriminatedUnion('action', [
     key: z.string().max(60),
     docId: z.string().uuid(),
     signature: z.string().trim().max(120),
+    drawn,
     agree: z.literal(true),
     values: z.record(z.string().max(80), z.union([z.string().max(300), z.boolean()])),
+  }),
+  z.object({
+    action: z.literal('signText'),
+    key: z.string().max(60),
+    hash: z.string().length(64),
+    signature: z.string().trim().max(120),
+    drawn,
+    agree: z.literal(true),
+    answers: z.array(z.number().int().min(-1).max(9)).max(30),
   }),
   z.object({ action: z.literal('finish'), key: z.string().max(60) }),
   z.object({ action: z.literal('remove'), fileId: z.string().uuid() }),
@@ -66,6 +85,8 @@ export async function POST(req: Request) {
   }
   if (body.action === 'sign') return sign(body, { userId, email, hire }, ip, req.headers.get('user-agent')?.slice(0, 300) ?? null)
 
+  if (body.action === 'signText') return signTextItem(body, { userId, email, hire }, ip, req.headers.get('user-agent')?.slice(0, 300) ?? null)
+
   if (body.action === 'finish') {
     const item = getItem(body.key)
     if (item?.type !== 'upload') return fail('Unknown item.')
@@ -75,6 +96,7 @@ export async function POST(req: Request) {
       [userId, item.key],
     )
     await audit(email, 'item.submit', userId, item.title, ip)
+    await notifyIfComplete(userId)
     return Response.json({ ok: true })
   }
 
@@ -101,8 +123,8 @@ async function docsFor(item: SignItem, userId: string) {
 async function accept(token: string, ip: string | null) {
   const s = await getSession()
   if (!s?.user) return fail('Sign in first.', 401)
-  const [inv] = await q<{ id: string; kind: string; email: string; name: string; position: string | null; project: string | null }>(
-    'SELECT * FROM onboarding_invites WHERE token_hash = $1 AND accepted_at IS NULL AND expires_at > now()',
+  const [inv] = await q<{ id: string; kind: string; email: string; name: string; position: string | null; project: string | null; per_diem: boolean; start_date: string | null }>(
+    'SELECT *, start_date::text AS start_date FROM onboarding_invites WHERE token_hash = $1 AND accepted_at IS NULL AND expires_at > now()',
     [sha256(token)],
   )
   if (!inv) return fail('This invitation has expired or was already used. Ask CRS for a new one.', 410)
@@ -115,17 +137,19 @@ async function accept(token: string, ip: string | null) {
   if (inv.kind === 'hr') await q(`UPDATE "user" SET role = 'hr' WHERE id = $1 AND role <> 'admin'`, [s.user.id])
   else
     await q(
-      `INSERT INTO onboarding_hires (user_id, name, email, position, project) VALUES ($1,$2,$3,$4,$5)
-       ON CONFLICT (user_id) DO UPDATE SET name = $2, position = $4, project = $5`,
-      [s.user.id, inv.name, s.user.email, inv.position, inv.project],
+      `INSERT INTO onboarding_hires (user_id, name, email, position, project, per_diem, start_date) VALUES ($1,$2,$3,$4,$5,$6,$7)
+       ON CONFLICT (user_id) DO UPDATE SET name = $2, position = $4, project = $5, per_diem = $6, start_date = $7`,
+      [s.user.id, inv.name, s.user.email, inv.position, inv.project, inv.per_diem, inv.start_date],
     )
   await audit(s.user.email, `invite.accept.${inv.kind}`, s.user.id, null, ip)
   return Response.json({ ok: true, next: inv.kind === 'hr' ? '/onboarding/admin' : '/onboarding' })
 }
 
+type Who = { userId: string; email: string; hire: Hire }
+
 async function sign(
   body: Extract<z.infer<typeof schema>, { action: 'sign' }>,
-  who: { userId: string; email: string; hire: Hire },
+  who: Who,
   ip: string | null,
   userAgent: string | null,
 ) {
@@ -159,13 +183,52 @@ async function sign(
     statement: item.statement,
     docSha256: doc.sha256,
     docVersion: `${doc.filename}, added ${doc.created_at.toISOString().slice(0, 10)}`,
+    drawn: png(body.drawn),
     deck: deck ? { title: item.title, pages: deck.pages ?? 0, sha256: deck.sha256 } : null,
   })
 
+  return file(item, who, pdf, signedAt, doc.sha256, ip)
+}
+
+async function signTextItem(body: Extract<z.infer<typeof schema>, { action: 'signText' }>, who: Who, ip: string | null, userAgent: string | null) {
+  const item = getItem(body.key)
+  if (item?.type !== 'text') return fail('Unknown item.')
+  const hash = textHash(item)
+  if (hash !== body.hash) return fail('This page was updated. Reload it and read the new version.', 409)
+  if (norm(body.signature) !== norm(who.hire.name)) return fail(`Type your name exactly as shown: ${who.hire.name}`)
+  let quiz = null
+  if (item.quiz) {
+    const correct = item.quiz.filter((x, i) => body.answers[i] === x.answer).length
+    const need = item.passMin ?? item.quiz.length
+    if (correct < need) return fail(`You got ${correct} of ${item.quiz.length} right, and you need ${need}. Review the lessons and try again.`)
+    quiz = { correct, total: item.quiz.length }
+  }
+  const signedAt = new Date()
+  const pdf = await signText(item, {
+    name: who.hire.name,
+    email: who.email,
+    position: who.hire.position,
+    project: who.hire.project,
+    signedAt,
+    ip,
+    userAgent,
+    title: item.title,
+    statement: item.statement,
+    docSha256: hash,
+    docVersion: item.version,
+    quiz,
+    drawn: png(body.drawn),
+  })
+  return file(item, who, pdf, signedAt, hash, ip)
+}
+
+/** Files one signed copy and marks the item submitted. */
+async function file(item: SignItem | TextItem, who: Who, pdf: Uint8Array, signedAt: Date, hash: string, ip: string | null) {
   // Take the item before saving, so a double tap cannot file two signed copies.
   const taken = await q(
-    `UPDATE onboarding_items SET status = 'submitted', completed_at = $3, note = NULL
-     WHERE user_id = $1 AND item_key = $2 AND status NOT IN ('submitted','approved') RETURNING item_key`,
+    `INSERT INTO onboarding_items (user_id, item_key, status, completed_at) VALUES ($1,$2,'submitted',$3)
+     ON CONFLICT (user_id, item_key) DO UPDATE SET status = 'submitted', completed_at = $3, note = NULL
+     WHERE onboarding_items.status NOT IN ('submitted','approved') RETURNING item_key`,
     [who.userId, item.key, signedAt],
   )
   if (!taken.length) return fail('You have already signed this.')
@@ -185,6 +248,7 @@ async function sign(
     await q(`UPDATE onboarding_items SET status = 'started', completed_at = NULL WHERE user_id = $1 AND item_key = $2`, [who.userId, item.key])
     throw e
   }
-  await audit(who.email, 'item.sign', who.userId, `${item.title} (${doc.sha256.slice(0, 12)})`, ip)
+  await audit(who.email, 'item.sign', who.userId, `${item.title} (${hash.slice(0, 12)})`, ip)
+  await notifyIfComplete(who.userId)
   return Response.json({ ok: true })
 }
