@@ -30,6 +30,9 @@ export default async function AdminPage() {
           <h1 className="font-serif text-3xl font-bold text-foreground text-balance md:text-4xl">
             Accounts and exam results
           </h1>
+          <Link href="/admin/onboarding" className="text-sm text-foreground underline underline-offset-4">
+            Review new hire onboarding packets
+          </Link>
         </div>
         {access.status === 'ok' ? <AdminOverview /> : <AdminGate signedIn={access.status === 'denied'} />}
       </main>
