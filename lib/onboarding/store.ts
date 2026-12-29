@@ -23,6 +23,15 @@ CREATE TABLE IF NOT EXISTS onboarding_items (
 CREATE TABLE IF NOT EXISTS onboarding_audit (
   id bigserial PRIMARY KEY, actor text NOT NULL, action text NOT NULL, subject text, detail text, ip text,
   created_at timestamptz NOT NULL DEFAULT now());
+ALTER TABLE onboarding_audit ADD COLUMN IF NOT EXISTS actor text, ADD COLUMN IF NOT EXISTS subject text,
+  ADD COLUMN IF NOT EXISTS ip text, ADD COLUMN IF NOT EXISTS created_at timestamptz NOT NULL DEFAULT now();
+-- An earlier onboarding build created onboarding_audit with camelCase columns, which made CREATE TABLE IF NOT EXISTS a no-op.
+DO $$ BEGIN
+  IF EXISTS (SELECT 1 FROM information_schema.columns WHERE table_schema = current_schema() AND table_name = 'onboarding_audit' AND column_name = 'actorId') THEN
+    ALTER TABLE onboarding_audit ALTER COLUMN "actorId" DROP NOT NULL, ALTER COLUMN "actorEmail" DROP NOT NULL, ALTER COLUMN "subjectUserId" DROP NOT NULL;
+  END IF;
+END $$;
+CREATE INDEX IF NOT EXISTS onboarding_audit_subject ON onboarding_audit (subject, action);
 CREATE TABLE IF NOT EXISTS onboarding_settings (key text PRIMARY KEY, value bytea NOT NULL);
 ALTER TABLE onboarding_invites ADD COLUMN IF NOT EXISTS per_diem boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS start_date date;
 ALTER TABLE onboarding_hires ADD COLUMN IF NOT EXISTS per_diem boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS start_date date,

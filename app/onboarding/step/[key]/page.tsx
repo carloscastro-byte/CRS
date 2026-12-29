@@ -47,7 +47,7 @@ export default async function StepPage({ params }: { params: Promise<{ key: stri
         item={{ key, title, body, modules, statement, passMin: passMin ?? quiz?.length ?? 0, hash: textHash(item), quiz: (quiz ?? []).map(({ q, options }) => ({ q, options })) }}
       />
     )
-  } else if (item.type === 'upload' && !authorized) {
+  } else if (item.section === 'uploads' && !authorized) {
     content = (
       <Notice title="Sign the authorization first">
         CRS needs your permission before it can receive your documents.{' '}

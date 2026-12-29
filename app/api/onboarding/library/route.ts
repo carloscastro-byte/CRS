@@ -18,7 +18,15 @@ export async function POST(req: Request) {
     if (staff.role !== 'admin') return fail('Only an admin can change the document library.', 403)
     if (!LIBRARY.some((d) => d.key === key)) return fail('Unknown document.')
   }
-  const data = new Uint8Array(await req.arrayBuffer())
+  const source = !userId && url.searchParams.has('official') ? LIBRARY.find((d) => d.key === key)?.source : undefined
+  if (!userId && url.searchParams.has('official') && !source) return fail('This document has no official source.')
+  let data: Uint8Array
+  if (source) {
+    const res = await fetch(source, { cache: 'no-store', redirect: 'follow', signal: AbortSignal.timeout(20_000) }).catch(() => null)
+    if (!res?.ok) return fail('The official form could not be downloaded right now. Try again in a minute.', 502)
+    data = new Uint8Array(await res.arrayBuffer())
+    url.searchParams.set('name', `${key}-${new Date().toISOString().slice(0, 10)}`)
+  } else data = new Uint8Array(await req.arrayBuffer())
   if (data.length > MAX_UPLOAD) return fail('That PDF is over 4 MB.', 413)
   if (sniff(data)?.mime !== 'application/pdf') return fail('Upload a PDF.')
   let pages: number

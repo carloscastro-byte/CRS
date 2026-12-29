@@ -1,7 +1,7 @@
 import { z } from 'zod'
 import { getSession } from '@/lib/auth'
 import { clientIp, fail, getHireAccess, sameOrigin } from '@/lib/onboarding/access'
-import { getItem, type SignItem, type TextItem } from '@/lib/onboarding/catalog'
+import { AUTHORIZATION_KEY, getItem, type SignItem, type TextItem } from '@/lib/onboarding/catalog'
 import { encryptionReady, sha256 } from '@/lib/onboarding/crypto'
 import { slug } from '@/lib/onboarding/files'
 import { notifyIfComplete } from '@/lib/onboarding/notify'
@@ -160,8 +160,11 @@ async function sign(
   if (doc.id !== body.docId) return fail('This document was updated. Reload the page and read the new version.', 409)
   if (norm(body.signature) !== norm(who.hire.name)) return fail(`Type your name exactly as shown: ${who.hire.name}`)
 
-  const row = (await listItems(who.userId)).find((r) => r.item_key === item.key)
+  const rows = await listItems(who.userId)
+  const row = rows.find((r) => r.item_key === item.key)
   if (row && ['submitted', 'approved'].includes(row.status)) return fail('You have already signed this.')
+  if (item.section === 'uploads' && !rows.some((r) => r.item_key === AUTHORIZATION_KEY && ['submitted', 'approved'].includes(r.status)))
+    return fail('Sign the document authorization first.', 403)
   for (const f of [deck, doc]) if (f && (row?.viewed?.[f.id]?.length ?? 0) < (f.pages ?? 1)) return fail('Scroll through every page before you sign.')
 
   const data = await readFile(doc.id)

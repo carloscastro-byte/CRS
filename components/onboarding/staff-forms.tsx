@@ -192,6 +192,29 @@ export function DocUpload({ docKey, userId, label }: { docKey: string; userId?: 
   )
 }
 
+/** Downloads the current official copy, such as the IRS Form W-4, straight into the library. */
+export function DocOfficial({ docKey, label }: { docKey: string; label: string }) {
+  const { busy, run, message } = useAction()
+  return (
+    <span className="inline-flex flex-col items-start gap-2">
+      <Button
+        type="button"
+        className="h-10"
+        disabled={busy}
+        onClick={() =>
+          void run(async () => {
+            const r = await send(`/api/onboarding/library?${new URLSearchParams({ key: docKey, official: '1' })}`, new Blob([]))
+            return r.ok ? { ok: true, message: 'Loaded the current official form.' } : r
+          })
+        }
+      >
+        {busy ? 'Downloading...' : label}
+      </Button>
+      {message}
+    </span>
+  )
+}
+
 /** Loads the whole CRS library from the one pack file, a document at a time. */
 export function PackUpload() {
   const { busy, run, message } = useAction()
