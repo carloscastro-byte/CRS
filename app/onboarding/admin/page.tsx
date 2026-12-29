@@ -1,5 +1,6 @@
 import Link from 'next/link'
-import { ActionButton, DocOfficial, DocUpload, InviteForm, PackUpload } from '@/components/onboarding/staff-forms'
+import { ActionButton, DocOfficial, DocUpload, InviteForm, ManualForm, PackUpload } from '@/components/onboarding/staff-forms'
+import { listManuals } from '@/lib/onboarding/manuals'
 import { StaffGate } from '@/components/onboarding/staff-gate'
 import { Shell } from '@/components/onboarding/shell'
 import { Button } from '@/components/ui/button'
@@ -31,6 +32,7 @@ export default async function OnboardingAdmin({ searchParams }: { searchParams: 
     searchParams,
     q<{ n: number }>('SELECT count(*)::int AS n FROM onboarding_profiles').catch(() => [{ n: 0 }]),
   ])
+  const manuals = admin ? await listManuals() : []
   const loaded = new Map(library.map((f) => [f.item_key, f]))
   const missing = LIBRARY.filter((d) => !loaded.has(d.key)).length
 
@@ -144,6 +146,34 @@ export default async function OnboardingAdmin({ searchParams }: { searchParams: 
                   </li>
                 )
               })}
+            </ul>
+          </section>
+
+          <section className="flex flex-col gap-4">
+            <h2 className="font-serif text-2xl font-bold">Training manuals</h2>
+            <p className="max-w-prose text-sm leading-relaxed text-muted-foreground">
+              Paste the Google Drive link for each full manual. Employees view it inside the portal on the training step and in{' '}
+              <Link href="/onboarding/manuals" className="text-foreground underline underline-offset-4">
+                Training manuals
+              </Link>
+              . In Drive, set each file to &quot;Anyone with the link can view&quot; and turn off download, print, and copy for viewers.
+            </p>
+            <ul className="flex flex-col divide-y divide-border border border-border bg-card">
+              {manuals.map((m) => (
+                <li key={m.key} className="flex flex-col gap-3 p-4">
+                  <span className="flex flex-col text-sm">
+                    <span className="font-medium text-foreground">{m.title}</span>
+                    {m.id ? (
+                      <a href={`https://drive.google.com/file/d/${m.id}/view`} target="_blank" rel="noreferrer" className="text-muted-foreground underline underline-offset-4">
+                        Linked to Google Drive
+                      </a>
+                    ) : (
+                      <span className="text-foreground">No manual linked</span>
+                    )}
+                  </span>
+                  <ManualForm itemKey={m.key} title={m.title} hasManual={!!m.id} />
+                </li>
+              ))}
             </ul>
           </section>
 

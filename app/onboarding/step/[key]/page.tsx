@@ -2,7 +2,9 @@ import Link from 'next/link'
 import { notFound, redirect } from 'next/navigation'
 import { ArrowLeft, ExternalLink } from 'lucide-react'
 import { SignStep, TextStep, UploadStep } from '@/components/onboarding/hire-forms'
+import { ManualViewer } from '@/components/onboarding/manual-viewer'
 import { Notice, Shell } from '@/components/onboarding/shell'
+import { getManual } from '@/lib/onboarding/manuals'
 import { getHireAccess } from '@/lib/onboarding/access'
 import { AUTHORIZATION_KEY, getItem, SECTIONS } from '@/lib/onboarding/catalog'
 import { formFields, textHash } from '@/lib/onboarding/pdf'
@@ -16,7 +18,11 @@ export default async function StepPage({ params }: { params: Promise<{ key: stri
   const access = await getHireAccess()
   if (access.status !== 'ok' || !access.hire.consent_at) redirect('/onboarding')
 
-  const [rows, files] = await Promise.all([listItems(access.userId), hireFiles(access.userId)])
+  const [rows, files, manual] = await Promise.all([
+    listItems(access.userId),
+    hireFiles(access.userId),
+    item.section === 'training' ? getManual(item.key) : null,
+  ])
   const row = rows.find((r) => r.item_key === item.key)
   const mine = files.filter((f) => f.item_key === item.key)
   if (item.perDiemOnly && !access.hire.per_diem) notFound()
@@ -104,6 +110,7 @@ export default async function StepPage({ params }: { params: Promise<{ key: stri
         </ul>
       )}
       {content}
+      {manual && <ManualViewer id={manual} title={item.title} />}
     </Shell>
   )
 }

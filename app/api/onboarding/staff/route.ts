@@ -6,6 +6,7 @@ import { clientIp, fail, getStaffAccess, sameOrigin } from '@/lib/onboarding/acc
 import { getItem } from '@/lib/onboarding/catalog'
 import { newToken, safeEqual, sha256 } from '@/lib/onboarding/crypto'
 import { transferHire } from '@/lib/onboarding/drive'
+import { driveFileId, isTraining, setManual } from '@/lib/onboarding/manuals'
 import { notifyReturned, sendOwnerCode } from '@/lib/onboarding/notify'
 import { audit, getHire, getSetting, q, setSetting } from '@/lib/onboarding/store'
 
@@ -31,6 +32,7 @@ const schema = z.discriminatedUnion('action', [
   z.object({ action: z.literal('transfer'), userId: text(100) }),
   z.object({ action: z.literal('purge'), userId: text(100), confirm: text(120) }),
   z.object({ action: z.literal('disconnectDrive') }),
+  z.object({ action: z.literal('setManual'), key: text(60), link: text(500) }),
 ])
 
 export async function POST(req: Request) {
@@ -147,6 +149,16 @@ export async function POST(req: Request) {
       await setSetting('google_refresh_token', null)
       await audit(staff.email, 'drive.disconnect', null, null, ip)
       return Response.json({ ok: true })
+    }
+    case 'setManual': {
+      const no = adminOnly()
+      if (no) return no
+      if (!isTraining(b.key)) return fail('Unknown training.')
+      const id = b.link ? driveFileId(b.link) : null
+      if (b.link && !id) return fail('Paste a Google Drive share link, like https://drive.google.com/file/d/.../view.')
+      await setManual(b.key, id)
+      await audit(staff.email, id ? 'manual.set' : 'manual.remove', null, b.key, ip)
+      return Response.json({ ok: true, message: id ? 'Saved. Employees can now view the full manual.' : 'Removed.' })
     }
   }
 }

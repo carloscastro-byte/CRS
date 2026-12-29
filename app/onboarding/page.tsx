@@ -1,6 +1,6 @@
 import Link from 'next/link'
 import { redirect } from 'next/navigation'
-import { ChevronRight } from 'lucide-react'
+import { BookOpen, ChevronRight } from 'lucide-react'
 import { Bar } from '@/components/onboarding/bar'
 import { ConsentForm } from '@/components/onboarding/hire-forms'
 import { Notice, Shell, Status } from '@/components/onboarding/shell'
@@ -82,6 +82,17 @@ export default async function OnboardingPage() {
           </ul>
         </section>
       ))}
+      <Link
+        href="/onboarding/manuals"
+        className="flex min-h-16 items-center gap-4 border border-gold bg-card p-4 hover:bg-secondary focus-visible:outline-2 focus-visible:outline-gold"
+      >
+        <BookOpen className="h-5 w-5 shrink-0 text-gold" aria-hidden="true" />
+        <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+          <span className="font-medium text-foreground">Training manuals</span>
+          <span className="text-sm text-muted-foreground">View the full CRS manuals any time you need them for a job.</span>
+        </span>
+        <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+      </Link>
       <div className="flex flex-wrap items-center justify-between gap-4 text-sm text-muted-foreground">
         <span>Signed in as {access.email}</span>
         <SignOutButton />
