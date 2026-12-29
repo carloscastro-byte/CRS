@@ -2,12 +2,13 @@ import Image from "next/image"
 import Link from "next/link"
 import { Phone, Mail, MapPin, ArrowUpRight, Star } from "lucide-react"
 import { identifiers, naicsCodes, pscCodes } from "@/components/company-data"
+import { SHOW_TEAM } from "@/lib/team-data"
 
 const footerLinks = {
   navigation: [
     { name: "Home", href: "/" },
     { name: "Services", href: "/services" },
-    { name: "Team", href: "/team" },
+    ...(SHOW_TEAM ? [{ name: "Team", href: "/team" }] : []),
     { name: "About", href: "/about" },
     { name: "Contact", href: "/contact" },
     { name: "Employee Portal", href: "/onboarding" },
