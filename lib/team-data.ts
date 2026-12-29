@@ -1,5 +1,5 @@
 /** Set to true to publish the Team page, its nav links, and the homepage team preview. */
-export const SHOW_TEAM = true
+export const SHOW_TEAM = false
 
 export type TeamProfile = {
   name: string
