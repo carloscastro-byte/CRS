@@ -192,6 +192,50 @@ export function DocUpload({ docKey, userId, label }: { docKey: string; userId?: 
   )
 }
 
+/** Saves the Google Drive share link for a training's full manual. */
+export function ManualForm({ itemKey, title, hasManual }: { itemKey: string; title: string; hasManual: boolean }) {
+  const { busy, run, message } = useAction()
+  const [link, setLink] = useState('')
+  const id = `manual-${itemKey}`
+  return (
+    <form
+      className="flex flex-col gap-2"
+      onSubmit={(e) => {
+        e.preventDefault()
+        void run(async () => {
+          const r = await post('staff', { action: 'setManual', key: itemKey, link })
+          if (r.ok) setLink('')
+          return r
+        })
+      }}
+    >
+      <Label htmlFor={id} className="sr-only">
+        Google Drive link for {title}
+      </Label>
+      <span className="flex flex-wrap gap-2">
+        <Input
+          id={id}
+          type="url"
+          required
+          value={link}
+          onChange={(e) => setLink(e.target.value)}
+          placeholder="https://drive.google.com/file/d/.../view"
+          className="h-10 min-w-0 flex-1 basis-64 border-[#4a6a96] bg-background text-base"
+        />
+        <Button type="submit" className="h-10" disabled={busy}>
+          {busy ? 'Saving...' : hasManual ? 'Replace' : 'Save'}
+        </Button>
+        {hasManual && (
+          <Button type="button" variant="outline" className="h-10" disabled={busy} onClick={() => void run(() => post('staff', { action: 'setManual', key: itemKey, link: '' }))}>
+            Remove
+          </Button>
+        )}
+      </span>
+      {message}
+    </form>
+  )
+}
+
 /** Downloads the current official copy, such as the IRS Form W-4, straight into the library. */
 export function DocOfficial({ docKey, label }: { docKey: string; label: string }) {
   const { busy, run, message } = useAction()
