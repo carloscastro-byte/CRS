@@ -85,9 +85,9 @@ export const ITEMS: Item[] = [
     key: 'employee-handbook',
     type: 'text',
     section: 'policies',
-    version: '2026-12-28',
+    version: '2026-12-28.2',
     title: 'CRS Employee Handbook',
-    summary: 'Code of conduct, uniform and PPE, and the BCSP certification program. Read it all, then agree.',
+    summary: 'Core values and code of conduct, uniform and PPE, and the BCSP certification program. Read it all, then agree.',
     body: [
       'This handbook explains what Controlled Risk Services ("CRS") expects from every employee and what you can expect from CRS. It applies on every assignment, at every client site, and whenever you represent CRS. It works alongside the CRS Code of Ethics and Conduct, the Drug-Free Workplace Policy, and the CRS Safety Manual. Where a client site has a stricter rule, the stricter rule applies.',
     ],
@@ -95,6 +95,10 @@ export const ITEMS: Item[] = [
       {
         title: '1. Code of Conduct',
         points: [
+          'Our core values are Integrity, Protection, and Excellence. Every rule in this code comes from them, and every CRS employee is expected to live them on every shift.',
+          'Integrity: Unwavering commitment to honesty and ethical conduct in all operations. Do the right thing when no one is watching, tell the truth about what you see, and own your mistakes.',
+          'Protection: Safeguarding workers, assets, and communities through expert risk management. Safety comes first in every decision; never trade it for speed, cost, or convenience.',
+          'Excellence: Delivering superior results that exceed industry standards and expectations. Know your job, keep learning, and leave every site safer than you found it.',
           'Act with honesty and integrity. Never falsify time records, inspection reports, permits, training records, or any other document.',
           'Treat coworkers, client staff, subcontractors, and the public with respect. CRS does not tolerate harassment, discrimination, threats, bullying, or violence of any kind.',
           'Report to work on time, fit for duty, and free from the influence of alcohol, illegal drugs, or misused medication.',
@@ -139,7 +143,7 @@ export const ITEMS: Item[] = [
       },
     ],
     statement:
-      'I have read the CRS Employee Handbook, including the Code of Conduct, the uniform and PPE requirements for every shift, and the BCSP certification program, and I agree to follow it.',
+      'I have read the CRS Employee Handbook, including the CRS core values and Code of Conduct, the uniform and PPE requirements for every shift, and the BCSP certification program, and I agree to follow it.',
   },
   {
     key: 'code-of-conduct',
