@@ -217,6 +217,11 @@ export const TRAINING_COURSES: TrainingCourse[] = [
         answer: 3,
       },
       {
+        q: 'Slope calculator: a Type C trench is 12 feet deep with a 6-foot bottom. Each side slopes back 1.5 times the depth. How wide is the top?',
+        options: ['24 feet', '30 feet', '42 feet', '48 feet'],
+        answer: 2,
+      },
+      {
         q: 'At what depth must an excavation have a protective system, unless the competent person finds no sign of a possible cave-in below that depth?',
         options: ['3 feet', '4 feet', '5 feet', '6 feet'],
         answer: 2,
@@ -297,7 +302,7 @@ export const TRAINING_COURSES: TrainingCourse[] = [
         answer: 2,
       },
     ],
-    passMin: 16,
+    passMin: 17,
   },
   {
     slug: 'articulated-trucks',
