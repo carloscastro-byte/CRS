@@ -14,6 +14,7 @@ const navigation = [
   { name: "TRAINING", href: "/training" },
   { name: "ABOUT", href: "/about" },
   { name: "CONTACT", href: "/contact" },
+  { name: "EMPLOYEE PORTAL", href: "/onboarding" },
 ]
 
 export function Header() {
