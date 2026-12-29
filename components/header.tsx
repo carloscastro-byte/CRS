@@ -14,7 +14,7 @@ const navigation = [
   { name: "TRAINING", href: "/training" },
   { name: "ABOUT", href: "/about" },
   { name: "CONTACT", href: "/contact" },
-  { name: "EMPLOYEE PORTAL", href: "/onboarding" },
+  { name: "EMPLOYEE PORTAL", href: "/onboarding", highlight: true },
 ]
 
 export function Header() {
@@ -70,10 +70,12 @@ export function Header() {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className={`relative px-4 py-2 text-xs font-medium tracking-widest transition-colors ${
-                    isActive 
-                      ? "text-[#f0f4f8]" 
-                      : "text-[#8ba3c7] hover:text-[#f0f4f8]"
+                  className={`relative px-4 py-2 text-xs tracking-widest transition-colors ${
+                    item.highlight
+                      ? "font-semibold text-[#ff4d5e] hover:text-[#ff7a87]"
+                      : isActive
+                        ? "font-medium text-[#f0f4f8]"
+                        : "font-medium text-[#8ba3c7] hover:text-[#f0f4f8]"
                   }`}
                 >
                   {item.name}
@@ -136,13 +138,15 @@ export function Header() {
                     <Link
                       href={item.href}
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className={`flex items-center gap-4 py-3 text-sm font-medium tracking-widest transition-colors ${
-                        isActive 
-                          ? "text-[#f0f4f8]" 
-                          : "text-[#8ba3c7] hover:text-[#f0f4f8]"
+                      className={`flex items-center gap-4 py-3 text-sm tracking-widest transition-colors ${
+                        item.highlight
+                          ? "font-semibold text-[#ff4d5e] hover:text-[#ff7a87]"
+                          : isActive
+                            ? "font-medium text-[#f0f4f8]"
+                            : "font-medium text-[#8ba3c7] hover:text-[#f0f4f8]"
                       }`}
                     >
-                      <Star className={`w-3 h-3 ${isActive ? 'fill-[#d4a955] text-[#d4a955]' : 'text-[#1e3a5f]'}`} />
+                      <Star className={`w-3 h-3 ${item.highlight ? 'fill-[#ff4d5e] text-[#ff4d5e]' : isActive ? 'fill-[#d4a955] text-[#d4a955]' : 'text-[#1e3a5f]'}`} />
                       {item.name}
                     </Link>
                   </motion.div>
