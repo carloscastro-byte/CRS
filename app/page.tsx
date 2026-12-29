@@ -2,6 +2,7 @@
 
 import Image from "next/image"
 import Link from "next/link"
+import { FounderPhoto } from "@/components/founder-photo"
 import { motion } from "framer-motion"
 import {
   Shield, 
@@ -459,15 +460,7 @@ export default function HomePage() {
                 </p>
 
                 <div className="flex items-center gap-5 p-4 mb-8 bg-[#0a1628] border border-[#1e3a5f]">
-                  <div className="relative w-24 h-24 shrink-0 overflow-hidden border-2 border-[#d4a955]">
-                    <Image
-                      src="/team/carlos-castro-profile-v2.jpg"
-                      alt="Carlos Castro, founder and CEO of Controlled Risk Services"
-                      fill
-                      sizes="96px"
-                      className="object-cover"
-                    />
-                  </div>
+                  <FounderPhoto />
                   <div>
                     <p className="text-lg font-bold text-[#f0f4f8]">Carlos Castro</p>
                     <p className="text-xs font-semibold tracking-widest text-[#d4a955]">FOUNDER &amp; CEO</p>
