@@ -135,7 +135,7 @@ export default function HomePage() {
                 From Groundbreaking to Go-Live
               </h2>
               <p className="text-[#8ba3c7] leading-relaxed max-w-2xl mx-auto text-pretty">
-                Follow a data center from site clearing to final commissioning, and see where CRS safety leadership protects people at every phase.
+                From clearing and grubbing to utilities, foundations, walls and roof, and the final fit-out, CRS provides oversight and manages every phase for a safe outcome and minimal delays.
               </p>
             </div>
             <SoqVideo />
