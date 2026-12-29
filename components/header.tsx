@@ -70,15 +70,17 @@ export function Header() {
                 <Link
                   key={item.name}
                   href={item.href}
-                  className={`relative px-4 py-2 text-xs tracking-widest transition-colors ${
-                    item.highlight
-                      ? "font-semibold text-[#ff4d5e] hover:text-[#ff7a87]"
-                      : isActive
-                        ? "font-medium text-[#f0f4f8]"
-                        : "font-medium text-[#8ba3c7] hover:text-[#f0f4f8]"
-                  }`}
-                >
-                  {item.name}
+  className={`relative text-xs transition-colors ${
+  item.highlight
+  ? "ml-2 flex items-center gap-2 px-5 py-2.5 bg-[#c41e3a] text-white font-semibold tracking-wider hover:bg-[#a01830]"
+  : isActive
+  ? "px-4 py-2 tracking-widest font-medium text-[#f0f4f8]"
+  : "px-4 py-2 tracking-widest font-medium text-[#8ba3c7] hover:text-[#f0f4f8]"
+  }`}
+  >
+  {item.highlight && <Star className="w-3 h-3 fill-[#d4a955] text-[#d4a955]" aria-hidden="true" />}
+  {item.name}
+  {item.highlight && <Star className="w-3 h-3 fill-[#d4a955] text-[#d4a955]" aria-hidden="true" />}
                   {isActive && (
                     <motion.div
                       layoutId="activeNav"
@@ -138,15 +140,15 @@ export function Header() {
                     <Link
                       href={item.href}
                       onClick={() => setIsMobileMenuOpen(false)}
-                      className={`flex items-center gap-4 py-3 text-sm tracking-widest transition-colors ${
-                        item.highlight
-                          ? "font-semibold text-[#ff4d5e] hover:text-[#ff7a87]"
-                          : isActive
+  className={`items-center transition-colors ${
+  item.highlight
+  ? "my-2 inline-flex gap-2 px-6 py-3 text-xs bg-[#c41e3a] text-white font-semibold tracking-wider hover:bg-[#a01830]"
+  : `flex gap-4 py-3 text-sm tracking-widest ${isActive
                             ? "font-medium text-[#f0f4f8]"
                             : "font-medium text-[#8ba3c7] hover:text-[#f0f4f8]"
-                      }`}
+                      }`}`}
                     >
-                      <Star className={`w-3 h-3 ${item.highlight ? 'fill-[#ff4d5e] text-[#ff4d5e]' : isActive ? 'fill-[#d4a955] text-[#d4a955]' : 'text-[#1e3a5f]'}`} />
+                      <Star className={`w-3 h-3 ${item.highlight ? 'fill-[#d4a955] text-[#d4a955]' : isActive ? 'fill-[#d4a955] text-[#d4a955]' : 'text-[#1e3a5f]'}`} />
                       {item.name}
                     </Link>
                   </motion.div>
