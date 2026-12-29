@@ -42,7 +42,7 @@ export function SoqVideo() {
             {state === "ended" ? <RotateCcw className="h-7 w-7" /> : <Play className="h-7 w-7 translate-x-0.5 fill-white" />}
           </span>
           <span className="text-xs font-semibold tracking-widest text-[#f0f4f8]">
-            {state === "ended" ? "WATCH AGAIN" : "PLAY VIDEO · 2:21"}
+            {state === "ended" ? "WATCH AGAIN" : "PLAY VIDEO · 2:23"}
           </span>
         </button>
       )}
