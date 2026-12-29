@@ -457,6 +457,22 @@ export default function HomePage() {
                 <p className="text-[#8ba3c7] mb-8 leading-relaxed">
                   Today, CRS Safety provides top-level management support and safety staffing for data centers, commercial construction, semiconductors, and high-risk industries nationwide.
                 </p>
+
+                <div className="flex items-center gap-5 p-4 mb-8 bg-[#0a1628] border border-[#1e3a5f]">
+                  <div className="relative w-24 h-24 shrink-0 overflow-hidden border-2 border-[#d4a955]">
+                    <Image
+                      src="/team/carlos-castro-profile-v2.jpg"
+                      alt="Carlos Castro, founder and CEO of Controlled Risk Services"
+                      fill
+                      sizes="96px"
+                      className="object-cover"
+                    />
+                  </div>
+                  <div>
+                    <p className="text-lg font-bold text-[#f0f4f8]">Carlos Castro</p>
+                    <p className="text-xs font-semibold tracking-widest text-[#d4a955]">FOUNDER &amp; CEO</p>
+                  </div>
+                </div>
                 
                 <div className="grid grid-cols-2 gap-4 mb-8">
                   {["Executive Governance", "Data-Driven Mgmt", "Multi-Year Support", "OSHA Compliance"].map((item) => (
