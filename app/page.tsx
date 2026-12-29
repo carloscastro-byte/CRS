@@ -22,6 +22,7 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { homepageTeam, SHOW_TEAM, type TeamProfile } from "@/lib/team-data"
 import { IntroVideo } from "@/components/intro-video"
+import { SoqVideo } from "@/components/soq-video"
 
 const services = [
   {
@@ -122,6 +123,22 @@ export default function HomePage() {
               </p>
             </div>
             <IntroVideo />
+          </div>
+        </section>
+
+        {/* Data center SOQ video */}
+        <section className="bg-[#0f2140] border-b border-[#1e3a5f] py-16" aria-labelledby="soq-video-heading">
+          <div className="max-w-5xl mx-auto px-6 lg:px-8 flex flex-col gap-8">
+            <div className="flex flex-col gap-3 text-center">
+              <p className="text-xs font-semibold text-[#d4a955] tracking-widest">STATEMENT OF QUALIFICATIONS</p>
+              <h2 id="soq-video-heading" className="text-3xl md:text-4xl font-bold text-[#f0f4f8] text-balance">
+                From Groundbreaking to Go-Live
+              </h2>
+              <p className="text-[#8ba3c7] leading-relaxed max-w-2xl mx-auto text-pretty">
+                Follow a data center from site clearing to final commissioning, and see where CRS safety leadership protects people at every phase.
+              </p>
+            </div>
+            <SoqVideo />
           </div>
         </section>
 
