@@ -122,6 +122,184 @@ export const TRAINING_COURSES: TrainingCourse[] = [
     passMin: 3,
   },
   {
+    slug: 'excavation-type-c',
+    title: 'Excavation and Trenching: Type C Soil (Expert)',
+    summary: 'Expert-level course on OSHA 29 CFR 1926 Subpart P. CRS treats every excavation as Type C soil.',
+    modules: [
+      {
+        title: 'CRS Rule: Every Excavation Is Type C',
+        points: [
+          'CRS classifies all soil as Type C, the least stable class in OSHA 29 CFR 1926 Subpart P, Appendix A. We do not use Type A or Type B values on any CRS assignment, even if a soil test suggests a stronger class.',
+          'Type C soil has an unconfined compressive strength of 0.5 tons per square foot (48 kPa) or less. It includes granular soils such as gravel, sand, and loamy sand; submerged soil; soil from which water freely seeps; submerged rock that is not stable; and layered systems that slope into the excavation at 4 horizontal to 1 vertical or steeper.',
+          'Previously disturbed soil, soil exposed to vibration from traffic, pile driving, or heavy equipment, and fissured soil all belong in Type C. These conditions are common on data center and civil sites.',
+          'Using Type C everywhere removes the most common cause of cave-in fatalities: classifying soil as stronger than it is.',
+        ],
+      },
+      {
+        title: 'The Competent Person and Daily Inspections',
+        points: [
+          'A competent person must be able to identify existing and predictable hazards and must have the authority to take prompt corrective action, including stopping work and removing workers.',
+          'The competent person inspects the excavation, adjacent areas, and protective systems before work starts, as needed throughout the shift, and after every rainstorm or other event that increases hazards.',
+          'Signs of trouble include tension cracks, fissures, bulging or sloughing walls, water seepage, spalling, and settlement at the surface. Any of these means workers leave the excavation until it is made safe.',
+          'Visual tests look at particle type, cracking, water, layering, and nearby structures. Manual tests include the thumb penetration test: Type C soil is easily penetrated several inches by the thumb and can be molded with light finger pressure.',
+        ],
+      },
+      {
+        title: 'Protective Systems Required in Type C',
+        points: [
+          'Excavations 5 feet deep or more need a protective system. An excavation shallower than 5 feet also needs one unless the competent person examines it and finds no indication of a possible cave-in.',
+          'Excavations deeper than 20 feet need a protective system designed by a registered professional engineer.',
+          'The three options are sloping, shoring, and shielding (trench boxes). Every option must be designed and used for Type C conditions.',
+        ],
+      },
+      {
+        title: 'Sloping in Type C Soil',
+        points: [
+          'The maximum allowable slope in Type C soil is 1.5 horizontal to 1 vertical, about 34 degrees from horizontal, for excavations under 20 feet deep (Appendix B, Table B-1).',
+          'Type C has no short-term steeper slope. That exception exists only for Type A soil and is never used by CRS.',
+          'Benching is not permitted in Type C soil. Every wall is sloped as one continuous plane at 1.5:1 or flatter.',
+          'Work out the top width before you dig: each side moves back 1.5 times the depth. A 10-foot deep trench with a 4-foot bottom needs 15 feet of slope on each side, so the top is 34 feet wide.',
+          'If water seeps through the face, the slope must be flattened further or another protective system used.',
+        ],
+      },
+      {
+        title: 'Shoring and Shielding in Type C Soil',
+        points: [
+          'Timber shoring in Type C uses the Type C tables in Appendix C. Those tables require close sheeting, because Type C soil runs between spaced members.',
+          'Aluminum hydraulic shoring in Type C must follow the manufacturer\'s tabulated data for Type C and is used with sheeting, such as plywood or timber, behind the cylinders. Never use Type A or B spacing.',
+          'Keep the tabulated data at the job site for the whole time the system is in use. If the data does not cover the conditions, the system must be designed by a registered professional engineer.',
+          'Install shoring from the top down and remove it from the bottom up, only as backfill progresses. Workers never enter an unprotected trench to install or remove supports.',
+          'Trench boxes must be rated for the depth and for Type C soil. Workers stay inside the shield whenever they are in the trench, and nobody is inside while the box is lifted or moved.',
+          'A trench box may sit up to 2 feet above the bottom only if it is rated for the full depth and there is no sign of soil loss from behind or below it. When the excavation is sloped above the shield, the shield must extend at least 18 inches above the toe of the slope.',
+        ],
+      },
+      {
+        title: 'Access, Spoil, Water, and Atmosphere',
+        points: [
+          'Trenches 4 feet deep or more need a stairway, ladder, ramp, or other safe exit within 25 feet of lateral travel for every worker. Ladders extend at least 3 feet above the landing.',
+          'Keep spoil piles, materials, and equipment at least 2 feet back from the edge, or use retaining devices. Type C walls fail faster under surcharge loads.',
+          'Do not work in an excavation with accumulated water unless the competent person has controlled it with dewatering or other precautions, and a qualified person monitors the dewatering equipment.',
+          'In excavations deeper than 4 feet where a hazardous atmosphere could exist, test the air before entry and as often as needed. Oxygen below 19.5 percent or above 23.5 percent, or flammable gas at 10 percent of the lower explosive limit or more, means no entry without controls.',
+          'Locate and mark utilities before digging, using the 811 one-call system. Expose underground lines by safe methods, and support them once exposed.',
+          'Keep heavy equipment back from the edge, use stop logs or barricades where vehicles approach, and never stand under a raised load or digging bucket.',
+        ],
+      },
+    ],
+    quiz: [
+      {
+        q: 'Which soil classification does CRS use for every excavation?',
+        options: ['Stable rock', 'Type A', 'Type B', 'Type C'],
+        answer: 3,
+      },
+      {
+        q: 'What is the maximum unconfined compressive strength of Type C soil?',
+        options: ['0.5 tsf or less', '1.0 tsf', '1.5 tsf or more', '2.5 tsf'],
+        answer: 0,
+      },
+      {
+        q: 'What is the maximum allowable slope in Type C soil for an excavation under 20 feet deep?',
+        options: ['3/4 horizontal to 1 vertical', '1 horizontal to 1 vertical', '1.5 horizontal to 1 vertical', 'Vertical'],
+        answer: 2,
+      },
+      {
+        q: 'About what angle from horizontal is the maximum Type C slope?',
+        options: ['34 degrees', '45 degrees', '53 degrees', '63 degrees'],
+        answer: 0,
+      },
+      {
+        q: 'Is benching allowed in Type C soil?',
+        options: ['Yes, with 4-foot benches', 'Yes, if the soil is cohesive', 'No, benching is not permitted in Type C soil', 'Only for the top 3 feet'],
+        answer: 2,
+      },
+      {
+        q: 'A trench is 8 feet deep with a 4-foot bottom, sloped for Type C. How wide is the top?',
+        options: ['12 feet', '16 feet', '20 feet', '28 feet'],
+        answer: 3,
+      },
+      {
+        q: 'At what depth must an excavation have a protective system, unless the competent person finds no sign of a possible cave-in below that depth?',
+        options: ['3 feet', '4 feet', '5 feet', '6 feet'],
+        answer: 2,
+      },
+      {
+        q: 'Who must design the protective system for an excavation deeper than 20 feet?',
+        options: ['The competent person', 'The equipment operator', 'A registered professional engineer', 'The site superintendent'],
+        answer: 2,
+      },
+      {
+        q: 'Which of these must be classified as Type C?',
+        options: ['Uncracked clay with no water', 'Soil from which water freely seeps', 'Stable rock', 'Cemented hardpan'],
+        answer: 1,
+      },
+      {
+        q: 'How does Type C soil respond to the thumb penetration test?',
+        options: [
+          'It cannot be indented at all',
+          'It is indented only with great effort',
+          'It is easily penetrated several inches by the thumb',
+          'It is indented about one inch with moderate effort',
+        ],
+        answer: 2,
+      },
+      {
+        q: 'When must the competent person inspect the excavation?',
+        options: [
+          'Once a week',
+          'Before work starts, as needed during the shift, and after rain or other hazard-increasing events',
+          'Only after a cave-in',
+          'Only when the client asks',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'What is required behind aluminum hydraulic shoring in Type C soil?',
+        options: ['Nothing', 'Sheeting such as plywood or timber, per the manufacturer\'s Type C data', 'A tarp', 'Spray paint marks'],
+        answer: 1,
+      },
+      {
+        q: 'How far back from the edge must spoil piles be kept?',
+        options: ['At least 6 inches', 'At least 1 foot', 'At least 2 feet', 'There is no requirement'],
+        answer: 2,
+      },
+      {
+        q: 'In a trench 4 feet deep or more, how far may a worker have to travel to reach a ladder or other exit?',
+        options: ['No more than 25 feet', 'No more than 50 feet', 'No more than 75 feet', 'No more than 100 feet'],
+        answer: 0,
+      },
+      {
+        q: 'How far above the toe of the slope must a trench box extend when the excavation is sloped above it?',
+        options: ['6 inches', '12 inches', '18 inches', '36 inches'],
+        answer: 2,
+      },
+      {
+        q: 'Which oxygen reading means no entry without controls?',
+        options: ['20.9 percent', '20.0 percent', '19.5 percent to 23.5 percent', 'Below 19.5 percent'],
+        answer: 3,
+      },
+      {
+        q: 'How is shoring installed and removed?',
+        options: [
+          'Installed bottom up, removed top down',
+          'Installed top down, removed bottom up as backfill progresses',
+          'In any order, if done quickly',
+          'Removed all at once before backfill',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'Workers are inside a trench box when the excavator operator needs to move it. What happens?',
+        options: [
+          'They ride inside the box',
+          'They hold the side walls while it moves',
+          'Everyone exits before the box is lifted or moved',
+          'Only the spotter stays inside',
+        ],
+        answer: 2,
+      },
+    ],
+    passMin: 16,
+  },
+  {
     slug: 'articulated-trucks',
     title: 'Articulated Haul Trucks',
     summary: 'Inspections, mounting, the articulation pinch zone, slopes, and dumping.',

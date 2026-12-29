@@ -82,6 +82,66 @@ const DOCUMENT_AUTHORIZATION = [
 
 export const ITEMS: Item[] = [
   {
+    key: 'employee-handbook',
+    type: 'text',
+    section: 'policies',
+    version: '2026-12-28',
+    title: 'CRS Employee Handbook',
+    summary: 'Code of conduct, uniform and PPE, and the BCSP certification program. Read it all, then agree.',
+    body: [
+      'This handbook explains what Controlled Risk Services ("CRS") expects from every employee and what you can expect from CRS. It applies on every assignment, at every client site, and whenever you represent CRS. It works alongside the CRS Code of Ethics and Conduct, the Drug-Free Workplace Policy, and the CRS Safety Manual. Where a client site has a stricter rule, the stricter rule applies.',
+    ],
+    modules: [
+      {
+        title: '1. Code of Conduct',
+        points: [
+          'Act with honesty and integrity. Never falsify time records, inspection reports, permits, training records, or any other document.',
+          'Treat coworkers, client staff, subcontractors, and the public with respect. CRS does not tolerate harassment, discrimination, threats, bullying, or violence of any kind.',
+          'Report to work on time, fit for duty, and free from the influence of alcohol, illegal drugs, or misused medication.',
+          'Follow the instructions of your CRS lead and the client site rules. If an instruction is unsafe or unclear, stop and ask before you act.',
+          'Protect confidential client and CRS information, including site layouts, security procedures, schedules, and incident details. Do not post photos or details of client sites on social media.',
+          'Avoid conflicts of interest. Do not accept gifts, payments, or favors from clients, vendors, or subcontractors that could influence your judgment.',
+          'Report safety concerns, violations, and misconduct to your CRS lead or to CRS management. CRS does not retaliate against anyone who reports in good faith.',
+          'Violations of this code can lead to discipline, up to and including termination.',
+        ],
+      },
+      {
+        title: '2. CRS Uniform and PPE: Every Shift',
+        points: [
+          'You must wear the full CRS uniform on every shift, with no exceptions: a CRS-issued shirt and work pants.',
+          'CRS shirts must be clean, in good repair, and worn as the outer layer so the CRS logo is visible. In cold weather, wear CRS-approved outerwear or keep the CRS shirt visible.',
+          'Pants must be durable, full-length work pants in good condition. Shorts, sweatpants, leggings, and pants with holes or tears are not allowed.',
+          'Required PPE must be worn on every shift: hard hat, safety glasses, high-visibility vest or shirt, and safety-toe boots, plus hearing protection, gloves, and any other PPE the task, permit, or client site requires.',
+          'Inspect your PPE before every shift. Report damaged or missing items to your CRS lead right away, and do not start work until they are replaced.',
+          'If you arrive without your uniform or PPE, you will not be allowed to start work until you are in compliance. Repeated violations lead to discipline.',
+          'Uniforms and PPE issued by CRS remain CRS property and must be returned when your employment ends.',
+        ],
+      },
+      {
+        title: '3. BCSP Certification Program',
+        points: [
+          'CRS invests in professional safety credentials. Every employee who does not already hold a Board of Certified Safety Professionals (BCSP) certification is expected to make a genuine effort to earn one, such as the CHST, STSC, ASP, or CSP.',
+          'Prepare using the CRS study guide and practice tests in the CRS portal under Training, then Practice exams (/training/credentials). Your progress there shows CRS that you are actively working toward certification.',
+          'When you are consistently passing the CRS practice tests and feel ready, tell your CRS lead before you register for the exam.',
+          'CRS will reimburse your exam fee for the sitting at which you pass the BCSP exam. Submit your official BCSP pass result and your payment receipt to CRS to receive the reimbursement.',
+          'CRS does not reimburse failed attempts. Keep studying with the CRS guide and practice tests before scheduling another sitting.',
+          'Employees who already hold a BCSP certification must keep it current and tell CRS of any change in its status.',
+        ],
+      },
+      {
+        title: '4. General Policies',
+        points: [
+          'CRS is an equal opportunity employer and makes employment decisions without regard to race, color, religion, sex, national origin, age, disability, genetic information, veteran status, or any other legally protected characteristic.',
+          'Clock in and out for every shift and report your time accurately. Correct any missed punch with your CRS lead within 24 hours.',
+          'Report every injury, near miss, and unsafe condition to your CRS lead right away, and in writing before the end of your shift. You have the authority and the duty to stop work that presents imminent danger.',
+          'Employment with CRS is at will. This handbook is not a contract, and CRS may update it at any time. When it changes, you will be asked to read and agree to the new version.',
+        ],
+      },
+    ],
+    statement:
+      'I have read the CRS Employee Handbook, including the Code of Conduct, the uniform and PPE requirements for every shift, and the BCSP certification program, and I agree to follow it.',
+  },
+  {
     key: 'code-of-conduct',
     type: 'sign',
     section: 'policies',
