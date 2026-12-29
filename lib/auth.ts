@@ -1,7 +1,29 @@
 import { betterAuth } from 'better-auth'
+import { after } from 'next/server'
 import { pool } from '@/lib/db'
-import { isOwnerEmail } from '@/lib/owners'
-import { sendPasswordResetEmail } from '@/lib/auth-email'
+import { mail } from '@/lib/mail'
+
+const MAX_RESETS_PER_HOUR = 5
+
+async function sendReset(user: { id: string; email: string; name: string }, url: string) {
+  // The request that called this has already stored its own token, so it is included in the count.
+  const { rows } = await pool.query(
+    `SELECT count(*)::int AS n FROM verification WHERE identifier LIKE 'reset-password:%' AND value = $1 AND "createdAt" > now() - interval '1 hour'`,
+    [user.id],
+  )
+  if (rows[0].n > MAX_RESETS_PER_HOUR) return
+  await mail(
+    [user.email],
+    'Reset your CRS password',
+    [
+      `Hi ${user.name.split(' ')[0]},`,
+      'Use the link below to choose a new password. It works once, for one hour. Every device signed in to your account will be signed out.',
+      'If you did not ask for this, you can ignore this email. Your password has not changed.',
+    ],
+    { label: 'Choose a new password', url },
+    'CRS',
+  )
+}
 
 export const auth = betterAuth({
   database: pool,
@@ -15,24 +37,13 @@ export const auth = betterAuth({
   emailAndPassword: {
     enabled: true,
     autoSignIn: true,
-    resetPasswordTokenExpiresIn: 60 * 60,
     revokeSessionsOnPasswordReset: true,
-    sendResetPassword: async ({ user, url }) => {
-      await sendPasswordResetEmail({ to: user.email, name: user.name, url })
-    },
+    // Sent after the response, so its timing does not reveal which emails have accounts.
+    sendResetPassword: async ({ user, url }) => after(() => sendReset(user, url)),
   },
   user: {
     additionalFields: {
       role: { type: 'string', required: false, defaultValue: 'user', input: false },
-    },
-  },
-  databaseHooks: {
-    user: {
-      create: {
-        before: async (newUser) => ({
-          data: { ...newUser, role: isOwnerEmail(newUser.email) ? 'admin' : 'user' },
-        }),
-      },
     },
   },
   trustedOrigins: [

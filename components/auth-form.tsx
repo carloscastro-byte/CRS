@@ -81,12 +81,12 @@ export function AuthForm({ mode, redirectTo = '/training' }: { mode: 'sign-in' |
             <Input id="email" name="email" type="email" required autoComplete="email" />
           </div>
           <div className="flex flex-col gap-2">
-            <div className="flex items-center justify-between">
+            <div className="flex items-center justify-between gap-4">
               <Label htmlFor="password">Password</Label>
               {!isSignUp && (
                 <Link
-                  href="/forgot-password"
-                  className="text-xs text-muted-foreground underline underline-offset-4 hover:text-foreground">
+                  href={`/forgot-password${redirectTo !== '/training' ? `?next=${encodeURIComponent(redirectTo)}` : ''}`}
+                  className="text-sm text-foreground underline underline-offset-4">
                   Forgot password?
                 </Link>
               )}

@@ -1,152 +1,91 @@
+import Link from 'next/link'
 import { redirect } from 'next/navigation'
-import { Lock } from 'lucide-react'
-import { getSession } from '@/lib/auth'
-import { DOCUMENT_SLOTS, SIGNABLE_DOCS, STATUS_LABEL } from '@/lib/onboarding/config'
-import { computeProgress, isLocked, loadOnboarding } from '@/lib/onboarding/data'
-import { Header } from '@/components/header'
-import { Footer } from '@/components/footer'
-import { ProfileForm } from '@/components/onboarding/profile-form'
-import { SignDocumentCard } from '@/components/onboarding/sign-document-card'
-import { DocumentSlotCard } from '@/components/onboarding/document-slot-card'
-import { SubmitPacket } from '@/components/onboarding/submit-packet'
+import { ChevronRight } from 'lucide-react'
+import { Bar } from '@/components/onboarding/bar'
+import { ConsentForm } from '@/components/onboarding/hire-forms'
+import { Notice, Shell, Status } from '@/components/onboarding/shell'
+import { SignOutButton } from '@/components/training/sign-out-button'
+import { getHireAccess, getStaffAccess } from '@/lib/onboarding/access'
+import { SECTIONS, type SectionKey } from '@/lib/onboarding/catalog'
+import { itemsFor, listItems, personalFiles, progress } from '@/lib/onboarding/store'
 
-export const metadata = {
-  title: 'New Hire Onboarding',
-  description: 'Complete your Controlled Risk Services onboarding online.',
-  robots: { index: false, follow: false },
-}
+export const metadata = { title: 'Employee onboarding', robots: { index: false, follow: false } }
 
 export default async function OnboardingPage() {
-  const session = await getSession()
-  if (!session?.user) redirect('/sign-in?next=%2Fonboarding')
+  const access = await getHireAccess()
+  if (access.status === 'not-invited' && (await getStaffAccess()).status === 'ok') redirect('/onboarding/admin')
 
-  const data = await loadOnboarding(session.user.id)
-  const progress = computeProgress(data)
-  const status = data.profile?.status ?? 'in_progress'
-  const locked = isLocked(status)
-  const perDiem = data.profile?.perDiem ?? false
-  const signedBy = new Map(
-    data.signatures.map((s) => [s.docKey, { typedName: s.typedName, signedAt: s.signedAt.toISOString() }]),
-  )
-  const agreements = SIGNABLE_DOCS.filter((d) => d.group === 'agreement')
-  const training = SIGNABLE_DOCS.filter((d) => d.group === 'training')
-  const slots = DOCUMENT_SLOTS.filter((s) => !s.perDiemOnly || perDiem)
-  const pct = Math.round((progress.done / progress.total) * 100)
-  const needProfile = data.profile ? undefined : 'Save your profile first.'
+  if (access.status !== 'ok')
+    return (
+      <Shell eyebrow="EMPLOYEE PORTAL" title="CRS onboarding">
+        {access.status === 'not-configured' && <Notice title="Opening soon">The onboarding portal is not turned on yet.</Notice>}
+        {access.status === 'signed-out' && (
+          <Notice title="Sign in" signIn="/onboarding">
+            New hires: open the invitation link CRS sent you to create your account. If you already started, sign in to pick up where you left off.
+          </Notice>
+        )}
+        {access.status === 'not-invited' && (
+          <Notice title="Invitation needed" signOut>
+            You are signed in as {access.email}, which has no onboarding file. Open the invitation link CRS sent you, or ask CRS for a new one.
+          </Notice>
+        )}
+      </Shell>
+    )
+
+  const { hire, userId } = access
+  if (!hire.consent_at)
+    return (
+      <Shell eyebrow="EMPLOYEE PORTAL" title={`Welcome to CRS, ${hire.name.split(' ')[0]}`}>
+        <ConsentForm />
+      </Shell>
+    )
+
+  const [rows, personal] = await Promise.all([listItems(userId), personalFiles(userId)])
+  const items = itemsFor(new Set(personal.map((p) => p.item_key)), hire.per_diem)
+  const by = new Map(rows.map((r) => [r.item_key, r]))
+  const { done, total } = progress(items, rows)
 
   return (
-    <>
-      <Header />
-      <main className="mx-auto flex w-full max-w-4xl flex-col gap-12 px-4 pb-16 pt-28 lg:pt-32">
-        <header className="flex flex-col gap-4">
-          <span className="font-mono text-xs tracking-[0.3em] text-gold">NEW HIRE ONBOARDING</span>
-          <h1 className="font-serif text-3xl font-bold text-foreground text-balance md:text-4xl">
-            Welcome to Controlled Risk Services
-          </h1>
-          <p className="max-w-2xl text-sm leading-relaxed text-muted-foreground text-pretty">
-            Complete each step below, then submit your packet. Your progress is saved as you go.
-          </p>
-          <div className="flex flex-col gap-2 border border-border bg-card p-4">
-            <div className="flex items-center justify-between text-sm">
-              <span className="font-medium text-foreground">{STATUS_LABEL[status] ?? status}</span>
-              <span className="font-mono text-muted-foreground">
-                {progress.done} / {progress.total} steps
-              </span>
-            </div>
-            <div
-              className="h-2 w-full bg-muted"
-              role="progressbar"
-              aria-valuenow={pct}
-              aria-valuemin={0}
-              aria-valuemax={100}
-              aria-label="Onboarding progress"
-            >
-              <div className="h-full bg-gold" style={{ width: `${pct}%` }} />
-            </div>
-            {status === 'needs_changes' && data.profile?.reviewNote && (
-              <p className="text-sm leading-relaxed text-accent">HR note: {data.profile.reviewNote}</p>
-            )}
-          </div>
-        </header>
-
-        <Step n="Step 1" title="Your information">
-          <ProfileForm profile={data.profile} defaultName={session.user.name ?? ''} locked={locked} />
-        </Step>
-
-        <Step n="Step 2" title="Agreements and waiver" note="Sign the document waiver before uploading any files.">
-          {agreements.map((doc) => (
-            <SignDocumentCard
-              key={doc.key}
-              doc={doc}
-              signed={signedBy.get(doc.key) ?? null}
-              disabled={needProfile}
-              locked={locked}
-              highlight={doc.key === 'document_waiver' && !progress.waiverSigned}
-            />
-          ))}
-        </Step>
-
-        <Step n="Step 3" title="Tax forms and identification" note="Files are encrypted and visible only to you, HR, and admins.">
-          {slots.map((slot) => (
-            <DocumentSlotCard
-              key={slot.kind}
-              slot={slot}
-              required
-              locked={locked}
-              disabledReason={needProfile ?? (progress.waiverSigned ? undefined : 'Sign the document waiver first.')}
-              files={data.documents
-                .filter((d) => d.kind === slot.kind)
-                .map((d) => ({
-                  id: d.id,
-                  filename: d.filename,
-                  contentType: d.contentType,
-                  size: d.size,
-                  createdAt: d.createdAt.toISOString(),
-                }))}
-            />
-          ))}
-        </Step>
-
-        <Step n="Step 4" title="CRS training" note="Review each course, pass the knowledge check, and sign.">
-          {training.map((doc) => (
-            <SignDocumentCard
-              key={doc.key}
-              doc={doc}
-              signed={signedBy.get(doc.key) ?? null}
-              disabled={needProfile}
-              locked={locked}
-            />
-          ))}
-        </Step>
-
-        <Step n="Step 5" title="Submit your packet">
-          {locked ? (
-            <p className="flex items-center gap-2 text-sm text-muted-foreground">
-              <Lock className="h-4 w-4" aria-hidden="true" />
-              {status === 'approved' ? 'Your onboarding is approved.' : 'Your packet is with HR for review.'}
-            </p>
-          ) : (
-            <SubmitPacket ready={progress.complete} />
-          )}
-        </Step>
-      </main>
-      <Footer />
-    </>
-  )
-}
-
-function Step({ n, title, note, children }: { n: string; title: string; note?: string; children: React.ReactNode }) {
-  const id = `step-${n.replace(/\s/g, '-').toLowerCase()}`
-  return (
-    <section className="flex flex-col gap-4" aria-labelledby={id}>
-      <div className="flex flex-col gap-1 border-b border-border pb-3">
-        <span className="font-mono text-xs tracking-[0.2em] text-muted-foreground">{n.toUpperCase()}</span>
-        <h2 id={id} className="font-serif text-2xl font-bold text-foreground">
-          {title}
-        </h2>
-        {note && <p className="text-sm leading-relaxed text-muted-foreground">{note}</p>}
+    <Shell eyebrow="EMPLOYEE PORTAL" title={done === total ? 'Your onboarding is complete' : `Welcome to CRS, ${hire.name.split(' ')[0]}`}>
+      <div className="flex flex-col gap-3">
+        <p className="text-foreground">
+          {done === total
+            ? 'Everything required is in. CRS will review it and contact you if anything needs a fix.'
+            : `${done} of ${total} required items done. Your progress is saved, so you can stop and come back.`}
+        </p>
+        <Bar value={done} max={total} label="Onboarding progress" />
       </div>
-      <div className="flex flex-col gap-4">{children}</div>
-    </section>
+      {(Object.keys(SECTIONS) as SectionKey[]).map((s) => (
+        <section key={s} className="flex flex-col gap-3">
+          <h2 className="font-serif text-xl font-bold text-foreground">{SECTIONS[s]}</h2>
+          <ul className="flex flex-col divide-y divide-border border border-border bg-card">
+            {items
+              .filter((i) => i.section === s)
+              .map((i) => {
+                const row = by.get(i.key)
+                return (
+                  <li key={i.key}>
+                    <Link href={`/onboarding/step/${i.key}`} className="flex min-h-16 items-center gap-4 p-4 hover:bg-secondary focus-visible:outline-2 focus-visible:outline-gold">
+                      <span className="flex min-w-0 flex-1 flex-col gap-0.5">
+                        <span className="font-medium text-foreground">
+                          {i.title}
+                          {i.optional && <span className="font-normal text-muted-foreground"> (optional)</span>}
+                        </span>
+                        <span className="text-sm text-muted-foreground">{row?.status === 'returned' && row.note ? `CRS: ${row.note}` : i.summary}</span>
+                      </span>
+                      <Status value={row?.status} />
+                      <ChevronRight className="h-4 w-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+                    </Link>
+                  </li>
+                )
+              })}
+          </ul>
+        </section>
+      ))}
+      <div className="flex flex-wrap items-center justify-between gap-4 text-sm text-muted-foreground">
+        <span>Signed in as {access.email}</span>
+        <SignOutButton />
+      </div>
+    </Shell>
   )
 }

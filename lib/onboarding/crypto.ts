@@ -1,40 +1,49 @@
-import 'server-only'
-import { createCipheriv, createDecipheriv, hkdfSync, randomBytes } from 'node:crypto'
-import { get } from '@vercel/blob'
+import { createCipheriv, createDecipheriv, createHash, hkdfSync, randomBytes, timingSafeEqual } from 'node:crypto'
 
-const ALGORITHM = 'aes-256-gcm'
-const TAG_BYTES = 16
-
-let cachedKey: Buffer | null = null
-
-// The file key is derived from BETTER_AUTH_SECRET with a purpose-specific label, so it never
-// equals the session-signing key. Rotating BETTER_AUTH_SECRET makes existing files unreadable.
-function fileKey() {
-  if (cachedKey) return cachedKey
-  const secret = process.env.BETTER_AUTH_SECRET
-  if (!secret || secret.length < 32) throw new Error('Onboarding encryption key is not configured')
-  cachedKey = Buffer.from(hkdfSync('sha256', secret, 'crs-onboarding', 'onboarding-files-v1', 32))
-  return cachedKey
+/**
+ * Newest key first. The derived key uses its own label, so it never equals the session-signing key.
+ * Changing BETTER_AUTH_SECRET (or removing ONBOARDING_ENCRYPTION_KEY once used) makes stored files unreadable.
+ */
+function keys() {
+  const list: Buffer[] = []
+  const own = Buffer.from(process.env.ONBOARDING_ENCRYPTION_KEY ?? '', 'base64')
+  if (own.length === 32) list.push(own)
+  const secret = process.env.BETTER_AUTH_SECRET ?? ''
+  if (secret.length >= 32) list.push(Buffer.from(hkdfSync('sha256', secret, 'crs-onboarding', 'onboarding-portal-v2', 32)))
+  return list
 }
 
-export function encryptFile(plain: Buffer, pathname: string) {
+export const encryptionReady = () => keys().length > 0
+
+/** AES-256-GCM. `context` ties the ciphertext to one record, so rows cannot be swapped. */
+export function encrypt(data: Uint8Array, context: string) {
+  const [key] = keys()
+  if (!key) throw new Error('No onboarding encryption key is configured')
   const iv = randomBytes(12)
-  const cipher = createCipheriv(ALGORITHM, fileKey(), iv)
-  cipher.setAAD(Buffer.from(pathname))
-  const body = Buffer.concat([cipher.update(plain), cipher.final(), cipher.getAuthTag()])
-  return { body, iv: iv.toString('base64') }
+  const c = createCipheriv('aes-256-gcm', key, iv)
+  c.setAAD(Buffer.from(context))
+  const body = Buffer.concat([c.update(data), c.final()])
+  return Buffer.concat([iv, c.getAuthTag(), body])
 }
 
-export function decryptFile(sealed: Buffer, iv: string, pathname: string) {
-  const decipher = createDecipheriv(ALGORITHM, fileKey(), Buffer.from(iv, 'base64'))
-  decipher.setAAD(Buffer.from(pathname))
-  decipher.setAuthTag(sealed.subarray(sealed.length - TAG_BYTES))
-  return Buffer.concat([decipher.update(sealed.subarray(0, sealed.length - TAG_BYTES)), decipher.final()])
+export function decrypt(blob: Buffer, context: string) {
+  let error: unknown = new Error('No onboarding encryption key is configured')
+  for (const key of keys()) {
+    try {
+      const d = createDecipheriv('aes-256-gcm', key, blob.subarray(0, 12))
+      d.setAAD(Buffer.from(context))
+      d.setAuthTag(blob.subarray(12, 28))
+      return Buffer.concat([d.update(blob.subarray(28)), d.final()])
+    } catch (e) {
+      error = e
+    }
+  }
+  throw error
 }
 
-export async function readStoredFile(doc: { pathname: string; iv: string | null }) {
-  const result = await get(doc.pathname, { access: 'private' })
-  if (!result || result.statusCode !== 200) return null
-  const raw = Buffer.from(await new Response(result.stream).arrayBuffer())
-  return doc.iv ? decryptFile(raw, doc.iv, doc.pathname) : raw
+export const sha256 = (data: Uint8Array | string) => createHash('sha256').update(data).digest('hex')
+export const newToken = () => randomBytes(32).toString('base64url')
+
+export function safeEqual(a: string, b: string) {
+  return timingSafeEqual(Buffer.from(sha256(a)), Buffer.from(sha256(b)))
 }

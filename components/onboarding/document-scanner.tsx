@@ -18,6 +18,7 @@ const PAGE_RATIO = 8.5 / 11
 
 export function DocumentScanner({ open, onOpenChange, title, shape, onCapture }: Props) {
   const videoRef = useRef<HTMLVideoElement>(null)
+  const guideRef = useRef<HTMLDivElement>(null)
   const streamRef = useRef<MediaStream | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [preview, setPreview] = useState<{ url: string; blob: Blob } | null>(null)
@@ -31,7 +32,7 @@ export function DocumentScanner({ open, onOpenChange, title, shape, onCapture }:
   const start = useCallback(async () => {
     setError(null)
     if (!navigator.mediaDevices?.getUserMedia) {
-      setError('This browser cannot open the camera. Use "Take photo / upload" instead.')
+      setError('This browser cannot open the camera. Use "Choose a file" instead.')
       return
     }
     try {
@@ -45,7 +46,7 @@ export function DocumentScanner({ open, onOpenChange, title, shape, onCapture }:
         await videoRef.current.play().catch(() => {})
       }
     } catch {
-      setError('Camera access was blocked. Allow camera permission, or use "Take photo / upload" instead.')
+      setError('Camera access was blocked. Allow camera permission, or use "Choose a file" instead.')
     }
   }, [])
 
@@ -66,13 +67,13 @@ export function DocumentScanner({ open, onOpenChange, title, shape, onCapture }:
     if (!video || !video.videoWidth) return
     const vw = video.videoWidth
     const vh = video.videoHeight
-    // Crop to the on-screen guide frame (85% of the shorter fitting dimension).
-    let cw = vw * 0.85
-    let ch = cw / ratio
-    if (ch > vh * 0.85) {
-      ch = vh * 0.85
-      cw = ch * ratio
-    }
+    // Save what the guide frame shows, plus a small margin. The video is drawn with object-cover.
+    const box = video.getBoundingClientRect()
+    const frame = guideRef.current?.getBoundingClientRect()
+    if (!frame) return
+    const zoom = Math.max(box.width / vw, box.height / vh)
+    const cw = Math.min(vw, (frame.width * 1.06) / zoom)
+    const ch = Math.min(vh, (frame.height * 1.06) / zoom)
     const sx = (vw - cw) / 2
     const sy = (vh - ch) / 2
     const scale = Math.min(1, 1800 / Math.max(cw, ch))
@@ -119,7 +120,7 @@ export function DocumentScanner({ open, onOpenChange, title, shape, onCapture }:
           </DialogDescription>
         </DialogHeader>
 
-        <div className="relative flex aspect-video w-full items-center justify-center overflow-hidden bg-background">
+        <div className={`relative flex ${shape === 'card' ? 'aspect-[4/3]' : 'mx-auto aspect-[3/4] max-h-[60svh]'} w-full items-center justify-center overflow-hidden bg-background`}>
           {preview ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={preview.url} alt={`Scanned ${title}`} className="max-h-full max-w-full object-contain" />
@@ -127,13 +128,10 @@ export function DocumentScanner({ open, onOpenChange, title, shape, onCapture }:
             <>
               <video ref={videoRef} playsInline muted className="h-full w-full object-cover" />
               <div
+                ref={guideRef}
                 aria-hidden="true"
                 className="pointer-events-none absolute border-2 border-gold shadow-[0_0_0_9999px_rgba(10,22,40,0.55)]"
-                style={
-                  ratio > 16 / 9
-                    ? { width: '85%', aspectRatio: String(ratio) }
-                    : { height: '85%', aspectRatio: String(ratio) }
-                }
+                style={{ width: '88%', aspectRatio: String(ratio) }}
               />
             </>
           )}

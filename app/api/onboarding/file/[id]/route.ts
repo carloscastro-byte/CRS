@@ -1,44 +1,20 @@
-import { eq } from 'drizzle-orm'
-import { type NextRequest, NextResponse } from 'next/server'
-import { auth } from '@/lib/auth'
-import { getUserRole } from '@/lib/admin'
-import { db } from '@/lib/db'
-import { onboardingDocuments } from '@/lib/db/schema'
-import { isReviewerRole } from '@/lib/onboarding/access'
-import { readStoredFile } from '@/lib/onboarding/crypto'
+import { clientIp, fail, fileResponse, getHireAccess, getStaffAccess } from '@/lib/onboarding/access'
+import { audit, getFileMeta, readFile } from '@/lib/onboarding/store'
 
-export async function GET(request: NextRequest, { params }: { params: Promise<{ id: string }> }) {
-  try {
-    const session = await auth.api.getSession({ headers: request.headers })
-    if (!session?.user) return new NextResponse('Unauthorized', { status: 401 })
+export async function GET(req: Request, { params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params
+  const staff = await getStaffAccess()
+  const hire = staff.status === 'ok' ? null : await getHireAccess()
+  if (staff.status !== 'ok' && hire?.status !== 'ok') return fail('Sign in to open this file.', 401)
 
-    const id = Number((await params).id)
-    if (!Number.isInteger(id) || id <= 0) return new NextResponse('Not found', { status: 404 })
+  const meta = await getFileMeta(id)
+  const allowed = meta && (staff.status === 'ok' || meta.scope === 'library' || (hire?.status === 'ok' && meta.user_id === hire.userId))
+  if (!allowed) return fail('File not found.', 404)
 
-    const [doc] = await db.select().from(onboardingDocuments).where(eq(onboardingDocuments.id, id)).limit(1)
-    if (!doc) return new NextResponse('Not found', { status: 404 })
-
-    const isOwner = doc.userId === session.user.id
-    if (!isOwner && !isReviewerRole(await getUserRole(session.user.id))) {
-      return new NextResponse('Not found', { status: 404 })
-    }
-
-    const file = await readStoredFile(doc)
-    if (!file) return new NextResponse('Not found', { status: 404 })
-
-    const inline = request.nextUrl.searchParams.get('download') !== '1' && doc.contentType.startsWith('image/')
-    const safeName = doc.filename.replace(/["\\\r\n]/g, '_')
-    return new NextResponse(new Uint8Array(file), {
-      headers: {
-        'Content-Type': doc.contentType,
-        'Content-Length': String(file.length),
-        'Content-Disposition': `${inline ? 'inline' : 'attachment'}; filename="${safeName}"`,
-        'X-Content-Type-Options': 'nosniff',
-        'Cache-Control': 'private, no-store',
-      },
-    })
-  } catch (error) {
-    console.error('Onboarding file error:', error)
-    return new NextResponse('Failed to load file', { status: 500 })
-  }
+  const data = await readFile(id)
+  if (!data) return fail('File not found.', 404)
+  const download = new URL(req.url).searchParams.has('download')
+  if (staff.status === 'ok' && meta.scope === 'hire')
+    await audit(staff.email, download ? 'file.download' : 'file.view', meta.user_id, meta.filename, clientIp(req.headers))
+  return fileResponse(data, meta.mime, meta.filename, download)
 }

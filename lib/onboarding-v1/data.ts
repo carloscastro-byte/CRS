@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto'
 import { asc, eq } from 'drizzle-orm'
 import { db } from '@/lib/db'
 import { onboardingDocuments, onboardingProfiles, onboardingSignatures } from '@/lib/db/schema'
-import { requiredSlots, SIGNABLE_DOCS, type SignableDoc } from '@/lib/onboarding/config'
+import { requiredSlots, SIGNABLE_DOCS, type SignableDoc } from '@/lib/onboarding-v1/config'
 
 export function hashDoc(doc: SignableDoc) {
   return createHash('sha256')
