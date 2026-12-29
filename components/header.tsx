@@ -6,6 +6,7 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { motion, AnimatePresence } from "framer-motion"
 import { Menu, X, Star } from "lucide-react"
+import { SHOW_TEAM } from "@/lib/team-data"
 
 const navigation = [
   { name: "HOME", href: "/" },
@@ -15,7 +16,7 @@ const navigation = [
   { name: "ABOUT", href: "/about" },
   { name: "CONTACT", href: "/contact" },
   { name: "EMPLOYEE PORTAL", href: "/onboarding", highlight: true },
-]
+].filter((item) => SHOW_TEAM || item.href !== "/team")
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false)

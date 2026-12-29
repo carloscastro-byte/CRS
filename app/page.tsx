@@ -19,7 +19,7 @@ import {
 } from "lucide-react"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { homepageTeam, type TeamProfile } from "@/lib/team-data"
+import { homepageTeam, SHOW_TEAM, type TeamProfile } from "@/lib/team-data"
 import { IntroVideo } from "@/components/intro-video"
 
 const services = [
@@ -217,13 +217,15 @@ export default function HomePage() {
                     VIEW SERVICES
                     <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                   </Link>
-                  <Link
-                    href="/team"
-                    className="group inline-flex items-center gap-3 px-8 py-4 border-2 border-[#1e3a5f] text-[#f0f4f8] text-sm font-semibold tracking-wider hover:border-[#3b82f6] hover:bg-[#0f2140] transition-all"
-                  >
-                    MEET OUR TEAM
-                    <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
-                  </Link>
+                  {SHOW_TEAM && (
+                    <Link
+                      href="/team"
+                      className="group inline-flex items-center gap-3 px-8 py-4 border-2 border-[#1e3a5f] text-[#f0f4f8] text-sm font-semibold tracking-wider hover:border-[#3b82f6] hover:bg-[#0f2140] transition-all"
+                    >
+                      MEET OUR TEAM
+                      <ArrowUpRight className="w-4 h-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    </Link>
+                  )}
                 </motion.div>
                 
                 {/* Locations */}
@@ -540,6 +542,7 @@ src="/about-team-site.png"
         </section>
 
         {/* Team Preview */}
+        {SHOW_TEAM && (
         <section className="py-24 bg-[#0f2140] border-y border-[#1e3a5f]">
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <motion.div
@@ -596,6 +599,7 @@ src="/about-team-site.png"
             </motion.div>
           </div>
         </section>
+        )}
 
         {/* CTA Section */}
         <section className="py-24 relative overflow-hidden">

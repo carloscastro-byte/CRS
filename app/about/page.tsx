@@ -9,6 +9,7 @@ import { Footer } from "@/components/footer"
 import { CompanyData } from "@/components/company-data"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
+import { SHOW_TEAM } from "@/lib/team-data"
 
 const values = [
   {
@@ -286,15 +287,17 @@ src="/about-team-site.png"
                 Ready to Work With Us?
               </h2>
               <p className="text-muted-foreground text-lg mb-8">
-                Meet our team and discover how CRS can support your next project with expert safety solutions.
+                {SHOW_TEAM ? "Meet our team and discover" : "Discover"} how CRS can support your next project with expert safety solutions.
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
-                  <Link href="/team">
-                    Meet Our Team
-                    <ArrowRight className="ml-2 w-5 h-5" />
-                  </Link>
-                </Button>
+                {SHOW_TEAM && (
+                  <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
+                    <Link href="/team">
+                      Meet Our Team
+                      <ArrowRight className="ml-2 w-5 h-5" />
+                    </Link>
+                  </Button>
+                )}
                 <Button asChild size="lg" variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground">
                   <Link href="/contact">Contact Us</Link>
                 </Button>
