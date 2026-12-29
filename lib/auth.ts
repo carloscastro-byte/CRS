@@ -1,6 +1,7 @@
 import { betterAuth } from 'better-auth'
 import { pool } from '@/lib/db'
 import { isOwnerEmail } from '@/lib/owners'
+import { sendPasswordResetEmail } from '@/lib/auth-email'
 
 export const auth = betterAuth({
   database: pool,
@@ -14,6 +15,11 @@ export const auth = betterAuth({
   emailAndPassword: {
     enabled: true,
     autoSignIn: true,
+    resetPasswordTokenExpiresIn: 60 * 60,
+    revokeSessionsOnPasswordReset: true,
+    sendResetPassword: async ({ user, url }) => {
+      await sendPasswordResetEmail({ to: user.email, name: user.name, url })
+    },
   },
   user: {
     additionalFields: {
