@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { ActionButton, DocUpload, InviteForm, PackUpload } from '@/components/onboarding/staff-forms'
+import { ActionButton, DocOfficial, DocUpload, InviteForm, PackUpload } from '@/components/onboarding/staff-forms'
 import { StaffGate } from '@/components/onboarding/staff-gate'
 import { Shell } from '@/components/onboarding/shell'
 import { Button } from '@/components/ui/button'
@@ -137,7 +137,10 @@ export default async function OnboardingAdmin({ searchParams }: { searchParams: 
                         <span className="text-foreground">Not loaded</span>
                       )}
                     </span>
-                    <DocUpload docKey={d.key} label={f ? 'Replace' : 'Upload PDF'} />
+                    <span className="flex flex-wrap items-start gap-2">
+                      {d.source && <DocOfficial docKey={d.key} label={f ? 'Get latest from IRS' : 'Load from IRS'} />}
+                      <DocUpload docKey={d.key} label={f ? 'Replace' : 'Upload PDF'} />
+                    </span>
                   </li>
                 )
               })}

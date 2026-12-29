@@ -3,9 +3,11 @@
 
 import { TRAINING_COURSES, type QuizQuestion, type TrainingModule } from './training'
 
-export type SignField = { label?: string; hidden?: boolean; preset?: boolean; required?: boolean; sensitive?: boolean; type?: 'date' | 'text' }
+export type SignField = { label?: string; hidden?: boolean; preset?: boolean; required?: boolean; sensitive?: boolean; type?: 'date' | 'text'; format?: 'ssn' }
 
-export type LibraryDoc = { key: string; title: string }
+export type Box = { page: number; x: number; y: number; width: number; height: number }
+
+export type LibraryDoc = { key: string; title: string; source?: string }
 
 type Base = { key: string; title: string; section: SectionKey; summary: string; optional?: boolean; perDiemOnly?: boolean }
 
@@ -24,6 +26,12 @@ export type SignItem = Base & {
   /** Exactly one box in each group has to be checked. */
   chooseOne?: { label: string; fields: string[]; optional?: boolean }[]
   fields?: Record<string, SignField>
+  /** Only form fields whose names start with one of these are shown. */
+  show?: string[]
+  /** Boxes the portal adds to forms that have no fillable signature or date. */
+  boxes?: Record<string, Box>
+  /** Official copy an admin can load with one click. */
+  source?: string
 }
 
 export type UploadItem = Base & {
@@ -57,6 +65,9 @@ export const SECTIONS = {
   courses: 'Courses and knowledge checks',
 } as const
 export type SectionKey = keyof typeof SECTIONS
+
+const W4_SOURCE = 'https://www.irs.gov/pub/irs-pdf/fw4.pdf'
+const W4 = 'topmostSubform[0].Page1[0].'
 
 const ACK = { name: ['full_name'], signature: ['signature'], date: ['date'], project: ['project'] }
 
@@ -233,21 +244,45 @@ export const ITEMS: Item[] = [
   },
   {
     key: 'w4',
-    type: 'upload',
+    type: 'sign',
     section: 'uploads',
+    doc: 'w4',
+    source: W4_SOURCE,
     title: 'Form W-4',
-    summary: 'Your federal tax withholding form.',
-    maxFiles: 2,
-    steps: [
-      'Open the current Form W-4 from the IRS.',
-      'Complete Step 1 and sign and date Step 5. Steps 2 to 4 apply only if they fit your situation.',
-      'Leave the "Employers Only" section blank.',
-      'Upload the signed form as a PDF or a clear photo. CRS cannot give tax advice.',
-    ],
+    summary: 'Fill in and sign the official IRS withholding form. Steps 2 to 4 only if they apply to you.',
+    statement: 'Under penalties of perjury, I declare that this certificate, to the best of my knowledge and belief, is true, correct, and complete.',
     links: [
-      { label: 'Form W-4 (IRS)', href: 'https://www.irs.gov/pub/irs-pdf/fw4.pdf' },
       { label: 'IRS withholding estimator', href: 'https://www.irs.gov/w4app' },
+      { label: 'Form W-4 on irs.gov', href: W4_SOURCE },
     ],
+    show: ['topmostSubform[0].Page1[0].'],
+    auto: { signature: ['employee_signature'], date: ['employee_date'] },
+    boxes: {
+      employee_signature: { page: 0, x: 98, y: 92, width: 355, height: 20 },
+      employee_date: { page: 0, x: 462, y: 92, width: 114, height: 20 },
+    },
+    chooseOne: [{ label: 'Step 1(c): Filing status', fields: [`${W4}c1_1[0]`, `${W4}c1_1[1]`, `${W4}c1_1[2]`] }],
+    fields: {
+      [`${W4}Step1a[0].f1_01[0]`]: { label: 'Step 1(a): First name and middle initial', required: true },
+      [`${W4}Step1a[0].f1_02[0]`]: { label: 'Step 1(a): Last name', required: true },
+      [`${W4}Step1a[0].f1_03[0]`]: { label: 'Step 1(a): Address', required: true },
+      [`${W4}Step1a[0].f1_04[0]`]: { label: 'Step 1(a): City or town, state, and ZIP code', required: true },
+      [`${W4}f1_05[0]`]: { label: 'Step 1(b): Social Security number', required: true, sensitive: true, format: 'ssn' },
+      [`${W4}c1_1[0]`]: { label: 'Single or Married filing separately' },
+      [`${W4}c1_1[1]`]: { label: 'Married filing jointly or Qualifying surviving spouse' },
+      [`${W4}c1_1[2]`]: { label: 'Head of household (only if you are unmarried and pay more than half the costs of keeping up a home for yourself and a qualifying individual)' },
+      [`${W4}c1_2[0]`]: { label: 'Step 2(c): There are only two jobs total (you and your spouse, if married filing jointly). Do the same on the W-4 for the other job.' },
+      [`${W4}Step3_ReadOrder[0].f1_06[0]`]: { label: 'Step 3(a): Qualifying children under age 17, times $2,300 ($)' },
+      [`${W4}f1_07[0]`]: { label: 'Step 3(b): Other dependents, times $500 ($)' },
+      [`${W4}f1_08[0]`]: { label: 'Step 3: Total credits, 3(a) plus 3(b) ($)' },
+      [`${W4}f1_09[0]`]: { label: 'Step 4(a): Other income not from jobs ($)' },
+      [`${W4}f1_10[0]`]: { label: 'Step 4(b): Deductions from the worksheet on page 7 ($)' },
+      [`${W4}f1_11[0]`]: { label: 'Step 4(c): Extra withholding each pay period ($)' },
+      [`${W4}c1_3[0]`]: { label: 'Exempt: I claim exemption from withholding for 2027 and meet both conditions on page 3' },
+      [`${W4}f1_12[0]`]: { hidden: true },
+      [`${W4}f1_13[0]`]: { hidden: true },
+      [`${W4}f1_14[0]`]: { hidden: true },
+    },
   },
   {
     key: 'identity-documents',
@@ -273,16 +308,6 @@ export const ITEMS: Item[] = [
     summary: 'Shows the account on your direct deposit form.',
     maxFiles: 2,
     steps: ['Upload a voided check or a direct deposit letter from your bank showing the routing and account numbers.'],
-  },
-  {
-    key: 'w2',
-    type: 'upload',
-    section: 'uploads',
-    optional: true,
-    title: 'Prior Form W-2',
-    summary: 'Only if CRS asks you for it.',
-    maxFiles: 4,
-    steps: ['Upload a W-2 from a previous employer only if CRS asked for it. It is not needed to start work.'],
   },
   {
     key: 'per-diem-residence',
@@ -395,7 +420,7 @@ export const LIBRARY: LibraryDoc[] = ITEMS.flatMap((i) => {
         { key: i.deck, title: `${i.title} (slides)` },
         { key: i.doc, title: `${i.title} (acknowledgment)` },
       ]
-    : [{ key: i.doc, title: i.title }]
+    : [{ key: i.doc, title: i.title, source: i.source }]
 })
 
 export const PERSONAL_KEYS = ITEMS.filter((i) => i.type === 'sign' && i.personal).map((i) => i.key)

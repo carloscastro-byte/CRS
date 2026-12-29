@@ -10,9 +10,16 @@ function tooltip(f: PDFTextField | PDFCheckBox) {
 }
 
 /** Opens the document for filling. Locked PDFs (the safety manual) return null and are never altered. */
-async function open(data: Uint8Array) {
+async function open(data: Uint8Array, item?: SignItem) {
   const pdf = await PDFDocument.load(data, { ignoreEncryption: true })
-  return pdf.isEncrypted ? null : pdf
+  if (pdf.isEncrypted) return null
+  const form = pdf.getForm()
+  for (const [name, b] of Object.entries(item?.boxes ?? {})) {
+    const page = pdf.getPage(b.page)
+    if (form.getFieldMaybe(name) || !page) continue
+    form.createTextField(name).addToPage(page, { x: b.x, y: b.y, width: b.width, height: b.height, borderWidth: 0 })
+  }
+  return pdf
 }
 
 export async function pdfInfo(data: Uint8Array) {
@@ -21,7 +28,7 @@ export async function pdfInfo(data: Uint8Array) {
 }
 
 export async function formFields(data: Uint8Array, item: SignItem): Promise<FormField[]> {
-  const pdf = await open(data)
+  const pdf = await open(data, item)
   if (!pdf) return []
   const auto = new Set(Object.values(item.auto ?? {}).flat())
   const grouped = new Set((item.chooseOne ?? []).flatMap((g) => g.fields))
@@ -33,6 +40,7 @@ export async function formFields(data: Uint8Array, item: SignItem): Promise<Form
       const name = f.getName()
       const o = item.fields?.[name] ?? {}
       if (auto.has(name) || o.hidden || o.preset) return []
+      if (item.show && !item.show.some((p) => name.startsWith(p))) return []
       const kind = f instanceof PDFCheckBox ? 'check' : 'text'
       return [
         {
@@ -64,6 +72,8 @@ export function validate(fields: FormField[], item: SignItem, values: SignValues
   }
   const digits = (k: string) => String(values[k] ?? '').replace(/\D/g, '')
   if ('ssn' in values && digits('ssn').length !== 9) return 'Social Security number must be 9 digits.'
+  for (const [k, o] of Object.entries(item.fields ?? {}))
+    if (o.format === 'ssn' && String(values[k] ?? '').trim() && digits(k).length !== 9) return `${o.label ?? 'Social Security number'} must be 9 digits.`
   for (const k of ['dd1_routing', 'dd2_routing'])
     if (String(values[k] ?? '').trim() && !validRouting(digits(k))) return 'That routing number is not valid. Check the 9 digits on your check.'
   return null
@@ -118,7 +128,7 @@ function wrapText(text: string, size: number, font: PDFFont, width: number) {
 const clean = (s: string) => s.replace(/[\u2018\u2019]/g, "'").replace(/[\u201C\u201D]/g, '"').replace(/[^\x20-\x7E\u00A0-\u00FF]/g, '?')
 
 export async function signPdf(data: Uint8Array, item: SignItem, fields: FormField[], values: SignValues, ev: Evidence) {
-  const source = await open(data)
+  const source = await open(data, item)
   const pdf = source ?? (await PDFDocument.create())
   const body = await pdf.embedFont(StandardFonts.Helvetica)
   const day = ev.signedAt.toLocaleDateString('en-US', { timeZone: 'America/Chicago', year: 'numeric', month: '2-digit', day: '2-digit' })
