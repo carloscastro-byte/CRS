@@ -93,20 +93,6 @@ export function Header() {
             })}
           </div>
 
-          {/* CTA Button */}
-          <div className="hidden lg:flex items-center gap-4">
-            <Link
-              href="/contact"
-              className="group relative px-6 py-2.5 bg-[#c41e3a] text-white text-xs font-semibold tracking-wider hover:bg-[#a01830] transition-all overflow-hidden"
-            >
-              <span className="relative z-10 flex items-center gap-2">
-                <Star className="w-3 h-3 fill-[#d4a955] text-[#d4a955]" />
-                GET STARTED
-                <Star className="w-3 h-3 fill-[#d4a955] text-[#d4a955]" />
-              </span>
-            </Link>
-          </div>
-
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
@@ -154,21 +140,6 @@ export function Header() {
                   </motion.div>
                 )
               })}
-              <motion.div
-                initial={{ opacity: 0, x: -20 }}
-                animate={{ opacity: 1, x: 0 }}
-                transition={{ delay: navigation.length * 0.05 }}
-                className="pt-6"
-              >
-                <Link
-                  href="/contact"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  className="inline-flex items-center gap-2 px-6 py-3 bg-[#c41e3a] text-white text-xs font-semibold tracking-wider"
-                >
-                  <Star className="w-3 h-3 fill-[#d4a955] text-[#d4a955]" />
-                  GET STARTED
-                </Link>
-              </motion.div>
             </div>
           </motion.div>
         )}
