@@ -71,6 +71,34 @@ export default async function TrainingPage() {
           </div>
         </section>
 
+        <section aria-labelledby="consultant-course-heading" className="flex flex-col gap-4 border border-border bg-card p-6">
+          <div className="flex flex-col gap-1">
+            <span className="font-mono text-xs tracking-[0.3em] text-gold">CONSULTANT TRAINING · EXPERT</span>
+            <h2 id="consultant-course-heading" className="font-serif text-2xl font-bold text-foreground text-balance">
+              Lift Station Construction and Supervision
+            </h2>
+            <p className="text-sm leading-relaxed text-muted-foreground">
+              12 modules covering how lift stations work and every phase of the build: deep excavation and shoring, caisson and open-cut wet wells,
+              bypass pumping, confined space, force mains, electrical, critical lifts, startup, and closeout. New hires complete it in onboarding with a
+              25-question quiz (84% to pass) and a signed record.
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-3">
+            <Button asChild className="h-12">
+              <Link href="/onboarding">Take the course in onboarding</Link>
+            </Button>
+            {session?.user ? (
+              <Button asChild variant="outline" className="h-12 bg-transparent">
+                <a href="/api/training/lift-station-deck">Download PowerPoint</a>
+              </Button>
+            ) : (
+              <Button asChild variant="outline" className="h-12 bg-transparent">
+                <Link href="/sign-in">Sign in to download slides</Link>
+              </Button>
+            )}
+          </div>
+        </section>
+
         <div className="h-px w-full bg-border" aria-hidden="true" />
 
         {session?.user ? <TrainingRecords /> : <SignInPrompt />}

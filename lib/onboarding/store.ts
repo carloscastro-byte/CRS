@@ -36,6 +36,7 @@ CREATE TABLE IF NOT EXISTS onboarding_settings (key text PRIMARY KEY, value byte
 ALTER TABLE onboarding_invites ADD COLUMN IF NOT EXISTS per_diem boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS start_date date;
 ALTER TABLE onboarding_hires ADD COLUMN IF NOT EXISTS per_diem boolean NOT NULL DEFAULT false, ADD COLUMN IF NOT EXISTS start_date date,
   ADD COLUMN IF NOT EXISTS notified_at timestamptz;
+ALTER TABLE onboarding_items ADD COLUMN IF NOT EXISTS quiz_correct integer, ADD COLUMN IF NOT EXISTS quiz_total integer;
 `
 
 let ready: Promise<unknown> | null = null
@@ -87,6 +88,8 @@ export type ItemRow = {
   note: string | null
   viewed: Record<string, number[]>
   completed_at: Date | null
+  quiz_correct: number | null
+  quiz_total: number | null
 }
 export type FileMeta = {
   id: string

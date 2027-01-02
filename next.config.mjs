@@ -6,6 +6,9 @@ const nextConfig = {
   images: {
     unoptimized: true,
   },
+  outputFileTracingIncludes: {
+    '/api/training/lift-station-deck': ['./private/training/**'],
+  },
   async headers() {
     return [
       ...['/onboarding/:path*', '/api/onboarding/:path*', '/api/onboarding-v1/:path*', '/admin/onboarding'].map((source) => ({
