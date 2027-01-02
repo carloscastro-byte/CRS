@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { ActionButton, DocOfficial, DocUpload, InviteForm, ManualForm, PackUpload } from '@/components/onboarding/staff-forms'
 import { listManuals } from '@/lib/onboarding/manuals'
 import { StaffGate } from '@/components/onboarding/staff-gate'
+import { TrainingTracker } from '@/components/onboarding/training-tracker'
 import { Shell } from '@/components/onboarding/shell'
 import { Button } from '@/components/ui/button'
 import { SignOutButton } from '@/components/training/sign-out-button'
@@ -72,6 +73,8 @@ export default async function OnboardingAdmin({ searchParams }: { searchParams: 
           </ul>
         )}
       </section>
+
+      {hires.length > 0 && <TrainingTracker hires={hires} rows={rows} />}
 
       {earlier > 0 && (
         <Link href="/admin/onboarding" className="self-start text-sm text-foreground underline underline-offset-4">

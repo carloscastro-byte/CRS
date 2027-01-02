@@ -305,6 +305,359 @@ export const TRAINING_COURSES: TrainingCourse[] = [
     passMin: 17,
   },
   {
+    slug: 'lift-station-supervision',
+    title: 'Lift Station Construction and Supervision (Expert)',
+    summary:
+      'Expert course for CRS consultants: how a sewer lift station works and how to supervise every phase of the build, from excavation and wet well installation to bypass pumping, startup, and closeout.',
+    modules: [
+      {
+        title: 'How a Lift Station Works',
+        points: [
+          'Gravity sewers flow downhill. When the terrain or the depth of the line makes gravity flow impractical, a lift station collects the wastewater in a wet well and pumps it through a pressurized force main to a higher manhole or to the treatment plant.',
+          'Level controls (floats, a submersible pressure transducer, or an ultrasonic/radar sensor) measure the wet well level. At the pump-on level the lead pump starts, at the pump-off level it stops, and if inflow keeps rising the lag pump starts. A high-level alarm warns of an impending overflow.',
+          'Stations alternate the lead pump after every cycle so run hours and wear stay even across pumps.',
+          'Stations are designed for firm pumping capacity: peak flow must be handled with the largest pump out of service. In Texas, lift station design is governed by TCEQ 30 TAC Chapter 217, and City of Houston projects also follow the City’s design and construction standards.',
+          'A lift station failure means a sanitary sewer overflow (SSO): raw sewage in streets, homes, or waterways, regulatory reporting, and fines. Everything on this project exists to prevent that.',
+        ],
+      },
+      {
+        title: 'Components You Will Supervise',
+        points: [
+          'Wet well: a precast concrete, cast-in-place, or fiberglass structure that receives flow and houses the submersible pumps. It needs a corrosion-resistant interior coating or liner because sewer gases (hydrogen sulfide) form sulfuric acid that eats concrete.',
+          'Submersible pumps sit on a discharge elbow bolted to the wet well floor and are raised and lowered on stainless steel guide rails, so a pump can be pulled for service without anyone entering the wet well.',
+          'Valve vault: holds a check valve on each pump discharge followed by an isolation valve (plug or gate valve), so the check valve can be isolated and serviced. Some stations use an above-ground valve assembly instead.',
+          'Force main: pressurized pipe (ductile iron, PVC, or HDPE) with air release valves at high points, thrust restraint at bends, and tracer wire on non-metallic pipe.',
+          'Control panel, SCADA/telemetry, backup generator with automatic transfer switch, odor control where specified, site lighting, fencing, gates, and an all-weather access drive for the vacuum truck and crane.',
+        ],
+      },
+      {
+        title: 'The CRS Consultant Role and Preconstruction',
+        points: [
+          'As a CRS consultant you are the owner’s and the project’s eyes on site. You verify that the contractor builds to the plans, specifications, and safety requirements, and you document what happened every day. You do not direct the contractor’s means and methods, but you do stop work when you see imminent danger or nonconforming work.',
+          'Before mobilization, know the plan set, specifications, approved submittals (pumps, wet well, valves, coatings, electrical gear), the geotechnical report, the shoring and dewatering designs, the bypass pumping plan, and the traffic control plan.',
+          'Confirm Texas 811 locates are current and that existing utilities near the excavation are potholed and marked. Confirm the SWPPP and erosion controls are installed before ground disturbance.',
+          'Hold a preconstruction safety meeting that covers the excavation plan, confined space plan, crane and critical lift plan, bypass plan, emergency contacts, and the nearest hospital.',
+        ],
+      },
+      {
+        title: 'Excavation, Shoring, and Dewatering',
+        points: [
+          'Lift station excavations are usually deeper than 20 feet. OSHA 29 CFR 1926.652 requires protective systems for excavations deeper than 20 feet to be designed by a registered professional engineer. Keep the stamped shoring design on site and verify the installed system matches it.',
+          'Common systems are driven steel sheet piling with walers and struts, slide rail systems, and cofferdams. A standard trench box is only used within its tabulated depth rating and never in place of an engineered system.',
+          'CRS treats all soil as Type C. Houston’s clays, sands, and high groundwater make that the right assumption.',
+          'A competent person inspects the excavation and protective system before each shift, after rain, and after any event that changes conditions. Watch for tension cracks, bulging sheets, water or soil running through sheet interlocks, and movement of nearby structures.',
+          'Dewatering (well points or deep wells) keeps groundwater below the excavation floor. Sand boiling at the bottom, heave, or running soil means the excavation is unstable: get everyone out and call the engineer.',
+          'Keep spoil and equipment at least 2 feet from the edge, and keep surcharge loads (cranes, concrete trucks, spoil piles) outside the distance the shoring engineer allowed. Provide a ladder or other safe exit within 25 feet of lateral travel in any excavation 4 feet or deeper.',
+        ],
+      },
+      {
+        title: 'Wet Well Installation: Open Cut vs. Caisson',
+        points: [
+          'Open cut: the excavation is shored and dewatered to full depth, a base slab or leveling course is placed, and precast sections are set by crane with joint sealant between sections. Verify base elevation, plumbness, orientation of inlet and discharge openings, and joint sealing.',
+          'Sinking caisson: the wet well is built at or near grade on a steel cutting edge, then soil is excavated from inside so the structure sinks under its own weight. More sections are added as it sinks. This method reduces shoring and dewatering in poor soils and high groundwater.',
+          'During caisson sinking, monitor plumbness and elevation continuously. Corrections are easy early and very difficult late. Once at grade, a tremie concrete seal is placed under water to close the bottom before the well is dewatered.',
+          'Check buoyancy. An empty wet well in high groundwater can float. Verify the anti-flotation design (base slab extension, weight, or anchors) is built as shown before dewatering stops.',
+          'Pipe penetrations must use the specified flexible connectors or link seals so the station can settle without cracking pipes. Inspect coatings or liners for holidays (pinholes) before the pumps go in.',
+        ],
+      },
+      {
+        title: 'Bypass Pumping and Live Sewer Tie-ins',
+        points: [
+          'When an existing station or live sewer is being replaced or connected, flow must be bypassed around the work. The bypass plan defines the design peak flow, pump sizes, suction and discharge routes, plugs, and monitoring.',
+          'Provide 100 percent standby: at least one backup pump equal to the largest duty pump, installed and ready to run. Bypass pumps need fuel, spill containment, noise control where required, and someone checking them at the interval the plan sets, including nights and weekends.',
+          'Use pressure-rated discharge hose or pipe with restrained joints, protect crossings from traffic, and set a high-level alarm upstream so a pump failure is caught before sewage overflows.',
+          'Inflatable plugs hold back enormous pressure. Never stand in line with a plug while it is inflating or under load, and follow the manufacturer’s pressure and bypass-relief requirements.',
+          'If an SSO happens, contain it, stop the source, and notify the owner immediately. In Texas the permittee must report it to TCEQ within 24 hours and in writing within 5 days. Document times, estimated volume, and cleanup with photos.',
+        ],
+      },
+      {
+        title: 'Confined Space and Sewer Atmospheres',
+        points: [
+          'A wet well, valve vault, or manhole is a permit-required confined space under OSHA 29 CFR 1926 Subpart AA. Entry requires a written permit, an entry supervisor, a trained attendant who stays outside, and a rescue plan that works without sending another person in.',
+          'Test the atmosphere before and during entry in this order: oxygen first, then flammable gases, then toxic gases. Acceptable conditions are oxygen between 19.5 and 23.5 percent, flammable gas below 10 percent of the lower flammable limit, and toxic gases below their exposure limits.',
+          'Hydrogen sulfide is the primary killer in sewer work. It smells like rotten eggs at low levels, but at high levels it deadens your sense of smell, so odor is never a safe test. Use a calibrated, bump-tested four-gas meter and keep it running during the entire entry.',
+          'Use continuous forced-air ventilation, retrieval equipment (tripod and winch with a full-body harness) for vertical entries, and lock out pumps, valves, and inflow before anyone goes in.',
+          'Most confined space deaths are would-be rescuers. If an entrant collapses, do not go in. Call 911, start non-entry retrieval, and wait for trained rescue.',
+        ],
+      },
+      {
+        title: 'Pumps, Piping, Valves, and the Force Main',
+        points: [
+          'Verify pump model, impeller, horsepower, voltage, and cable length match the approved submittal. Check that guide rails are plumb, aligned, and anchored per the manufacturer, and that the pump seats fully on the discharge elbow.',
+          'Confirm valve type, orientation, and pressure rating. A check valve installed backward or a plug valve left closed will stop the station at startup.',
+          'For the force main, inspect bedding, pipe material, joint restraint or thrust blocks at every bend and fitting, air release valves at high points, depth of cover, and tracer wire continuity.',
+          'Witness the hydrostatic pressure and leakage test at the specified pressure and duration (AWWA C600 for ductile iron, C605 for PVC, or the project specification). Record gauge readings, start and end times, and makeup water.',
+          'HDPE fusion joints need fusion logs with heater temperature, interfacial pressure, and cooling time for every joint.',
+        ],
+      },
+      {
+        title: 'Electrical, Controls, and Standby Power',
+        points: [
+          'Wet wells are typically classified hazardous locations (Class I, Division 1 under NFPA 820) unless continuously ventilated. Wiring and equipment there must be rated for the classification, and conduits leaving the wet well need sealing fittings so gas cannot travel to the control panel.',
+          'Level controls, alarm setpoints, lead-lag alternation, and SCADA signals must match the control narrative. Verify high-level and pump-fail alarms actually reach the owner’s monitoring system.',
+          'The generator and automatic transfer switch must start and carry the station under load. Check fuel, day tank, and containment.',
+          'Lockout/tagout every energy source before work on pumps or panels. Energized work follows NFPA 70E with an energized work permit, arc-flash PPE, and qualified electricians only.',
+        ],
+      },
+      {
+        title: 'Crane Work and Critical Lifts',
+        points: [
+          'Precast wet well sections, pumps, and valve assemblies are heavy lifts. Crane work follows OSHA 29 CFR 1926 Subpart CC with a qualified rigger and a qualified signal person.',
+          'CRS treats any lift over 75 percent of the crane’s rated capacity at that radius, any tandem lift, or any lift near an open excavation as a critical lift with a written lift plan.',
+          'Verify crane setup against the shoring engineer’s surcharge limits. Outriggers near a shored excavation can overload the wall.',
+          'Keep at least 20 feet from power lines up to 350 kV unless the utility has de-energized them or the OSHA clearance procedures are followed. No one stands under a suspended load or inside the excavation while a section is being lowered.',
+        ],
+      },
+      {
+        title: 'Testing, Startup, and Closeout',
+        points: [
+          'Vacuum test precast wet wells and manholes (ASTM C1244) or perform the specified exfiltration test before backfill.',
+          'Startup is witnessed by the pump manufacturer’s representative, the electrician, the contractor, and the owner. Verify rotation, amp draw on each phase against nameplate full-load amps, vibration, noise, and that each pump cycles on and off at the correct levels.',
+          'Perform a drawdown test: time the level drop between two known elevations with inflow measured to confirm each pump’s actual flow against its pump curve.',
+          'Test alarm callouts, generator transfer under load, and SCADA. Only then is flow switched from bypass to the new station, and bypass stays available until the station proves itself.',
+          'Closeout includes punch list, as-built drawings, O&M manuals, warranties, spare parts, owner training, final grading, paving, fencing, and SWPPP termination.',
+        ],
+      },
+      {
+        title: 'Daily Supervision and Documentation',
+        points: [
+          'Write a daily report every day: weather, crews and equipment, work performed, inspections, tests witnessed, deliveries, visitors, delays, and safety observations.',
+          'Photograph work that will be buried or covered before it is covered: bedding, joints, thrust restraint, penetrations, coatings, and rebar.',
+          'Record excavation inspections, confined space permits, gas meter readings, bypass checks, and lift plans. If it is not documented, it did not happen.',
+          'Lead or attend the daily toolbox talk and use your stop-work authority without hesitation when conditions are unsafe. Report nonconforming work to your CRS supervisor and the owner in writing the same day.',
+        ],
+      },
+    ],
+    quiz: [
+      {
+        q: 'Why does a sewer system need a lift station?',
+        options: [
+          'To treat wastewater before it reaches the plant',
+          'To raise wastewater where gravity flow is not practical so it can be pumped through a force main',
+          'To store stormwater during heavy rain',
+          'To filter solids out of the sewer',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'What does "firm pumping capacity" mean?',
+        options: [
+          'The combined capacity of all pumps running together',
+          'The capacity of the smallest pump',
+          'The station can handle peak flow with the largest pump out of service',
+          'The capacity at average daily flow',
+        ],
+        answer: 2,
+      },
+      {
+        q: 'Why do stations alternate the lead pump?',
+        options: [
+          'To equalize run hours and wear across the pumps',
+          'To save electricity',
+          'To reduce odor',
+          'Because only one pump can be wired at a time',
+        ],
+        answer: 0,
+      },
+      {
+        q: 'In the valve vault, what is the correct order on each pump discharge?',
+        options: [
+          'Isolation valve, then check valve',
+          'Check valve, then isolation (plug or gate) valve, so the check valve can be isolated',
+          'Only an air release valve',
+          'Two check valves in series',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'Why are submersible pumps mounted on guide rails and a discharge elbow?',
+        options: [
+          'To increase pump flow',
+          'So pumps can be removed and reinstalled without anyone entering the wet well',
+          'To reduce vibration only',
+          'Guide rails are only decorative',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'Where are air release valves placed on a force main?',
+        options: ['At low points', 'At high points', 'Only at the pump discharge', 'Only at the receiving manhole'],
+        answer: 1,
+      },
+      {
+        q: 'The wet well excavation will be 26 feet deep. What does OSHA require for the protective system?',
+        options: [
+          'A standard trench box is enough',
+          'Sloping at 1:1',
+          'A protective system designed by a registered professional engineer',
+          'No protection if the soil is clay',
+        ],
+        answer: 2,
+      },
+      {
+        q: 'During excavation you see sand boiling up through the bottom of the shored pit. What do you do?',
+        options: [
+          'Keep working and pump faster',
+          'Get everyone out of the excavation and contact the engineer; the bottom is unstable',
+          'Cover it with gravel and continue',
+          'Note it in the daily report tomorrow',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'How far must spoil piles be kept from the edge of the excavation at minimum?',
+        options: ['6 inches', '1 foot', '2 feet', 'There is no requirement'],
+        answer: 2,
+      },
+      {
+        q: 'How does a sinking caisson wet well reach its final depth?',
+        options: [
+          'It is lowered by crane into a fully shored pit',
+          'It is built near grade on a cutting edge, and soil is excavated from inside so it sinks under its own weight',
+          'It is pushed down by hydraulic jacks only',
+          'It is poured in place at the bottom of the excavation',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'What closes the bottom of a caisson before it is dewatered?',
+        options: ['Compacted sand', 'A tremie concrete seal placed under water', 'A steel plate', 'A geotextile liner'],
+        answer: 1,
+      },
+      {
+        q: 'What is the flotation risk for a wet well in high groundwater?',
+        options: [
+          'There is none once the concrete cures',
+          'An empty wet well can float, so the anti-flotation design must be built before dewatering stops',
+          'Only fiberglass wet wells can float',
+          'Flotation only happens during pump startup',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'How much standby capacity must a bypass pumping system have?',
+        options: [
+          'None if the pumps are new',
+          '50 percent of peak flow',
+          'At least one backup pump equal to the largest duty pump, installed and ready',
+          'A backup pump stored at the yard',
+        ],
+        answer: 2,
+      },
+      {
+        q: 'A bypass pump fails overnight and sewage overflows. In Texas, how fast must the SSO be reported to TCEQ?',
+        options: [
+          'Within 24 hours, with a written report within 5 days',
+          'Within 30 days',
+          'Only if it reaches a waterway',
+          'At the next monthly report',
+        ],
+        answer: 0,
+      },
+      {
+        q: 'What is the correct order for testing a confined space atmosphere?',
+        options: [
+          'Toxic, flammable, oxygen',
+          'Flammable, oxygen, toxic',
+          'Oxygen, flammable, toxic',
+          'Any order is fine',
+        ],
+        answer: 2,
+      },
+      {
+        q: 'What is the acceptable oxygen range for confined space entry?',
+        options: ['16 to 21 percent', '19.5 to 23.5 percent', '21 to 25 percent', 'Above 15 percent'],
+        answer: 1,
+      },
+      {
+        q: 'Why is the smell of hydrogen sulfide not a safe warning?',
+        options: [
+          'It has no smell at all',
+          'At high concentrations it deadens your sense of smell',
+          'It only smells when mixed with methane',
+          'It smells sweet, so people ignore it',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'An entrant collapses inside the wet well. What is the correct response?',
+        options: [
+          'The attendant goes in immediately to pull them out',
+          'Lower a second worker without a harness',
+          'Do not enter; call 911, start non-entry retrieval, and wait for trained rescue',
+          'Turn off the ventilation fan',
+        ],
+        answer: 2,
+      },
+      {
+        q: 'Why do conduits leaving a wet well need sealing fittings?',
+        options: [
+          'To keep rodents out',
+          'To stop explosive gas from traveling through the conduit to the control panel',
+          'To reduce voltage drop',
+          'They are optional',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'Under CRS policy, which lift requires a written critical lift plan?',
+        options: [
+          'Any lift over 75 percent of the crane’s rated capacity at that radius',
+          'Only lifts over 50 tons',
+          'Only tandem lifts with two cranes of different sizes',
+          'No lifts need written plans',
+        ],
+        answer: 0,
+      },
+      {
+        q: 'The crane will set up near the shored excavation. What must you verify?',
+        options: [
+          'Only that the operator is certified',
+          'That the outrigger loads are within the shoring engineer’s surcharge limits',
+          'That the crane is painted with company colors',
+          'Nothing, because shoring is designed for any load',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'What is the minimum clearance from power lines up to 350 kV for crane operations without other protective measures?',
+        options: ['5 feet', '10 feet', '20 feet', '50 feet'],
+        answer: 2,
+      },
+      {
+        q: 'During startup, pump 2 runs but the wet well level barely drops and amps are low. What is the most likely cause?',
+        options: [
+          'The pump is rotating backward or a discharge valve is closed',
+          'The generator is too large',
+          'The float is too long',
+          'The station is working correctly',
+        ],
+        answer: 0,
+      },
+      {
+        q: 'What does a drawdown test confirm?',
+        options: [
+          'The wet well is watertight',
+          'Each pump’s actual flow compared to its pump curve',
+          'The generator fuel level',
+          'The force main pressure rating',
+        ],
+        answer: 1,
+      },
+      {
+        q: 'Which work must be photographed before it is covered?',
+        options: [
+          'Only the finished fence',
+          'Bedding, joints, thrust restraint, penetrations, and coatings',
+          'Nothing; as-builts are enough',
+          'Only work that failed inspection',
+        ],
+        answer: 1,
+      },
+    ],
+    passMin: 21,
+  },
+  {
     slug: 'articulated-trucks',
     title: 'Articulated Haul Trucks',
     summary: 'Inspections, mounting, the articulation pinch zone, slopes, and dumping.',

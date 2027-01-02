@@ -222,17 +222,25 @@ async function signTextItem(body: Extract<z.infer<typeof schema>, { action: 'sig
     quiz,
     drawn: png(body.drawn),
   })
-  return file(item, who, pdf, signedAt, hash, ip)
+  return file(item, who, pdf, signedAt, hash, ip, quiz)
 }
 
 /** Files one signed copy and marks the item submitted. */
-async function file(item: SignItem | TextItem, who: Who, pdf: Uint8Array, signedAt: Date, hash: string, ip: string | null) {
+async function file(
+  item: SignItem | TextItem,
+  who: Who,
+  pdf: Uint8Array,
+  signedAt: Date,
+  hash: string,
+  ip: string | null,
+  quiz: { correct: number; total: number } | null = null,
+) {
   // Take the item before saving, so a double tap cannot file two signed copies.
   const taken = await q(
-    `INSERT INTO onboarding_items (user_id, item_key, status, completed_at) VALUES ($1,$2,'submitted',$3)
-     ON CONFLICT (user_id, item_key) DO UPDATE SET status = 'submitted', completed_at = $3, note = NULL
+    `INSERT INTO onboarding_items (user_id, item_key, status, completed_at, quiz_correct, quiz_total) VALUES ($1,$2,'submitted',$3,$4,$5)
+     ON CONFLICT (user_id, item_key) DO UPDATE SET status = 'submitted', completed_at = $3, note = NULL, quiz_correct = $4, quiz_total = $5
      WHERE onboarding_items.status NOT IN ('submitted','approved') RETURNING item_key`,
-    [who.userId, item.key, signedAt],
+    [who.userId, item.key, signedAt, quiz?.correct ?? null, quiz?.total ?? null],
   )
   if (!taken.length) return fail('You have already signed this.')
   try {
